@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-06 04:30">
+<yml_catalog date="2026-12-07 04:30">
 	<shop>
 		<currencies>
 			<currency id="UAH" rate="1.00" />
@@ -5263,29 +5263,6 @@
 				<keywords>
 					Гібридний, інвертор, (hybrid), Deye, SUN-20K-SG05LP3-EU-SM2, WI-FI20кВт, трифазний, (MPPT, 160-650/350A/АКБ, 48V)</keywords>
 			</offer>
-			<offer id="38426" available="true" selling_type="r">
-				<name>
-					Гібридний інвертор (гібридний)  Deye SUN-18K-SG05LP3-EU-SM2, WI-FI,18кВт,трифазний , (MPPT 150-850/37A/АКБ 160-700V)Parallel</name>
-				<categoryId>48910</categoryId>
-				<price>175665.95</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/38426.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38426_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38426_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38426_3.png</picture>
-				<vendor>Deye</vendor>
-				<vendorCode>38426</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Deye</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">24</param>
-				<param name="Стан">Новий</param>
-				<description>
-					ХАРАКТЕРИСТИКИ:&lt;br&gt;&lt;br&gt;Виробник Deye&lt;br&gt;Модель SUN-18K-SG05LP3&lt;br&gt;Країна походження Китай&lt;br&gt;Тип ДБЖ гібридний&lt;br&gt;Кількість фаз 3&lt;br&gt;Робота на паралелі так&lt;br&gt;Тип зарядного пристрою від СП MPPT&lt;br&gt;Кількість МРРТ 2(2+1)&lt;br&gt;ККД% 97&lt;br&gt;Інтерфейс RS232 USB RS485 wi-fi CAN&lt;br&gt;Робота з генератором: так&lt;br&gt;&lt;br&gt;&lt;br&gt;Вхідні характеристики змінного струму&lt;br&gt;Форма вхідного сигналу синусоїда&lt;br&gt;Номінальна напруга, 380&lt;br&gt;Номінальна потужність,Вт 18000&lt;br&gt;&lt;br&gt;Вихідні характеристики&lt;br&gt;Номінальна потужність,Вт 18000&lt;br&gt;Пікова потужність, Вт (протягом 5 сек) 19800&lt;br&gt;Вихідний струм, А 27.3&lt;br&gt;Вихідна напруга,В 380&lt;br&gt;Форма вихідного сигналу синусоїда&lt;br&gt;Частота вихідного сигналу, Гц 50/60&lt;br&gt;&lt;br&gt;Характеристики зарядно-розрядного пристрою&lt;br&gt;Діапазон вхідної напруги, 40-63&lt;br&gt;Номінальна напруга, 48&lt;br&gt;Максимальний струм заряду,А (мережа + сонце) 330&lt;br&gt;Максимальний струм заряду від мережі, А 330&lt;br&gt;Максимальний струм розряду АКБ, А 330&lt;br&gt;Тип підтримуваних акумуляторів GEL/AGM/LiFePO4/Li-ion&lt;br&gt;Тип охолодження активний&lt;br&gt;&lt;br&gt;Вхідні характеристики МРРТ(PWM)&lt;br&gt;Номінальна потужність,Вт 18000&lt;br&gt;Максимальна потужність,Вт 27000&lt;br&gt;Діапазон робочої напруги,В 160-650&lt;br&gt;Діапазон вхідної напруги, 160-800&lt;br&gt;Макс.напруження холостого ходу,В 800&lt;br&gt;Вхідний струм А 36(+20)&lt;br&gt;&lt;br&gt;Габарити, мм 456×750×268.5&lt;br&gt;Маса, кг 50.6&lt;br&gt;Характеристики робочого середовища&lt;br&gt;&lt;br&gt;Робоча температура, З 0- +50&lt;br&gt;Температура зберігання, З 0- +50&lt;br&gt;Клас захисту IP65</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Гібридний, інвертор, (гібридний), Deye, SUN-18K-SG05LP3-EU-SM2, WI-FI18кВттрифазний, (MPPT, 150-850/37A/АКБ, 160-700V)Parallel</keywords>
-			</offer>
 			<offer id="43665" available="true" selling_type="r">
 				<name>
 					Гібридний інвертор (hybrid) Deye SUN-30K-SG02HP3-EU-AM3 30KW, EU,30кВт, трифазний (MPPT 150-850/75A/АКБ 160-700V)Parallel</name>
@@ -5401,6 +5378,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Блок, AKSA, генераторів, внутрішнім, контролером, конфігурацію, мережі, 3/11/1, контактори, 265A/265A, 132кВт</keywords>
+			</offer>
+			<offer id="38426" available="true" selling_type="r">
+				<name>
+					Гібридний інвертор (гібридний)  Deye SUN-18K-SG05LP3-EU-SM2, WI-FI,18кВт,трифазний , (MPPT 150-850/37A/АКБ 160-700V)Parallel</name>
+				<categoryId>48910</categoryId>
+				<price>155250.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/38426.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38426_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38426_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38426_3.png</picture>
+				<vendor>Deye</vendor>
+				<vendorCode>38426</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Deye</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">24</param>
+				<param name="Стан">Новий</param>
+				<description>
+					ХАРАКТЕРИСТИКИ:&lt;br&gt;&lt;br&gt;Виробник Deye&lt;br&gt;Модель SUN-18K-SG05LP3&lt;br&gt;Країна походження Китай&lt;br&gt;Тип ДБЖ гібридний&lt;br&gt;Кількість фаз 3&lt;br&gt;Робота на паралелі так&lt;br&gt;Тип зарядного пристрою від СП MPPT&lt;br&gt;Кількість МРРТ 2(2+1)&lt;br&gt;ККД% 97&lt;br&gt;Інтерфейс RS232 USB RS485 wi-fi CAN&lt;br&gt;Робота з генератором: так&lt;br&gt;&lt;br&gt;&lt;br&gt;Вхідні характеристики змінного струму&lt;br&gt;Форма вхідного сигналу синусоїда&lt;br&gt;Номінальна напруга, 380&lt;br&gt;Номінальна потужність,Вт 18000&lt;br&gt;&lt;br&gt;Вихідні характеристики&lt;br&gt;Номінальна потужність,Вт 18000&lt;br&gt;Пікова потужність, Вт (протягом 5 сек) 19800&lt;br&gt;Вихідний струм, А 27.3&lt;br&gt;Вихідна напруга,В 380&lt;br&gt;Форма вихідного сигналу синусоїда&lt;br&gt;Частота вихідного сигналу, Гц 50/60&lt;br&gt;&lt;br&gt;Характеристики зарядно-розрядного пристрою&lt;br&gt;Діапазон вхідної напруги, 40-63&lt;br&gt;Номінальна напруга, 48&lt;br&gt;Максимальний струм заряду,А (мережа + сонце) 330&lt;br&gt;Максимальний струм заряду від мережі, А 330&lt;br&gt;Максимальний струм розряду АКБ, А 330&lt;br&gt;Тип підтримуваних акумуляторів GEL/AGM/LiFePO4/Li-ion&lt;br&gt;Тип охолодження активний&lt;br&gt;&lt;br&gt;Вхідні характеристики МРРТ(PWM)&lt;br&gt;Номінальна потужність,Вт 18000&lt;br&gt;Максимальна потужність,Вт 27000&lt;br&gt;Діапазон робочої напруги,В 160-650&lt;br&gt;Діапазон вхідної напруги, 160-800&lt;br&gt;Макс.напруження холостого ходу,В 800&lt;br&gt;Вхідний струм А 36(+20)&lt;br&gt;&lt;br&gt;Габарити, мм 456×750×268.5&lt;br&gt;Маса, кг 50.6&lt;br&gt;Характеристики робочого середовища&lt;br&gt;&lt;br&gt;Робоча температура, З 0- +50&lt;br&gt;Температура зберігання, З 0- +50&lt;br&gt;Клас захисту IP65</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Гібридний, інвертор, (гібридний), Deye, SUN-18K-SG05LP3-EU-SM2, WI-FI18кВттрифазний, (MPPT, 150-850/37A/АКБ, 160-700V)Parallel</keywords>
 			</offer>
 			<offer id="44955" available="true" selling_type="r">
 				<name>
@@ -7685,6 +7685,34 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Аккумулятор, FelicityESS, LiFePO4, FLB48100WG1-H, (Heating), 51.2V, 5.12kWh., 100А, parallel, CAN/RS485, IP65., 650x450x174, 48.5</keywords>
+			</offer>
+			<offer id="2142" available="true" selling_type="r">
+				<name>
+					ДБЖ з правильною синусоїдою ONLINE Ritar RT-10KS-LCD,RACK 10000VA(9000Вт),192 В + батарейний блок 12V 7,5Ahх16 шт</name>
+				<categoryId>15102</categoryId>
+				<price>63917.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/02142.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/02142_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/02142_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/02142_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/02142_4.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/02142_5.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/02142_6.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/02142_7.png</picture>
+				<vendor>Ritar</vendor>
+				<vendorCode>2142</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Ritar</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					ДБЖ з правильною синусоїдою ONLINE Ritar RT-10KS-LCD, RACK, 10000 ВА (9000 Вт), 192 В&lt;br&gt;&lt;br&gt;Джерело безперебійного живлення Ritar RT-10KS-LCD призначене для розміщення в серверній стійці. Батарейний блок містить 16 акумуляторів по 12 В, 7,5 А·год і використовується для резервного живлення в разі зникнення мережі.&lt;br&gt;&lt;br&gt;Особливості:&lt;br&gt;- Правильна синусоїда для живлення чутливого обладнання.&lt;br&gt;- Стійкове виконання RACK для розміщення у складі серверного обладнання.&lt;br&gt;- Акумуляторна система забезпечує живлення в разі зникнення мережі.&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;• Технологія: Online&lt;br&gt;• Повна / активна потужність: 10000 ВА / 9000 Вт&lt;br&gt;• Фази, вхід / вихід: 1 / 1&lt;br&gt;• Форма вихідного сигналу: правильна синусоїда&lt;br&gt;• Вхідна напруга / частота: 140–285 В / 40–70 Гц&lt;br&gt;• Вихідна напруга: 220/230/240 В; точність ±1%&lt;br&gt;• Напруга батарейної системи: 192 В&lt;br&gt;• Акумулятори: 16 × 12 В, 7,5 А·год; батарейний блок&lt;br&gt;• Зарядний струм: максимум 1 А&lt;br&gt;• Перевантажувальна здатність: 105–130% — вимкнення через 30 с&lt;br&gt;• Індикація: LCD&lt;br&gt;• Інтерфейси: RS-232, USB; SNMP — опція&lt;br&gt;• Запобіжник: термічний&lt;br&gt;• Встановлення: у стійку&lt;br&gt;• Корпус / колір: метал, чорний&lt;br&gt;• Розміри: 482 × 450 × 87 мм&lt;br&gt;• Автономність за 100% / 50% навантаження: 3 / 7 хв&lt;br&gt;• Клема підключення: 1&lt;br&gt;• Розміри паковання: 533 × 507 × 178 мм&lt;br&gt;• Маса: 18,8 кг&lt;br&gt;• Маса в пакованні: 21,8 кг&lt;br&gt;• Розміри батарейної касети: 720 × 480 × 87 мм&lt;br&gt;• Паковання батарейної касети: 815 × 570 × 230 мм&lt;br&gt;• Маса касети / у пакованні: 53 / 55,4 кг</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					правильною, синусоїдою, ONLINE, Ritar, RT-10KS-LCDRACK, 10000VA(9000Вт)192, батарейний, блок, 75Ahх16</keywords>
 			</offer>
 			<offer id="25963" available="true" selling_type="r">
 				<name>
@@ -11612,6 +11640,28 @@
 				<keywords>
 					Стойка, FelicityESS, FLH48100R13G1, 560x590x2077.5(13, pcs)</keywords>
 			</offer>
+			<offer id="1492" available="true" selling_type="r">
+				<name>
+					ДБЖ з правильною синусоїдою Europower PSW-EP6000TW48  (4200 Вт) 20А, підлоговий, під зовнішню АКБ 48В, Q1</name>
+				<categoryId>14817</categoryId>
+				<price>31050.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/01492.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/01492_1.png</picture>
+				<vendor>EUROPOWER</vendor>
+				<vendorCode>1492</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">EUROPOWER</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Особливості:&lt;br&gt;• ДБЖ непрацює як стабілізатор без підключення акуммуляторной батареї&lt;br&gt;• Автомат для відключення акумуляторної батареї&lt;br&gt;• Кнопка включення або виключення інвертора від навантаження&lt;br&gt;• Індикація підвищення або зниження вхідної напруги&lt;br&gt;• Індикація перевантаження ДБЖ&lt;br&gt;• Індикація відключення ДБЖ через перегрів&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;Номінальна потужність: 6000VA / 4200Ват&lt;br&gt;Коефіцієнт потужності: 0,7&lt;br&gt;Тип вихідного сигналу: правильна синусоїда&lt;br&gt;Вхідна напруга: 220V: 145 ~ 275V AC&lt;br&gt;Вихідна напруга: 220V: 220V AC ± 10% &lt;br&gt;Вихідна напруга при роботі від батареї : 220V AC  ± 5%                                     &lt;br&gt;Час перемикання:  2 ≤ 6ms&lt;br&gt;Струм заряда максимальний 30 А&lt;br&gt;Кнопка переключення зараду 20-30А&lt;br&gt;Стабілізація (AVR): 4 ступені (мікропроцесорне управління, крок 22,5V ) &lt;br&gt;Нижні пороги перемикань : 140V ± 5V AC&lt;br&gt;Верхні пороги перемикань : 275V ± 7V AC&lt;br&gt;Частота: 50Hz/ 60 Hz&lt;br&gt;Захист від короткого замикання: є&lt;br&gt;Аварійне відключення (захист від перевантаження): є&lt;br&gt;Захист від повного розряду батареї: є&lt;br&gt;Холодний старт  :  є&lt;br&gt;Наскрізний нуль :  є&lt;br&gt;USB інтерфейс  :  -  &lt;br&gt;RS-232 інтерфейс  : -&lt;br&gt;Захист ліній зв'язку:  - &lt;br&gt;Звукова індикація :  є&lt;br&gt;Тип індикації: Дисплей  &lt;br&gt;Зовнішня батарея:  48В, &lt;br&gt;Рекомендована ємність батареї:  150 - 260 А/г&lt;br&gt;Тип запобіжника: автомат &lt;br&gt;Кількість розеток Schuko: 2&lt;br&gt;Клемник для підключення мережі; 1&lt;br&gt;Клемник для підключення навантаженняі; 1&lt;br&gt;Тип корпуса: метал, колір чорний&lt;br&gt;Тип кріплення:підлоговий&lt;br&gt;Робоча температура: 0 - 45 ° С</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					правильною, синусоїдою, Europower, PSW-EP6000TW48, (4200, підлоговий, зовнішню</keywords>
+			</offer>
 			<offer id="28732" available="true" selling_type="r">
 				<name>
 					Складний електричний велосипед  14 MDK007, Motor: 250W, 36V, Batt.: 36V/10Ah, Lithium</name>
@@ -12565,6 +12615,28 @@
 				<keywords>
 					Аккумуляторная, батарея, LiFePO4, Li-TIME, 25.6V, 50Ач, 1280Wh, Bluetooth, 6000Cycles, BMS50A, ≤40mΩ, IP65, L206*B168*H211</keywords>
 			</offer>
+			<offer id="39224" available="true" selling_type="r">
+				<name>
+					Акумуляторна батарея LiFePO4 Timeusb 12.8V 140Ah, 1792Wh, BMS 50A, 330*172*216мм</name>
+				<categoryId>45048</categoryId>
+				<price>25300.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/39224.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/39224_1.png</picture>
+				<vendor>Timeusb</vendor>
+				<vendorCode>39224</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Timeusb</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Акумулятор LiFePO4 Timeusb 12.8V 140Ah&lt;br&gt;&lt;br&gt;Тип: літій-залізо-фосфатний (LiFePO₄)&lt;br&gt;&lt;br&gt;Номінальна напруга: 12.8 В&lt;br&gt;&lt;br&gt;Ємність: 140 А·год&lt;br&gt;&lt;br&gt;Енергія: 1792 Вт·год&lt;br&gt;&lt;br&gt;BMS: вбудований, 50 А (захист від перезарядження, перерозрядження, короткого замикання та перегріву)&lt;br&gt;&lt;br&gt;Розміри: 330 × 172 × 216 мм&lt;br&gt;&lt;br&gt;Цикли заряд/розряд: до 4000+ (залежить від умов експлуатації)&lt;br&gt;&lt;br&gt;Вага: приблизно 12–13 кг&lt;br&gt;&lt;br&gt;Особливості:&lt;br&gt;&lt;br&gt;Висока стабільність і безпека в порівнянні зі звичайним літій-іонним&lt;br&gt;&lt;br&gt;Можна підключати паралельно і послідовно (зазвичай до 4 шт. послідовно — до 51,2 В)&lt;br&gt;&lt;br&gt;Майже не втрачає ємність при зберіганні&lt;br&gt;&lt;br&gt;Підходить для сонячних систем, кемперів, човнів, ДБЖ і автономного живлення&lt;br&gt;&lt;br&gt; Приклад використання:&lt;br&gt;&lt;br&gt;Сонячні електростанції (домашні та переносні)&lt;br&gt;&lt;br&gt;Автономне живлення кемпера, причепа, яхти&lt;br&gt;&lt;br&gt;Заміна свинцево-кислотних АКБ 12 В&lt;br&gt;&lt;br&gt;Джерела безперебійного живлення</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Акумуляторна, батарея, LiFePO4, Timeusb, 12.8V, 140Ah, 1792Wh, 330*172*216мм</keywords>
+			</offer>
 			<offer id="5048" available="true" selling_type="r">
 				<name>
 					Акумуляторна батарея MERLION AGM GP122500M8 12 V 250 Ah (525 x 275 x 278) Q1/18</name>
@@ -13276,28 +13348,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Акумуляторна, батарея, PANTEC, 200-12, (522, 224), 60.3, Grey, Q1/48</keywords>
-			</offer>
-			<offer id="39224" available="true" selling_type="r">
-				<name>
-					Акумуляторна батарея LiFePO4 Timeusb 12.8V 140Ah, 1792Wh, BMS 50A, 330*172*216мм</name>
-				<categoryId>45048</categoryId>
-				<price>22181.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/39224.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/39224_1.png</picture>
-				<vendor>Timeusb</vendor>
-				<vendorCode>39224</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Timeusb</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Акумулятор LiFePO4 Timeusb 12.8V 140Ah&lt;br&gt;&lt;br&gt;Тип: літій-залізо-фосфатний (LiFePO₄)&lt;br&gt;&lt;br&gt;Номінальна напруга: 12.8 В&lt;br&gt;&lt;br&gt;Ємність: 140 А·год&lt;br&gt;&lt;br&gt;Енергія: 1792 Вт·год&lt;br&gt;&lt;br&gt;BMS: вбудований, 50 А (захист від перезарядження, перерозрядження, короткого замикання та перегріву)&lt;br&gt;&lt;br&gt;Розміри: 330 × 172 × 216 мм&lt;br&gt;&lt;br&gt;Цикли заряд/розряд: до 4000+ (залежить від умов експлуатації)&lt;br&gt;&lt;br&gt;Вага: приблизно 12–13 кг&lt;br&gt;&lt;br&gt;Особливості:&lt;br&gt;&lt;br&gt;Висока стабільність і безпека в порівнянні зі звичайним літій-іонним&lt;br&gt;&lt;br&gt;Можна підключати паралельно і послідовно (зазвичай до 4 шт. послідовно — до 51,2 В)&lt;br&gt;&lt;br&gt;Майже не втрачає ємність при зберіганні&lt;br&gt;&lt;br&gt;Підходить для сонячних систем, кемперів, човнів, ДБЖ і автономного живлення&lt;br&gt;&lt;br&gt; Приклад використання:&lt;br&gt;&lt;br&gt;Сонячні електростанції (домашні та переносні)&lt;br&gt;&lt;br&gt;Автономне живлення кемпера, причепа, яхти&lt;br&gt;&lt;br&gt;Заміна свинцево-кислотних АКБ 12 В&lt;br&gt;&lt;br&gt;Джерела безперебійного живлення</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Акумуляторна, батарея, LiFePO4, Timeusb, 12.8V, 140Ah, 1792Wh, 330*172*216мм</keywords>
 			</offer>
 			<offer id="44802" available="true" selling_type="r">
 				<name>
@@ -14271,6 +14321,28 @@
 				<keywords>
 					Hikvision, DS-UPS3000-R, 3000ВА/1800, 4xUniversal, socket, 4x12V/9Ah, 433×145×208</keywords>
 			</offer>
+			<offer id="45253" available="true" selling_type="r">
+				<name>
+					ДБЖ ON-LINE Ritar RACK RT-1KSLI-LCD, 1000W, 25.6VDC, 154Wh LiFePo4, IEC sockets *8 pcs, 1*USB,1*RS232,1*EPO,  SNMP slot, Q1</name>
+				<categoryId>7849</categoryId>
+				<price>20112.35</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/45253.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/45253_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/45253_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/45253_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/45253_4.png</picture>
+				<vendor>Ritar</vendor>
+				<vendorCode>45253</vendorCode>
+				<param name="Виробник">Ritar</param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Джерело безперебійного живлення ON-LINE Ritar RACK RT-1KSLI-LCD є високонадійним рішенням подвійного перетворення для захисту чутливого обладнання від будь-яких перепадів, стрибків або повного зникнення напруги в електромережі. Завдяки технології On-line пристрій видає ідеальну синусоїду та забезпечує нульовий час перемикання на роботу від акумулятора. Модель оснащена вбудованою літій-залізо-фосфатною батареєю LiFePO4 ємністю 154Wh з напругою 25.6VDC, що гарантує високу термічну стабільність, велику кількість циклів заряду-розряду та тривалий термін експлуатації. Форм-фактор Rack Mount призначений для встановлення в стандартну 19-дюймову телекомунікаційну стійку або серверне шафу, забезпечуючи компактне розміщення у професійних системах.&lt;br&gt;&lt;br&gt;Цей безперебійник розроблений для забезпечення стабільної роботи серверів, мережевого обладнання, маршрутизаторів, систем відеоспостереження, комутаторів, систем контролю доступу, а також критично важливої офісної та побутової техніки. Використання технології On-line гарантує повністю чисту напругу на виході, що робить його ідеальним вибором для обладнання з чутливими блоками живлення. Наявність 8 розеток стандарту IEC дозволяє підключити декілька пристроїв одночасно без використання додаткових розгалужувачів. Наочний LCD-дисплей на передній панелі відображає поточний стан мережі, рівень навантаження та заряд акумулятора в реальному часі.&lt;br&gt;&lt;br&gt;Переваги та особливості пристрою:&lt;br&gt;- Технологія подвійного перетворення On-line забезпечує нульовий час переходу на резервне живлення та захист від будь-яких спотворень електромережі&lt;br&gt;- Сучасний акумулятор LiFePO4 ємністю 154Wh має підвищену надійність, стійкість до глибоких розрядів і тривалий термін служби&lt;br&gt;- Універсальне виконання для монтажу в 19-дюймову стійку Rack ефективно економить робочий простір&lt;br&gt;- Інформативний LCD-дисплей для швидкого моніторингу ключових параметрів роботи&lt;br&gt;- Велика кількість вихідних роз'ємів IEC для зручного підключення комплексу обладнання&lt;br&gt;- Наявність портів USB та RS232 для локального керування та моніторингу стану системи&lt;br&gt;- Роз'єм EPO для екстреного дистанційного вимкнення живлення в аварійних ситуаціях&lt;br&gt;- Слот під SNMP-адаптер дозволяє організувати віддалене мережеве управління пристроєм&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;• Тип ДБЖ: On-line (з подвійним перетворенням)&lt;br&gt;• Номінальна потужність: 1000 Вт (1000 ВА)&lt;br&gt;• Форма вихідної напруги: чиста синусоїда&lt;br&gt;• Час перемикання на батарею: 0 мс&lt;br&gt;• Тип вбудованої акумуляторної батареї: LiFePO4&lt;br&gt;• Ємність акумулятора: 154 Вт·год (154Wh)&lt;br&gt;• Напруга постійного струму (VDC): 25.6 В&lt;br&gt;• Вихідні роз'єми: 8 x IEC sockets&lt;br&gt;• Інтерфейси управління: 1 x USB, 1 x RS232&lt;br&gt;• Аварійне вимкнення живлення: 1 x EPO&lt;br&gt;• Мережеве управління: наявність slots під SNMP-карту&lt;br&gt;• Форм-фактор: Rack (для встановлення в стійку 19 дюймів)&lt;br&gt;• Дисплей: рідкокристалічний (LCD)</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					ON-LINE, Ritar, RACK, RT-1KSLI-LCD, 1000W, 25.6VDC, 154Wh, LiFePo4, sockets, 1*USB1*RS2321*EPO, SNMP, slot</keywords>
+			</offer>
 			<offer id="38058" available="true" selling_type="r">
 				<name>
 					Мультиметр Fluke 115C. Вимірювання: V (AC/DC), A (AC/DC), Ω, C, Hz. Функції: True RMS, Data Hold, Min/Max, підсвічування, продзвонювання. 167x84x46 мм. 0,300кг</name>
@@ -14820,6 +14892,30 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Блок, живлення, цифровою, індикацією, KORAD, KA3303D</keywords>
+			</offer>
+			<offer id="38220" available="true" selling_type="r">
+				<name>
+					Електричні обтискні кліщі SME-300, зусилля обтиску 80 кН, діаметр 16-300 мм², Box</name>
+				<categoryId>44493</categoryId>
+				<price>19018.70</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/38220.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38220_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38220_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38220_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38220_4.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38220_5.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>38220</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Електричні, обтискні, кліщі, SME-300, зусилля, обтиску, діаметр, 16-300</keywords>
 			</offer>
 			<offer id="43215" available="true" selling_type="r">
 				<name>
@@ -20349,6 +20445,29 @@
 				<keywords>
 					Апарат, точкового, зварювання, конденсаторний, GLITTER, 801A, Ni-Cd, Ni-MH, Li-Ion, стрічка, 02-03, струм, 500-1800A, 220V, U=5-5.8V, t=0.05-5ms</keywords>
 			</offer>
+			<offer id="40656" available="true" selling_type="r">
+				<name>
+					Двополюсний автомат постійного струму CHINT NM8NDC-250B-DC500V, 250A, 25kA, DC500V, 2P, 62x140x78,5mm</name>
+				<categoryId>41412</categoryId>
+				<price>10430.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/40656.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/40656_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/40656_2.png</picture>
+				<vendor>CHINT</vendor>
+				<vendorCode>40656</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">CHINT</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Двополюсний автомат постійного струму CHINT NM8NDC-250B-DC500V призначений для захисту електричних кіл постійного струму від перевантажень та коротких замикань у промислових установках, системах сонячної генерації, зарядних станціях для електромобілів та інших об'єктах, де використовується постійний струм високої напруги. Автомат забезпечує надійне відключення ланцюга при аномальних режимах роботи, запобігаючи пошкодженню обладнання та знижуючи ризик займання.&lt;br&gt;&lt;br&gt;Основні характеристики:&lt;br&gt;• Серія обладнання: NM8N&lt;br&gt;• Кількість полюсів: 2P&lt;br&gt;• Рід струму: постійний (DC)&lt;br&gt;• Номінальний струм: 250 А&lt;br&gt;• Номінальна напруга: DC 500 В&lt;br&gt;• Номінальна напруга ізоляції: 1000 В&lt;br&gt;• Номінальна здатність, що вимикає: 25 кА&lt;br&gt;• Тип розчеплювача: термомагнітний&lt;br&gt;• Діапазон регулювання розчіплювача навантаження: 87,5-125 А&lt;br&gt;• Діапазон регулювання розчіплювача короткого замикання: 625-1250 А&lt;br&gt;• Механічна зносостійкість: 15000 циклів&lt;br&gt;• Електрична зносостійкість: 2000 циклів&lt;br&gt;• Габаритні розміри (ШхВхГ): 62x140x78,5 мм&lt;br&gt;• Ступінь захисту: IP40&lt;br&gt;• Ступінь забруднення середовища: 3&lt;br&gt;• Робоча температура навколишнього середовища: від -40°C до +70°C&lt;br&gt;• Відповідність стандартам: EN 60947-194&lt;br&gt;• Спосіб монтажу: на DIN-рейку&lt;br&gt;• Призначення: захист ланцюгів постійного струму</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Двополюсний, автомат, постійного, струму, CHINT, NM8NDC-250B-DC500V, 250A, 25kA, DC500V, 62x140x785mm</keywords>
+			</offer>
 			<offer id="45515" available="true" selling_type="r">
 				<name>
 					ДБЖ з правильною синусоїдою Westech EAP DUAL ULTIMATE-800VA/500W. АКБ 12V (AGM/GEL), заряд 2/5/10А, 2×Schuko, AVR, LED, IP20, 230×145×180 мм, 6,5 кг</name>
@@ -23312,6 +23431,25 @@
 				<keywords>
 					8-канальний, Penta-brid, 5M-N/1080p, відеореєстратор, Smart, WizSense, технологією, Dahua, DH-XVR5108C-I3/T</keywords>
 			</offer>
+			<offer id="11951" available="true" selling_type="r">
+				<name>
+					Коаксіальний Кабель Одескабель RG-58 C / U бухта 200 м 50 Ом</name>
+				<categoryId>7826</categoryId>
+				<price>8678.36</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/11951.png</picture>
+				<vendor>ОДЕСКАБЕЛЬ</vendor>
+				<vendorCode>11951</vendorCode>
+				<param name="Виробник">ОДЕСКАБЕЛЬ</param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Коаксіальний Кабель Одескабель RG-58 C/U- призначений для передачі високочастотного сигналу на високій швидкості та без перешкод. Використовується зі з'єднувачами типів BNC, TNC, N, FME, SMA, SMB та UHF. Для внутрішнього та зовнішнього застосування за умови захисту від сонячного випромінювання та атмосферних опадів.&lt;br&gt;&lt;br&gt;Застосування:&lt;br&gt;• система відеоспостереження&lt;br&gt;• системи зв'язку&lt;br&gt;• мережі мовлення&lt;br&gt;• комп'ютерні мережі&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Тип кабелю: коаксіальний&lt;br&gt;• Довжина: 200 м (бухта)&lt;br&gt;• Кількість жил: 1&lt;br&gt;• Жила – мідь 0,9 мм&lt;br&gt;• Зовнішній провідник: обплетення (90 %) із мідних луджених дротів&lt;br&gt;• Оболонка: ПВХ&lt;br&gt;• Температурний діапазон:&lt;br&gt;- під час монтажу: -10 °C...+50 °C;&lt;br&gt;- під час експлуатації: -20 °C...+100 °C.&lt;br&gt;• Опір: 50 Ом</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Коаксіальний, Кабель, Одескабель, RG-58, бухта</keywords>
+			</offer>
 			<offer id="30623" available="true" selling_type="r">
 				<name>
 					4-канальний AI відеореєстратор з розпізнаванням облич DHI-NVR2104-I2</name>
@@ -26086,6 +26224,29 @@
 				<keywords>
 					правильною, синусоїдою, Westech, DUAL, ULTIMATE-500VA/300W, (AGM/GEL), заряд, 2/5/10А, 2×Schuko, IP20, 230×145×180</keywords>
 			</offer>
+			<offer id="23532" available="true" selling_type="r">
+				<name>
+					Шафа Merlion 15U, 600*450*768 (Ш*Г*В)мм  загартоване скло, чорна, сталь 1,2мм з замком</name>
+				<categoryId>21030</categoryId>
+				<price>7400.25</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/23532.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/23532_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/23532_2.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>23532</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Шафа Merlion 15U - це надійне та стильне рішення для організації вашого мережевого обладнання, серверів або аудіо-відео компонентів. Він пропонує міцну конструкцію зі сталі, естетичний дизайн та надійний захист вашого обладнання.&lt;br&gt;&lt;br&gt;Використання:&lt;br&gt;- Зберігання мережного обладнання: Ідеально підходить для розміщення маршрутизаторів, комутаторів, серверів та іншого мережевого обладнання.&lt;br&gt;- Аудіо-відео-центр: Може використовуватися для зберігання аудіо-відео компонентів, таких як підсилювачі, ресивери, DVD-плеєри та інші.&lt;br&gt;- Захист обладнання: Загартоване скло та сталеві стінки забезпечують надійний захист від зовнішніх впливів та несанкціонованого доступу.&lt;br&gt;- Офісне застосування: Прекрасно підходить для організації робочого простору, зберігання документів та офісної техніки.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Розміри: 600*450*768 мм (Ш*Г*В)&lt;br&gt;• Матеріал: Сталь товщиною 1,2 мм&lt;br&gt;• Колір чорний&lt;br&gt;• Скло: Загартоване, забезпечує прозорість та міцність&lt;br&gt;• Особливості: З замком для безпечного зберігання обладнання&lt;br&gt;• Постачання: Поставляється в розібраному вигляді для зручності транспортування та встановлення&lt;br&gt;&lt;br&gt;Шафа Merlion 15U - це стильне та функціональне рішення для організації вашого обладнання в будинку, офісі чи серверній кімнаті.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Шафа, Merlion, 600*450*768, (Ш*Г*В)мм, загартоване, скло, чорна, сталь, 12мм, замком</keywords>
+			</offer>
 			<offer id="11157" available="true" selling_type="r">
 				<name>
 					Ультразвукова ванна BAKKU BK-1200 з функцією дегазації рідини (1.6L, 60W, 40 kHz, підігрів до 80 гр. C, таймер до 99 хв.)</name>
@@ -26745,6 +26906,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Зарядний, пристрій, акумуляторів, LiFePO4, 12V(146V)4S25A, роз'єм, anderson235x125x68mm</keywords>
+			</offer>
+			<offer id="37401" available="true" selling_type="r">
+				<name>
+					Universal BMS smart плата DaLy LiFePO4 4-8S 150A з Bluetooth + CAN + активний балансир 1A</name>
+				<categoryId>17348</categoryId>
+				<price>6992.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/37401.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37401_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37401_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37401_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37401_4.png</picture>
+				<vendor>DaLy</vendor>
+				<vendorCode>37401</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">DaLy</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Universal, smart, плата, DaLy, LiFePO4, 4-8S, 150A, Bluetooth, активний, балансир</keywords>
 			</offer>
 			<offer id="24506" available="true" selling_type="r">
 				<name>
@@ -38220,28 +38404,6 @@
 				<keywords>
 					Зарядний, пристрій, універсальний, PUJIMAX, каналів, інд., підтримує, Li-ion, Ni-MH, Ni-Cd, (R6), (R03), AAAA, (R14), 2000mA</keywords>
 			</offer>
-			<offer id="6363" available="true" selling_type="r">
-				<name>
-					ДБЖ Ritar RTP850L-UX-IEC (510W) Proxima-L, LED, AVR, 3st, USB, 4xIEC-320 C14, 145-290Vac, 1x12V9Ah, plastik Case</name>
-				<categoryId>7870</categoryId>
-				<price>3950.25</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/06363.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/06363_1.png</picture>
-				<vendor>Ritar</vendor>
-				<vendorCode>6363</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Ritar</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">24</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Джерело безперебійного живлення з апроксимованою синусоїдою призначене для автономної роботи компьютерної техніки та переферійного обладнання у  офісних та житлових  приміщеннях. &lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;Номінальна потужність: 850VA / 510 Ват&lt;br&gt;Коефіцієнт потужності: 0,6&lt;br&gt;Тип вихідного сигналу: апроксимована (модифікована) синусоїда&lt;br&gt;Вхідна напруга: 175 ~ 265V AC&lt;br&gt;Нижні пороги перемикань : 145V ± 5V AC&lt;br&gt;Верхні пороги перемикань : 290V ± 5V AC                          &lt;br&gt;Час перемикання:  2 ≤ 6ms&lt;br&gt;Стабілізація (AVR): є&lt;br&gt;Частота: 50Hz / 60 Hz&lt;br&gt;Час роботи від батареї при навантаженні 200W: 5хв.&lt;br&gt;Захист від короткого замикання: є&lt;br&gt;Захист від повного розряду батареї: є&lt;br&gt;Аварійне відключення (захист від перевантаження): є&lt;br&gt;Холодний старт  :  є&lt;br&gt;Наскрізний нуль :  є&lt;br&gt;USB інтерфейс  :  є&lt;br&gt;Захист ліній зв'язку:  є&lt;br&gt;Включення / відключення звукової індикації :  -&lt;br&gt;Тип індикації:  Світлодіоди Normal / Overload / Backup&lt;br&gt;Індикатор заміни батареї: є &lt;br&gt;Герметична батарея:  12В 9 А/г &lt;br&gt;Тип запобіжника: термічний &lt;br&gt;Кількість розеток IEC-320 C14: 4&lt;br&gt;Тип корпуса: пластик ABS, колір чорний&lt;br&gt;Робоча температура: 0 - 45 ° С &lt;br&gt;&lt;br&gt;Розмір упаковки (Д*Ш*В), мм: 340х140х205&lt;br&gt;Розмір пристрою (Д*Ш*В), мм: 314х97х143&lt;br&gt;Нетто, кг: 5,3&lt;br&gt;Брутто, кг: 5,8</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Ritar, RTP850L-UX-IEC, (510W), Proxima-L, 4xIEC-320, 145-290Vac, 1x12V9Ah, plastik, Case</keywords>
-			</offer>
 			<offer id="49041" available="true" selling_type="r">
 				<name>
 					4-канальний бюджетний HDTVI/AHD/CVI/CVBS/IP відеореєстратор DS-7104HGHI-M1(C)</name>
@@ -47723,6 +47885,25 @@
 				<keywords>
 					Зарядний, пристрій, Jinyi, акумуляторів, LiFePo4, 60V(73V)20S10Aштекер, Triangle, plug, (T-tipe/C13/IEC)з, індикацієюBOX</keywords>
 			</offer>
+			<offer id="31000" available="true" selling_type="r">
+				<name>
+					Бокс міцний з ABS пластику з монтажною панеллю 500х350х190, з прозорими дверцятами, IP65</name>
+				<categoryId>30985</categoryId>
+				<price>2904.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/31000.png</picture>
+				<vendor>ADAL PANO</vendor>
+				<vendorCode>31000</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">ADAL PANO</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Бокс, міцний, пластику, монтажною, панеллю, 500х350х190, прозорими, дверцятами, IP65</keywords>
+			</offer>
 			<offer id="16653" available="true" selling_type="r">
 				<name>
 					Блок безперебійного живлення BBGP-1210 в пластиковому корпусі 12В, 10А, під 18Ач акумулятор</name>
@@ -48213,6 +48394,25 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Портативний, газовий, обігрівач-плита, Voltronic, MOBZ, 1300, керамічний, п'єзопідпалом, штуцером, зовнішній, балон, 290×265×190мм</keywords>
+			</offer>
+			<offer id="38398" available="true" selling_type="r">
+				<name>
+					Блок живлення MERLION для ноутбука ASUS 20V 12А (240 Вт) штекер 4.5*3.0мм, довжина 0,9м + кабель живлення</name>
+				<categoryId>1346</categoryId>
+				<price>2878.80</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/38398.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38398_1.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>38398</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Блок, живлення, MERLION, ноутбука, ASUS, (240, штекер, 4.5*3.0мм, довжина, кабель, живлення</keywords>
 			</offer>
 			<offer id="38397" available="true" selling_type="r">
 				<name>
@@ -56677,6 +56877,29 @@
 				<keywords>
 					Автомат, введення, резерву, (АВР), триполюсний, HDQ3-125E/3P, 230V/125A, DIN-рейку, генераторів</keywords>
 			</offer>
+			<offer id="37352" available="true" selling_type="r">
+				<name>
+					Балансир для акумуляторних батарей 24V DALY 8S 5A</name>
+				<categoryId>38723</categoryId>
+				<price>2169.60</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/37352.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37352_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37352_2.png</picture>
+				<vendor>DaLy</vendor>
+				<vendorCode>37352</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">DaLy</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Потужний активний балансир для акумуляторних батарей DALY 8S 5A (24V)&lt;br&gt;&lt;br&gt;Коли йдеться про складання ємних акумуляторних систем на 24 В (8S) ємністю від 100 до 600+ Ач, стандартні пасивні чи слабкі активні балансири на 1А перестають справлятися з розбігом осередків під навантаженням. Надпотужний активний балансир DALY 8S 5A розроблений спеціально для швидкого та ефективного вирівнювання осередків у потужних накопичувачах енергії, сонячних електростанціях, системах резервного живлення (ДБЖ) та легкому електротранспорті.&lt;br&gt;&lt;br&gt;Пристрій працює за принципом ємнісного (конденсаторного) перенесення енергії. Воно дбайливо «забирає» надлишковий заряд у більш заряджених елементів і переливає їх у просіли з ККД до 95%. Балансир практично не виділяє тепла і не витрачає енергію акумулятора марно, продовжуючи термін служби ваших дорогих осередків. &lt;br&gt;&lt;br&gt;Головні переваги та особливості:&lt;br&gt;&lt;br&gt;* Екстремальний струм балансування (до 5.0 А): Максимальний струм 5 ампер дозволяє оперативно усувати навіть сильний розбаланс на важких промислових елементах живлення великої ємності.&lt;br&gt;* Герметичний вологозахищений корпус: Плата балансира укладена в міцний пластиковий корпус фірмового червоного кольору і повністю залита компаундом. Це гарантує надійний захист електронних компонентів від вологи, пилу, вібрацій та механічних пошкоджень.&lt;br&gt;* Постійний інтелектуальний моніторинг: Балансир активний завжди – у процесі заряду батареї, під час інтенсивного розряду під навантаженням, а також у режимі очікування (при виявленні різниці напруги між комірками).&lt;br&gt;* Універсальність з хімії елементів: Модуль відмінно працює з усіма популярними типами літію в конфігурації 8S - як з класичними літійними комірками (LiIon), так і зі стабільними залізофосфатними елементами (LiFePO4). &lt;br&gt;&lt;br&gt;&lt;br&gt;Виробник DALY &lt;br&gt;Кількість осередків у складанні (S) 8S (для систем на 24 В) &lt;br&gt;Підтримувана хімія LiFePO4, LiIon &lt;br&gt;Принцип роботи Активне (конденсаторне перенесення заряду) &lt;br&gt;Максимальний струм балансування до 5.0 А (динамічний, залежить від дельти напруги) &lt;br&gt;Точність балансування ±2-5 мВ &lt;br&gt;Рекомендована ємність акумулятора від 80 до 600+ Ач &lt;br&gt;Клас захисту корпусу Герметичний (пилу та вологозахищений)</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Балансир, акумуляторних, батарей, DALY</keywords>
+			</offer>
 			<offer id="39716" available="true" selling_type="r">
 				<name>
 					Термозбіжна трубка 300,0 мм, робоча температура: від -50°C до +125°C, синя, 2кг, рулон</name>
@@ -64172,25 +64395,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Бездротове, реле, сухим, контактом, Ajax, Relay, (12В), керування, приладами</keywords>
-			</offer>
-			<offer id="14534" available="true" selling_type="r">
-				<name>
-					Бездротове реле із сухим контактом Ajax WallSwitch (220В) для керування приладами</name>
-				<categoryId>16610</categoryId>
-				<price>1834.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/14534.png</picture>
-				<vendor>Ajax</vendor>
-				<vendorCode>14534</vendorCode>
-				<param name="Виробник">Ajax</param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Пристрій підключається безпосередньо до мережі 110/230 В і замикає-розмикає ланцюг по команді. Реле витримує навантаження до 3 кВт, цього достатньо для підключення дуже ненажерливого приладу. Можливо, про таку особливість приладу стане відомо саме завдяки WallSwitch – пристрій показує енергоспоживання у додатку Ajax.&lt;br&gt;Surge protection icon&lt;br&gt;Захищає прилади від перевищення струму та стрибків напруги&lt;br&gt;Impulse bistable icon&lt;br&gt;Працює в бістабільному чи імпульсному режимі&lt;br&gt;Energy statistics icon&lt;br&gt;Дозволяє контролювати витрати електроенергії&lt;br&gt;&lt;br&gt;Без зайвих зусиль&lt;br&gt;&lt;br&gt;Підключення WallSwitch до хаба займає менше хвилини - достатньо вважати QR-код додатком Ajax. Мініатюрне реле (39×33×18 мм) легко розмістити в поглибленому підрозетнику, корпусі електроприладу або електричному щиті. Гнучка зовнішня антена забезпечить стабільність зв'язку.&lt;br&gt;&lt;br&gt;Технічні характеристики&lt;br&gt;&lt;br&gt;Класифікація&lt;br&gt;Блок релейний радіоканальний&lt;br&gt;Тип пристрою&lt;br&gt;Радіокерований&lt;br&gt;Спосіб встановлення&lt;br&gt;У підрозетник&lt;br&gt;Сумісність&lt;br&gt;Працює тільки з хабами Ajax та ретрансляторами&lt;br&gt;Виконавчий елемент&lt;br&gt;Реле&lt;br&gt;Захист по напрузі&lt;br&gt;Для мереж 230 В: max - 264 В, min - 161 В&lt;br&gt;Для мереж 110 В: max - 126 В, min - 77 В&lt;br&gt;Термін служби реле&lt;br&gt;200 000 включень&lt;br&gt;Максимальний струм навантаження&lt;br&gt;13 A&lt;br&gt;Захист по макс. струму&lt;br&gt;Є (13 А)&lt;br&gt;Захист по макс. температурі&lt;br&gt;&gt;65°C у підрозетнику&lt;br&gt;Допустима потужність&lt;br&gt;резистивне навантаження при 230 В - до 3 кВт&lt;br&gt;резистивне навантаження при 110 В - до 1,5 кВт&lt;br&gt;Функція лічильника електроенергії&lt;br&gt;Є&lt;br&gt;Контроль параметрів&lt;br&gt;Струм, напруга, споживана потужність&lt;br&gt;Час доставки сигналу тривоги&lt;br&gt;0,15 с&lt;br&gt;живлення&lt;br&gt;110-230±10% 50/60 Гц&lt;br&gt;Режими роботи&lt;br&gt;Імпульсний (версія прошивки 5.54.1.0 і вище. Дата виробництва від 5 березня 2020 року)&lt;br&gt;Бістабільний&lt;br&gt;Стан контакту&lt;br&gt;Нормально розімкнуто&lt;br&gt;Нормально замкнутий&lt;br&gt;Тривалість імпульсу, що налаштовується&lt;br&gt;0,5-255 с&lt;br&gt;Радіопротокол Jeweller&lt;br&gt;Дальність зв'язку з централлю - до 1000 м на відкритому просторі&lt;br&gt;Двосторонній зв'язок між пристроями&lt;br&gt;Робочі частоти - 868,0 - 868,6 МГц&lt;br&gt;Саморегульована потужність радіосигналу - до 25 мВт&lt;br&gt;Блокове шифрування, що базується на алгоритмі AES&lt;br&gt;Період опитування реле - 12 - 300 секунд&lt;br&gt;&lt;br&gt;Дізнайтесь більше про Jeweller &gt;&lt;br&gt;Діапазон робочих температур&lt;br&gt;Від 0°С до +64°С&lt;br&gt;Допустима вологість&lt;br&gt;До 75%&lt;br&gt;Антисаботаж&lt;br&gt;Захист від підробки&lt;br&gt;Оповіщення про глушіння&lt;br&gt;клас захисту&lt;br&gt;IP20&lt;br&gt;Віддалене налаштування та тестування&lt;br&gt;+&lt;br&gt;Розміри&lt;br&gt;39×33×18 мм&lt;br&gt;Вага&lt;br&gt;30 г&lt;br&gt;Гарантія&lt;br&gt;Змінюємо та ремонтуємо протягом 24 місяців з дати продажу.&lt;br&gt;Комплектація&lt;br&gt;WallSwitch&lt;br&gt;монтажний комплект&lt;br&gt;Інструкція&lt;br&gt;Строк служби&lt;br&gt;10 років</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Бездротове, реле, сухим, контактом, Ajax, WallSwitch, (220В), керування, приладами</keywords>
 			</offer>
 			<offer id="26291" available="true" selling_type="r">
 				<name>
@@ -76788,6 +76992,25 @@
 				<keywords>
 					плата, Daly, 10S36V40A, Li-іon, 10S., (max.42V)., Discharge, 40A., Charge, 40A., Balance, 30mA., &lt;20mΩ., NTC., TEMP, control., 75x48x14мм</keywords>
 			</offer>
+			<offer id="43382" available="true" selling_type="r">
+				<name>
+					Складні сходи 80см, до 100кг, 3 сходинки з гумовими килимками, металеві, 4кг, Box</name>
+				<categoryId>43343</categoryId>
+				<price>1413.75</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/43382.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/43382_1.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>43382</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Складні, сходи, 80см, 100кг, сходинки, гумовими, килимками, металеві</keywords>
+			</offer>
 			<offer id="45239" available="true" selling_type="r">
 				<name>
 					Кишеня зовнішня M8NVME, Type-C 3.1 A-C 10 Гбіт/с, M.2/NVME Протокол: M.2 NVME Single Protocol, Контролер: 9210/583, з охолодженням, Gray</name>
@@ -76829,6 +77052,25 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Балансир, активний, Sunkko, BAL-8S-1.2A, Lifepo4, Li-ion, 6–8S, 62*34mm</keywords>
+			</offer>
+			<offer id="38032" available="true" selling_type="r">
+				<name>
+					Акумуляторна батарея MERLION ORBUS GLO12120F2 12 V 12 Ah ( 150 x 98 x 95 (100) ) BLUE Q6/252</name>
+				<categoryId>38028</categoryId>
+				<price>1413.75</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/38032.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>38032</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Акумуляторна, батарея, MERLION, ORBUS, GLO12120F2, (100), BLUE, Q6/252</keywords>
 			</offer>
 			<offer id="40651" available="true" selling_type="r">
 				<name>
@@ -78784,6 +79026,30 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Акумуляторна, батарея, Ultracell, UL9-12, (151, White, Q8/420</keywords>
+			</offer>
+			<offer id="30987" available="true" selling_type="r">
+				<name>
+					Бокс міцний з ABS пластику з монтажною панеллю 350х250х150, IP65</name>
+				<categoryId>30985</categoryId>
+				<price>1362.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/30987.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/30987_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/30987_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/30987_3.png</picture>
+				<vendor>ADAL PANO</vendor>
+				<vendorCode>30987</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">ADAL PANO</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Матеріал виготовлення:&lt;br&gt;&lt;br&gt;корпус: АБС-пластик;&lt;br&gt;дверцята: АБС-пластик;&lt;br&gt;ущільнювач: поліуретанова піна;&lt;br&gt;монтажна панель: оцинкована сталь.&lt;br&gt;&lt;br&gt;Особливості конструкції:&lt;br&gt;&lt;br&gt;-Ударострокове виконання IK10;&lt;br&gt;-виготовлені з матеріалу, стійкого до UV-випромінювання, корозії та плісняви;&lt;br&gt;-Зручний монтаж обладнання завдяки знімній монтажній панелі;&lt;br&gt;-можуть встановлюватися у приміщеннях з високим рівнем вологості або зі значним вмістом пилу та на відкритому повітрі;&lt;br&gt;-широка сфера застосування;&lt;br&gt;-комплектація: монтажна панель, ключ, набір для кріплення (пластикові кронштейни для кріплення корпусу до стіни 4 шт.)&lt;br&gt;&lt;br&gt;Товщина монтажної панелі, мм -1&lt;br&gt;Ударостійкість - IK 10&lt;br&gt;Ступінь захисту - IP 65&lt;br&gt;Висота, мм 350&lt;br&gt;Ширина, мм 250&lt;br&gt;Глибина, мм 150&lt;br&gt;Тип виконання корпусів навісний&lt;br&gt;Колір (АБС пластикату) - світло-сірий&lt;br&gt;Діапазон робочих температур, ⁰С -40...+70</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Бокс, міцний, пластику, монтажною, панеллю, 350х250х150, IP65</keywords>
 			</offer>
 			<offer id="30470" available="true" selling_type="r">
 				<name>
@@ -86937,6 +87203,28 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Набір, викруток, BAKKU, BK-3034, (Ручка, 34насадок)</keywords>
+			</offer>
+			<offer id="7514" available="true" selling_type="r">
+				<name>
+					Патч-панель RITAR 24 порти UTP DUAL кат 5Е 19 "1U НЕ екранована чорна Q25</name>
+				<categoryId>20810</categoryId>
+				<price>1170.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/07514.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/07514_1.png</picture>
+				<vendor>Ritar</vendor>
+				<vendorCode>7514</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Ritar</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Патч-панель "RITAR" - необхідна для побудови надійної та зручної кабельної системи в офісі або на підприємстві. Ідеально встановлюється у комутаційній стійці чи шафі, за рахунок спеціальних вушок кріплення. Кожен конектор має своє посадкове місце з номером.&lt;br&gt;&lt;br&gt;особливості:&lt;br&gt;• із заднім організатором кабелю&lt;br&gt;• надійна фіксація конекторів&lt;br&gt;• зручні вушка кріплення&lt;br&gt;• пронумеровані роз'єми&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• тип установки - стійки/шафи 1U, 19" дюймів&lt;br&gt;• інтерфейс – RJ-45&lt;br&gt;• категорія - 5E&lt;br&gt;• кількість портів – 24 шт.&lt;br&gt;• Екран - UTP (неекранована)&lt;br&gt;• матеріал корпусу – метал&lt;br&gt;• колір чорний</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Патч-панель, RITAR, порти, DUAL, екранована, чорна</keywords>
 			</offer>
 			<offer id="16547" available="true" selling_type="r">
 				<name>
@@ -98373,6 +98661,25 @@
 				<keywords>
 					Комплект, роз'ємів, (тато+мама), SRDB-100С, 100А, 1500V, IP67, Black</keywords>
 			</offer>
+			<offer id="38030" available="true" selling_type="r">
+				<name>
+					Акумуляторна батарея MERLION ORBUS GLO1290F2 12 V 9 Ah (150 x 65 x 95 (100)) BLUE Q10/420</name>
+				<categoryId>38028</categoryId>
+				<price>1025.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/38030.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>38030</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Акумуляторна, батарея, MERLION, ORBUS, GLO1290F2, (150, (100)), BLUE, Q10/420</keywords>
+			</offer>
 			<offer id="41137" available="true" selling_type="r">
 				<name>
 					Автоорганайзер CABULE на передні сидіння, 4 відділення. Кріплення на передні сидіння до підголівників. Матеріал PV-шкіра. 35x28х7, 5 см. Бежевий</name>
@@ -102298,6 +102605,25 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Рюкзак, спортивний, Huwai60-R, полієстр, водонепроникний, зносостійкий, зниженням, навантаження, червоний</keywords>
+			</offer>
+			<offer id="45025" available="true" selling_type="r">
+				<name>
+					Рюкзак спортивний Huwai60-B, полієстр, водонепроникний, зносостійкий, зі зниженням навантаження, 60L, чорний, Q5</name>
+				<categoryId>38841</categoryId>
+				<price>985.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/45025.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>45025</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Рюкзак, спортивний, Huwai60-B, полієстр, водонепроникний, зносостійкий, зниженням, навантаження, чорний</keywords>
 			</offer>
 			<offer id="45023" available="true" selling_type="r">
 				<name>
@@ -107438,6 +107764,28 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Набір, предметів, барбекю, 38.2x35cm, 1.017</keywords>
+			</offer>
+			<offer id="28346" available="true" selling_type="r">
+				<name>
+					Блок живлення MERLION для ноутбука LENOVO 65W штекер Type-C, довжина 0,9м + кабель живлення</name>
+				<categoryId>1310</categoryId>
+				<price>913.95</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/28346.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/28346_1.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>28346</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Блок живлення MERLION для ноутбука LENOVO 65W&lt;br&gt;&lt;br&gt;1. Потужність: 65 Ватт.&lt;br&gt;2. Штекер: Type-C.&lt;br&gt;3. Довжина кабелю: 0,9 метра.&lt;br&gt;&lt;br&gt;Цей блок живлення призначений для ноутбуків HP та забезпечує електроживлення потужністю 65 Ватт. Він оснащений штекером Type-C, який сумісний із відповідними роз'ємами на ноутбуках HP. Довжина кабелю становить 0,9 метра, що зазвичай достатньо для зручного підключення ноутбука до розетки.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Блок, живлення, MERLION, ноутбука, LENOVO, штекер, Type-C, довжина, кабель, живлення</keywords>
 			</offer>
 			<offer id="28272" available="true" selling_type="r">
 				<name>
@@ -113880,6 +114228,31 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Мережевий, фільтр, ТВ-Т09, розетки, перетин, 3х075мм, 3000W, White-grey</keywords>
+			</offer>
+			<offer id="32140" available="true" selling_type="r">
+				<name>
+					Мультиметр ANENG A3004, вимірювання: V, A, C, R, F</name>
+				<categoryId>31996</categoryId>
+				<price>826.20</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/32140.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32140_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32140_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32140_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32140_4.png</picture>
+				<vendor>ANENG</vendor>
+				<vendorCode>32140</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">ANENG</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Компактний цифровий мультиметр ANENG A3004 - це висококласний, портативний мультиметр, який дозволяє вимірювати постійну та змінну напругу, силу струму, опір та ємність. Також має функцію продзвонювання ланцюгів, тесту напівпровідників та безконтактний детектор напруги. Інструмент оснащений цифровим дисплеєм з підсвічуванням, що дозволяє легко читати показання в темряві.&lt;br&gt;Має функцію автоматичного вимкнення після 15 хвилин бездіяльності. Також він оснащений додатковим ліхтариком. При вимірі електричних величин цей прилад автоматично визначає їх діапазон. Для живлення пристрою використовуються дві батареї типу ААА (НІ В КОМПЛЕКТІ).&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Матеріал корпусу: високоміцний та вогнестійкий ABS пластик.&lt;br&gt;- Напруга постійного струму DC: 400 мВ/4/40/400/600 В.&lt;br&gt;- Напруга змінного струму AC: 4/40/400/600 В.&lt;br&gt;- Сила постійного струму: 40мА/200мА.&lt;br&gt;- Сила змінного струму: 40мА/200мА.&lt;br&gt;- Опір: 400/4к/40к/400к/4М/40М.&lt;br&gt;- Місткість: 4 нФ/40 нФ/400 нФ/4 мкФ/40 мкФ/400 мкФ/4 мФ.&lt;br&gt;- Тест напівпровідників: 4 ст.&lt;br&gt;- Продзвонювання ланцюгів: до 400 Oм.&lt;br&gt;&lt;br&gt;Комплектація: тестер, щуп, посібник користувача, коробка.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Мультиметр, ANENG, A3004, вимірювання:</keywords>
 			</offer>
 			<offer id="10268" available="true" selling_type="r">
 				<name>
@@ -139420,29 +139793,6 @@
 				<keywords>
 					Геймпад, USB-908, Double, Shock, (Black), Blister</keywords>
 			</offer>
-			<offer id="9704" available="true" selling_type="r">
-				<name>
-					Радиоприемник GOLON RX-608, LED, 2x3W, FM радио, AUX, корпус пластмасс, Black/Brown, BOX</name>
-				<categoryId>29522</categoryId>
-				<price>578.55</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/09704.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/09704_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/09704_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/09704_3.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>9704</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Відмінний стильний радіоприймач, з сучасним дизайном стане відмінним подарунком для дачників, мандрівників, любителів відпочивати на природі.&lt;br&gt;Телескопічна антена добре зловить сигнал навіть у найвіддаленіших місцях.&lt;br&gt;Працювати таке радіо зможе як від мережі, так і від батарейок.&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;&lt;br&gt;Частотний діапазон:&lt;br&gt;• FM 64-108MHz,&lt;br&gt;• SW 1-2 3.0-21.0MHz,&lt;br&gt;• AM 530-1600KHz&lt;br&gt;&lt;br&gt;робота від мережі 220V / 50Hz&lt;br&gt;механічне регулювання гучності;&lt;br&gt;радіо, механічний пошук частот;&lt;br&gt;працює від мережі і батарейок;&lt;br&gt;&lt;br&gt;Розміри: 105х160х60 мм&lt;br&gt;Вага: 490 грам;</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Радиоприемник, GOLON, RX-608, 2x3W, радио, корпус, пластмасс, Black/Brown</keywords>
-			</offer>
 			<offer id="38845" available="true" selling_type="r">
 				<name>
 					Миша бездротова HOCO GM29, 1600DPI, 2.4GHZ, Black/Transparet, Blister</name>
@@ -140685,6 +141035,30 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Мережевий, фільтр, Meilepai, розеток, кнопка, включення, індикатором, 3х075, 2500W, White</keywords>
+			</offer>
+			<offer id="35822" available="true" selling_type="r">
+				<name>
+					Цвяхи монтажні піроксилінові, 7,3 * 43мм, затискач для труб міні 16мм, 100 штук в упаковці, ціна за упаковку</name>
+				<categoryId>35792</categoryId>
+				<price>573.75</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/35822.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35822_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35822_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35822_3.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>35822</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис: Цвяхи монтажні піроксилінові, міні 16мм, затискач для труб призначений для кріплення труб та інших конструкцій.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: цвях&lt;br&gt;- Матеріал: піроксиліновий&lt;br&gt;- Розмір: міні, 16мм&lt;br&gt;- Застосування: для кріплення труб&lt;br&gt;- У комплекті: затискач для труб&lt;br&gt;- Розміри упаковки	190х115х100</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Цвяхи, монтажні, піроксилінові, 43мм, затискач, труб, міні, 16мм, штук, упаковці, ціна, упаковку</keywords>
 			</offer>
 			<offer id="35819" available="true" selling_type="r">
 				<name>
@@ -142396,6 +142770,30 @@
 				<keywords>
 					Набір, HOCO, CS113A, кабель, Type-C/Type-C, 1xUSB-C, PD40W+QC3.0, кабель, Black</keywords>
 			</offer>
+			<offer id="9078" available="true" selling_type="r">
+				<name>
+					Інструмент HT-914B професійний для закладення кабелю в модулі, патч панелі, розетки і бокси з ножами типу 110 &amp; BK,</name>
+				<categoryId>9953</categoryId>
+				<price>567.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/09078.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/09078_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/09078_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/09078_3.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>9078</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Інструмент HT-914B – важливий помічник при створенні комп'ютерних мереж! Призначений для закладення кабелю в модулі, патч панелі, розетки, бокси з ножами типу: 110 &amp; BK,&lt;br&gt;&lt;br&gt;особливості:&lt;br&gt;• швидка заміна ножа (багаторазовий)&lt;br&gt;• корпус не ковзає в руках&lt;br&gt;• у рукоятці знаходиться відділ для лез&lt;br&gt;• вбудований гачок та щуп для роботи з проводами&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Корпус – пластик&lt;br&gt;• Підходить для контактів – 110 &amp; BK&lt;br&gt;• Регульований 2-х позиційний ударний механізм&lt;br&gt;• Колір синій&lt;br&gt;• Кількість в упаковці – 1 шт.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Інструмент, HT-914B, професійний, закладення, кабелю, модулі, патч, панелі, розетки, бокси, ножами, типу</keywords>
+			</offer>
 			<offer id="18402" available="true" selling_type="r">
 				<name>
 					Муфта оптична, холодна герметизація 12 волокон XPP</name>
@@ -142521,6 +142919,26 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Мультиметр, BAKKU, BK-A830L, Вимірювання:, (133*90*45), 0.2кг, (118*70*30)</keywords>
+			</offer>
+			<offer id="4664" available="true" selling_type="r">
+				<name>
+					Налобний Ліхтарик Bailong BL-2188B-T6, Cree XML-T, 3 реж., Zoom, корпус-алюміній, водостійкий, ударостійкий, 18650 ак-тор, USB кабель, BOX</name>
+				<categoryId>5211</categoryId>
+				<price>567.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/04664.png</picture>
+				<vendor>BAILONG</vendor>
+				<vendorCode>4664</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">BAILONG</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">2</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Налобний ліхтарик Bailong BL-2188B-T6 - відрізняється від попередніх моделей високою потужністю. Ліхтар працює на світлодіоді Cree XML-T, що дозволяє освітити простір до 1000 метрів в режимі узко- наведенего променю. Корпус ліхтаря виготовлений з прочного ударостійкого та водостійкого алюмінію, із захистом від корозії. Так що хоч в сніг хоч в дощ, ліхтар тебе тебе не підведе. Він має 3 режими світіння і ремені для кріплення на голові. Розберімось навіщо вам цей ліхтарик.. Якщо ви ремонтуєте електрику, покладіть ліхтар на голову! А руки вільні й прекрасно освітлений вид робочої зони. Ви любите піші походи, риболовлю або гори? Ви любите їздити на велосипеді або вечірні пробіжки? Ви інсталятор, будівельник, рятувальник?  У всьому цьому вам допоможе налобний ліхтар. Ця модель також має функцію фокусування, яка допоможе вам налаштувати необхідний рівень і діапазон освітлення. Зробити це досить легко за допомогою поворотного кільця з фіксатором. Якщо ви заблукали або в біді, увімкніть режим стробоскопа і наведіть ліхтар на небо, він може визначити ваше місцеперебування.&lt;br&gt;&lt;br&gt;Переваги налобного ліхтаря;&lt;br&gt;* Він компактний. Ви можете покласти його в рюкзак або сумку.&lt;br&gt;* Він має тривалий термін служби від акумуляторів&lt;br&gt;* Звільняє руки, щоб мати можливість виконувати різні завдання&lt;br&gt;* Універсальність&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;* Светодіод Cree XML-T6&lt;br&gt;* Колькість режимів - 3 (100% / 50% / стробоскоп)&lt;br&gt;* Світловий поток- люмен 1200&lt;br&gt;* Дальність світлового потоку, м 200&lt;br&gt;* Фокусировка (Zoom) - є&lt;br&gt;* Час безперервної роботи -  ч 5-7&lt;br&gt;* Матеріал корпусу - Анодирований алюміній&lt;br&gt;* Живлення - Аккумулятор 2 * 18650&lt;br&gt;* Дліна ліхтарика - (мм.) 80&lt;br&gt;* Діаметр лінзи - (мм) 21&lt;br&gt;* Вага -  265 г&lt;br&gt;&lt;br&gt;&lt;br&gt;Комплектація&lt;br&gt;* Ліхтарик BL-2188B-T6,&lt;br&gt;* акумулятор Bailong 2 * 18650,&lt;br&gt;* подарочна картонна коробка</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Налобний, Ліхтарик, Bailong, BL-2188B-T6, Cree, XML-T, реж., Zoom, корпус-алюміній, водостійкий, ударостійкий, 18650, ак-тор, кабель</keywords>
 			</offer>
 			<offer id="18683" available="true" selling_type="r">
 				<name>
@@ -143796,6 +144214,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Зарядний, пристрій, Jinyi, акумуляторів, Li-ion, 24V(294V)7S2Aштекер, 5.5/2.5з, індикацієюBOX</keywords>
+			</offer>
+			<offer id="43510" available="true" selling_type="r">
+				<name>
+					Цифровий вимірювач вологості деревини MT10, 0~99.9%,точність0.5%,похибка±0.1%,black, без батареї</name>
+				<categoryId>32367</categoryId>
+				<price>564.05</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/43510.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/43510_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/43510_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/43510_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/43510_4.png</picture>
+				<vendor>Mayilon</vendor>
+				<vendorCode>43510</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Mayilon</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Цифровий, вимірювач, вологості, деревини, MT10, 0~99.9%точність0.5%похибка±0.1%black, батареї</keywords>
 			</offer>
 			<offer id="44084" available="true" selling_type="r">
 				<name>
@@ -146466,6 +146907,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Мініатюрний, блок, живлення, BGW-1215, імпульсний, 12В/1.5А, одноканальний, монтажу, підрозетник</keywords>
+			</offer>
+			<offer id="31724" available="true" selling_type="r">
+				<name>
+					Налобний ліхтарик Voltronic K352,1 Cob, 3 Led red, 5 режими, корпус-пластик, водостійкий, ip44, живлення АКБ вбудований, USB Type-С - кабель, 6500K, BOX</name>
+				<categoryId>30105</categoryId>
+				<price>552.45</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/31724.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31724_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31724_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31724_3.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>31724</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Тип ліхтаря: налобний&lt;br&gt;Виробник: Voltronic&lt;br&gt;Модель: K352&lt;br&gt;Кількість діодів: 4&lt;br&gt;Тип світлодіода: Cob/3 red&lt;br&gt;&lt;br&gt;Кількість режимів: 5 (COB100%50%/Flash/Red 100%/Flash)&lt;br&gt;Яскравість: 300люмен&lt;br&gt;Спецрежими: ні&lt;br&gt;Потужність: 25W&lt;br&gt;Дальність: 70 м&lt;br&gt;Час роботи від батареї: 2-4 години&lt;br&gt;Час зарядки: 1-2 години&lt;br&gt;Діаметр голови мм: 75x45 пластик&lt;br&gt;Герметичність: IP44&lt;br&gt;Тип акумулятора: Li-ion вбудований&lt;br&gt;Місткість акумулятора мАг: 8800 / 3.7V&lt;br&gt;Метод заряджання: USB Type-З кабель&lt;br&gt;Матеріал корпусу: пластик + пластикова оптична лінза&lt;br&gt;Колір корпусу:&lt;br&gt;Вага: 70гр&lt;br&gt;&lt;br&gt;Комплектація: ліхтар, USB Type-З кабель</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Налобний, ліхтарик, Voltronic, K3521, режими, корпус-пластик, водостійкий, ip44, живлення, вбудований, Type-С, кабель, 6500K</keywords>
 			</offer>
 			<offer id="36022" available="true" selling_type="r">
 				<name>
@@ -152954,6 +153418,30 @@
 				<keywords>
 					Кухонний, набір, предметів, віночок, лопатки, пензель, Green</keywords>
 			</offer>
+			<offer id="25401" available="true" selling_type="r">
+				<name>
+					Налобний Ліхтарик Bailong BL-6699 Т6, Q5 Cree, 3 реж., Zoom, корпус-пластик, водостійкий, ударостійкий, 18650 акумулятор СЗУ+ АЗУ, 80*45mm, BOX</name>
+				<categoryId>5211</categoryId>
+				<price>508.95</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/25401.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/25401_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/25401_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/25401_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/25401_4.png</picture>
+				<vendor>BAILONG</vendor>
+				<vendorCode>25401</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">BAILONG</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Особливості Bailong BL-6699:&lt;br&gt;Світлодіод(и) - T6;&lt;br&gt;Світловий потік – 1000 люмен;&lt;br&gt;Тип фокусування – Висувний механізм;&lt;br&gt;Харчування – 18650 – 2 шт;&lt;br&gt;Комплектація - Ліхтар/АКБ - 2 шт/ АЗУ/СЗУ/Коробка;</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Налобний, Ліхтарик, Bailong, BL-6699, Cree, реж., Zoom, корпус-пластик, водостійкий, ударостійкий, 18650, акумулятор, СЗУ+, 80*45mm</keywords>
+			</offer>
 			<offer id="26859" available="true" selling_type="r">
 				<name>
 					Мікрофон петлічний  iKAKU KSC-764 MAILI Lightning, Box</name>
@@ -157401,30 +157889,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Лопатка, розбирання, ремонту, мобільної, електроніки, BAKKU, BK-7277, Blister-box</keywords>
-			</offer>
-			<offer id="44741" available="true" selling_type="r">
-				<name>
-					Модульний перекидний автомат трипозиційний (перекидний автомат) YRO YMTS-63, 2P 63A AC230V, DIN, 81*36*44.8mm</name>
-				<categoryId>41560</categoryId>
-				<price>491.55</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/44741.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/44741_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/44741_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/44741_3.png</picture>
-				<vendor>YRO</vendor>
-				<vendorCode>44741</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">YRO</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">3</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Перемикач трипозиційний YMTS-63N (2Р) 63A AC – надійний електричний компонент, призначений для забезпечення стабільного перемикання між трьома різними положеннями. Цей пристрій здатний витримувати навантаження до 63 ампер, що робить його ідеальним для використання в промислових та комерційних системах електропостачання. Переваги перемикача включають високу зносостійкість, довговічність, а також зручність в експлуатації завдяки зрозумілому інтерфейсу. Використання високоякісних матеріалів гарантує безпечну роботу та мінімальні втрати енергії. Це оптимальний вибір для тих, хто шукає надійне рішення для керування електричними мережами.&lt;br&gt;Характеристики перемикача I-0-II на генератор&lt;br&gt;Кількість полюсів: 2&lt;br&gt;Номінальний струм: 63  А&lt;br&gt;Робоча напруга змінного струму: 230 В/400 В&lt;br&gt;Частота: 50 Гц&lt;br&gt;Вимикаюча здатність при короткому замиканні (Icw): 0,48 кА&lt;br&gt;Номінальна комутаційна здатність: 0,8 кА&lt;br&gt;Перетин підключається. .. 16 мм кв&lt;br&gt;Температура експлуатації: від -25 до 55 ° C&lt;br&gt;Механічна зносостійкість: 30 000 циклів&lt;br&gt;Електрична зносостійкість: 10 000 циклів</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Модульний, перекидний, автомат, трипозиційний, (перекидний, автомат), YMTS-63, AC230V, 81*36*44.8mm</keywords>
 			</offer>
 			<offer id="36613" available="true" selling_type="r">
 				<name>
@@ -163266,6 +163730,27 @@
 				<keywords>
 					Твердотельне, реле, Fofer, SSR-60AA, 24-380В</keywords>
 			</offer>
+			<offer id="3607" available="true" selling_type="r">
+				<name>
+					Набір інструментів BAKKU BK-6312 (Ручка + 12насадок + пінцет прямий), Box</name>
+				<categoryId>11256</categoryId>
+				<price>449.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/03607.png</picture>
+				<vendor>BAKU</vendor>
+				<vendorCode>3607</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">BAKU</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Набір інструментів BAKKU BK-6312 - складається з 14 предметів, які забезпечать якісні точні роботи з ремонту гаджетів та пристроїв із дуже маленькими болтиками. На кожен маленький болтик у наборі є викрутка, тому майстер на два рази впорається з будь-якими завданнями.&lt;br&gt;&lt;br&gt;У наборі:&lt;br&gt;• рукоятка з прогумованою вставкою для викруток&lt;br&gt;• зіркоподібна викрутка (Torx) T2&lt;br&gt;• зіркоподібна викрутка (Torx) T3&lt;br&gt;• зіркоподібна викрутка (Torx) T4&lt;br&gt;• зіркоподібна викрутка (Torx) T5&lt;br&gt;• зіркоподібна викрутка (Torx) T6&lt;br&gt;• хрестова викрутка PH000, PH00, PH0&lt;br&gt;• трикутна викрутка 2.3;&lt;br&gt;• трилисник Y0&lt;br&gt;• двозуба вилка M2,6;&lt;br&gt;• пряма викрутка (SL) 2&lt;br&gt;• пінцет прямий&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Матеріал: сталь&lt;br&gt;• Для точних робіт: так&lt;br&gt;• Кількість в упаковці: 14 шт.&lt;br&gt;• Упаковка: коробка</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Набір, інструментів, BAKKU, BK-6312, (Ручка, 12насадок, пінцет, прямий)</keywords>
+			</offer>
 			<offer id="46294" available="true" selling_type="r">
 				<name>
 					СЗУ 110-240V HOCO C162A 1xUSB-C, PD40W, White, Blister</name>
@@ -164768,6 +165253,29 @@
 				<keywords>
 					Гірлянда, Зірки, Кулі, White, 80шт, метрів, прозора, ізоляція, живлення, 220V</keywords>
 			</offer>
+			<offer id="42787" available="true" selling_type="r">
+				<name>
+					Спортивна термопляшка Merlion, об'єм 500 мл., подвійна кришка, колба з нержавіючої сталі, біла</name>
+				<categoryId>44913</categoryId>
+				<price>435.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/42787.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/42787_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/42787_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/42787_3.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>42787</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Спортивна термопляшка Merlion об’ємом 500 мл — місткий і зручний аксесуар для активного способу життя. Оснащена подвійною кришкою для надійного закриття та комфортного використання. Колба з нержавіючої сталі ефективно зберігає температуру напоїв. Білий колір надає пляшці свіжого та універсального вигляду, що підходить для спорту і повсякденних занять.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Спортивна, термопляшка, Merlion, об'єм, подвійна, кришка, колба, нержавіючої, сталі, біла</keywords>
+			</offer>
 			<offer id="42786" available="true" selling_type="r">
 				<name>
 					Спортивна термопляшка Merlion, об'єм 500 мл., подвійна кришка, колба з нержавіючої сталі, синя</name>
@@ -165340,6 +165848,27 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Акумуляторна, батарея, RITAR, RT613, Gray, Case, 1.3Ah, 97х24х, (58)</keywords>
+			</offer>
+			<offer id="10398" available="true" selling_type="r">
+				<name>
+					Акумуляторна батарея MERLION AGM GP655F1 6 V 5.5Ah ( 70 x 47 x 100 (105)), 0.75 kg, Grey, Q20/2400</name>
+				<categoryId>16589</categoryId>
+				<price>435.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/10398.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>10398</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Акумуляторна батарея MERLION AGM GP655F1 – надійний електричний компаньйон для ваших пристроїв. Має міцний гермітичний корпус, який прослужить довго і щасливо.&lt;br&gt;&lt;br&gt;Застосування:&lt;br&gt;• у системах резервного освітлення&lt;br&gt;• у складі систем відеоспостереження, сигналізації, контролю доступу&lt;br&gt;• у мережах пожежно-охоронних автоматизованих комплексів&lt;br&gt;• телекомунікаційне обладнання&lt;br&gt;• електричні іграшки&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• тип батареї – AGM&lt;br&gt;• напруга – 6 V&lt;br&gt;• ємність – 5,5 Ah&lt;br&gt;• тип клем - F1&lt;br&gt;• максимальний зарядний струм – 1,35 A&lt;br&gt;• вага – 0,75 кг (Допуск ± 5,0%)&lt;br&gt;• розміри – 70x47x100 мм</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Акумуляторна, батарея, MERLION, GP655F1, 5.5Ah, (105)), 0.75, Grey, Q20/2400</keywords>
 			</offer>
 			<offer id="20918" available="true" selling_type="r">
 				<name>
@@ -171837,28 +172366,6 @@
 				<keywords>
 					Решітка-гриль, високим, бортом, 30x23, ручка, дерев'яною, вставкою</keywords>
 			</offer>
-			<offer id="34475" available="true" selling_type="r">
-				<name>
-					Модульний перекидний автомат трипозиційний (перекидний автомат) Voltronic SF219G-2P-63A із загальним виходом, прозора кришка</name>
-				<categoryId>41560</categoryId>
-				<price>397.30</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/34475.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34475_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>34475</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">3</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Автоматичний перемикач Voltronic – якісний виріб, який використовується для ручного перемикання з основного джерела лінії електропостачання 220 вольт на резервну. Цей прилад перемикає фазу та нуль одночасно. Лінії, що вводяться, приєднуються знизу, навантаження приєднується зверху.&lt;br&gt;&lt;br&gt;У разі використання цих комутаційних пристроїв немає ризику замикання між джерелами електропостачання. При аварійній ситуації перемикач введення резерву переводять у нейтральне положення, що забезпечує неможливість з'єднання двох незалежних ліній електропостачання.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Номінальна напруга: 220V&lt;br&gt;• Номінальний струм: 63А&lt;br&gt;• Кількість полюсів: 2P&lt;br&gt;• Механічний термін служби: 10 000 циклів&lt;br&gt;• Кріплення: на din-рейці&lt;br&gt;• Перетин провідників, що підключаються: 1...16 мм²</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Модульний, перекидний, автомат, трипозиційний, (перекидний, автомат), Voltronic, SF219G-2P-63A, загальним, виходом, прозора, кришка</keywords>
-			</offer>
 			<offer id="26914" available="true" selling_type="r">
 				<name>
 					Акумулятор 18650 Li-Ion Panasonic NCR18650GA, 3300mAh, 10A, 4.2/3.6/2.5V, Green</name>
@@ -178081,6 +178588,48 @@
 				<keywords>
 					Сумка, ноутбука, Merlion, плечовим, ременем, Blue</keywords>
 			</offer>
+			<offer id="34390" available="true" selling_type="r">
+				<name>
+					Сумка для ноутбука Merlion 14" з плечовим ременем, Gray</name>
+				<categoryId>2954</categoryId>
+				<price>356.70</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/34390.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>34390</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Універсальна та стильна сумка Merlion 14" - ідеальне рішення для тих, хто шукає зручний та надійний спосіб переносити свій ноутбук та інші необхідні речі.&lt;br&gt;&lt;br&gt;Використання:&lt;br&gt;- Перенесення ноутбука: Сумка призначена для безпечного транспортування ноутбуків до 14 дюймів. Завдяки своїм компактним розмірам ви зможете легко переносити свій ноутбук усюди, куди вам треба.&lt;br&gt;- Організація простору: Внутрішні кишені дозволяють організувати простір для ноутбука, зарядного пристрою, документів та інших дрібниць.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Розмір: 36см x 27см x 3см&lt;br&gt;• Матеріал: Тканина Оксфорд&lt;br&gt;• Застосовна підлога: Унісекс</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Сумка, ноутбука, Merlion, плечовим, ременем, Gray</keywords>
+			</offer>
+			<offer id="34389" available="true" selling_type="r">
+				<name>
+					Сумка для ноутбука Merlion 15,6" з плечовим ременем, Gray</name>
+				<categoryId>2954</categoryId>
+				<price>356.70</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/34389.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>34389</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Універсальна та стильна сумка Merlion 15" - ідеальне рішення для тих, хто шукає зручний та надійний спосіб переносити свій ноутбук та інші необхідні речі. Ця сумка поєднує в собі функціональність, комфорт та елегантний дизайн, що підходить як для чоловіків, так і для жінок.&lt;br&gt;&lt;br&gt;Використання:&lt;br&gt;- Перенесення ноутбука: Сумка призначена для безпечного транспортування ноутбуків до 15 дюймів. Завдяки своїм компактним розмірам ви зможете легко переносити свій ноутбук усюди, куди вам треба.&lt;br&gt;- Універсальність: Підходить як для чоловіків, так і для жінок завдяки своєму універсальному дизайну.&lt;br&gt;- Організація простору: Внутрішні кишені дозволяють організувати простір для ноутбука, зарядного пристрою, документів та інших дрібниць.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Розмір: 40см x 30см x 2,5см&lt;br&gt;• Матеріал: Тканина Оксфорд&lt;br&gt;• Застосовна підлога: Унісекс</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Сумка, ноутбука, Merlion, 156", плечовим, ременем, Gray</keywords>
+			</offer>
 			<offer id="30643" available="true" selling_type="r">
 				<name>
 					АЗУ розгалужувач Olesson 1502, 12V-3*12V+2*USB, Black, Blister</name>
@@ -181391,6 +181940,29 @@
 				<keywords>
 					Набір, двосторонніх, скетч-маркерів, малювання, Touch, 36шт</keywords>
 			</offer>
+			<offer id="20025" available="true" selling_type="r">
+				<name>
+					Кабельний органайзер 19 ", корпус-метал + пластик, 1U /  4 кільця, Box, Q50</name>
+				<categoryId>20809</categoryId>
+				<price>339.30</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/20025.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/20025_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/20025_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>20025</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Кабельний органайзер, 19", 1U/ 4 кільця - це міцний та зручний аксесуар для організації та захисту кабелів у 19" шафах та стійках.&lt;br&gt;&lt;br&gt;Області застосування:&lt;br&gt;- Серверні кімнати&lt;br&gt;- ЦОДи&lt;br&gt;- Телекомунікаційні шафи&lt;br&gt;- Офіси&lt;br&gt;- Інші промислові та комерційні додатки&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Матеріал: холоднокатана сталь + пластик&lt;br&gt;• Покриття: порошкове покриття&lt;br&gt;• Стандарт: 19"&lt;br&gt;• Тип монтажу: стійковий&lt;br&gt;• Розміри: 1U (44,5 мм) x 19” (483 мм)&lt;br&gt;• Колір чорний&lt;br&gt;&lt;br&gt;Переваги:&lt;br&gt;• Кабельний органайзер має 4 каблучних кільця.&lt;br&gt;• Кабельний органайзер легко встановлюється у 19” шафу або стійку.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Кабельний, органайзер, корпус-метал, пластик, кільця</keywords>
+			</offer>
 			<offer id="16572" available="true" selling_type="r">
 				<name>
 					Ручний пожежний сповіщувач СПР-1, червоний, 102х102х3</name>
@@ -183234,6 +183806,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Зарядний, пристрій, акумуляторів, Li-ion, 42V1A, штекер, 3-pin, індикацією</keywords>
+			</offer>
+			<offer id="36754" available="true" selling_type="r">
+				<name>
+					Зарядний пристрій для акумуляторів Li-ion 16,8V, 4S, 3A, штекер 5,5х2,5мм, LED-індикація</name>
+				<categoryId>36709</categoryId>
+				<price>333.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/36754.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/36754_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/36754_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>36754</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Зарядний пристрiй для акумуляторів Li-ion 16,8V, 4S, 3A з роз'ємом 5,5х2,5мм та LED-індикацією&lt;br&gt;&lt;br&gt;Цей компактний та ефективний зарядний пристрій призначений для заряджання акумуляторів Li-ion напругою 12 В (12,6 В) ємністю 3 А з конфігурацією 4S. Конструкція пристрою забезпечує надійну та швидку зарядку, що робить його ідеальним вибором для широкого спектру застосувань.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;&lt;br&gt;- Тип акумулятора, що заряджається: Li-ion, 4S&lt;br&gt;- Напруга зарядки: 16,8V&lt;br&gt;- Тік зарядки: 3 А&lt;br&gt;- Роз'єм: 5,5 x 2,5 мм&lt;br&gt;- Вхідна напруга: 100-240 В змінного струму, 50/60 Гц&lt;br&gt;- Вихідна напруга: 12,6 В постійного струму&lt;br&gt;- Ток на виході: 3 А&lt;br&gt;- Робоча температура: від -10 °C до +40 °C&lt;br&gt;- Розміри: 130 x 35 x 60 мм&lt;br&gt;- Вага: 145 г&lt;br&gt;&lt;br&gt;Особливості:&lt;br&gt;&lt;br&gt;- LED-індикація процесу заряджання&lt;br&gt;- Захист від перевантаження та короткого замикання&lt;br&gt;- Компактний та легкий дизайн&lt;br&gt;- Висока ефективність та низький рівень шуму&lt;br&gt;- Широкий діапазон вхідної напруги (100-240 В змінного струму)&lt;br&gt;&lt;br&gt;Застосування:&lt;br&gt;&lt;br&gt;Зарядний пристрій підходить для заряджання різних Li-ion акумуляторів напругою 16,8V, що використовуються в:&lt;br&gt;&lt;br&gt;- Електроінструменти&lt;br&gt;- Світлодіодні ліхтарі&lt;br&gt;- Ноутбуки&lt;br&gt;- Медичні пристрої&lt;br&gt;- Електровелосипедах&lt;br&gt;- Системах резервного харчування</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Зарядний, пристрій, акумуляторів, Li-ion, 168V, штекер, 55х25мм, LED-індикація</keywords>
 			</offer>
 			<offer id="36285" available="true" selling_type="r">
 				<name>
@@ -196734,6 +197329,28 @@
 				<keywords>
 					Кронштейн, розподільчою, коробкою, Dahua, DH-PFA12A</keywords>
 			</offer>
+			<offer id="17371" available="true" selling_type="r">
+				<name>
+					Акумулятор Li-Ion 18650 Samsung INR18650-25R, 2500mAh, 20A, 4.2/3.6/2.5V, GREEN, 2 шт в упаковці, ціна за 1 шт</name>
+				<categoryId>18794</categoryId>
+				<price>272.60</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/17371.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/17371_1.png</picture>
+				<vendor>SAMSUNG</vendor>
+				<vendorCode>17371</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">SAMSUNG</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Акумулятор 18650 Li-Ion Samsung INR18650-25R - це високоякісний літій-іонний акумулятор, який забезпечує надійне та довгострокове живлення для різних пристроїв. З високою ємністю, помірною розрядною здатністю та стабільною напругою, цей акумулятор ідеально підходить для широкого спектру застосувань.&lt;br&gt;&lt;br&gt;Використання:&lt;br&gt;- Ідеально підходить для використання в електронних пристроях, таких як ліхтарі, ліхтарики, навушники, портативні зарядні пристрої та електронні сигарети.&lt;br&gt;- Підходить для живлення у високострумових пристроях, таких як електричні викрутки, ручні свердла та інші інструменти.&lt;br&gt;- Може використовуватися в батарейних модах та вейп-пристроях для електронного куріння.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Типорозмір: 18650&lt;br&gt;• Ємність номінальна, мАг: 2500&lt;br&gt;• Напруга номінальна, Вольт: 3.6&lt;br&gt;• Максимальна напруга, В: 4.2&lt;br&gt;• Мінімальна напруга, В: 2.5&lt;br&gt;• Струм розряду максимальний, А: 20&lt;br&gt;• Метод заряду: CC-CV&lt;br&gt;• Струм заряду стд., А: 1.25&lt;br&gt;• Струм заряду максимальний, А: 4&lt;br&gt;• Внутр опір, мОм: &lt; 100&lt;br&gt;• Температура заряду: 0...40&lt;br&gt;• Температура експлуатації: -20...60&lt;br&gt;&lt;br&gt;Цей акумулятор Samsung INR18650-25R забезпечує надійне та стабільне живлення для ваших пристроїв, що робить його чудовим вибором для повсякденного використання. Будьте впевнені в якості та надійності, вибираючи акумулятори Samsung для ваших електронних пристроїв.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Акумулятор, Li-Ion, 18650, Samsung, INR18650-25R, 2500mAh, 4.2/3.6/2.5V, GREEN, упаковці, ціна</keywords>
+			</offer>
 			<offer id="10010" available="true" selling_type="r">
 				<name>
 					Імпульсний адаптер живлення YM-2420 24В 2А (48Вт) штекер 5,5/2,5 + кабель живлення, Q100</name>
@@ -204885,6 +205502,30 @@
 				<keywords>
 					Сітка, барбекю, кругла, 47x9cm</keywords>
 			</offer>
+			<offer id="26453" available="true" selling_type="r">
+				<name>
+					Ліхтарик 511COB, 3WLED+COB, CREE Q5, Zoom, 3 режима, алюміній, вбудований акум, USB кабель, 98х24х20, Box</name>
+				<categoryId>29238</categoryId>
+				<price>246.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/26453.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/26453_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/26453_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/26453_3.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>26453</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Тип ліхтаря: ручной&lt;br&gt;Виробник: POWERMASTER&lt;br&gt;Модель: 511COB&lt;br&gt;Кількість діодів: 1&lt;br&gt;Тип світлодіода: CREE Q5+COB&lt;br&gt;Кількість режимів: 3 (100%/.Flash.COB)&lt;br&gt;Яскравість: 300 люмен&lt;br&gt;Потужність: 3W&lt;br&gt;Дальність: 200 м&lt;br&gt;Час роботи від батареї: 2/4 години&lt;br&gt;Година заряджання: 4-6 годин&lt;br&gt;Діаметр голови мм: 24 алюмінієве напилення&lt;br&gt;Герметичність: IP44&lt;br&gt;Тип аккумулятора: Вбудований 3,7V/0,35А&lt;br&gt;Метод заряджання: кабель microUSB&lt;br&gt;Матеріал корпусу: метал + пластикова сферична оптична лінза&lt;br&gt;Колір корпусу: чорний&lt;br&gt;Габарити мм: 98х24х20&lt;br&gt;Вес: 50гр&lt;br&gt;&lt;br&gt;Комплектація: ліхтар, аккумулятор, кабель microUSB. BOX</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Ліхтарик, 511COB, 3WLED+COB, CREE, Zoom, режима, алюміній, вбудований, акум, кабель, 98х24х20</keywords>
+			</offer>
 			<offer id="23845" available="true" selling_type="r">
 				<name>
 					Автоматичний ЗП для акумуляторів 12V, 1.5A, 3-pin роз'єм (AGM/Gel/Lead)</name>
@@ -210128,6 +210769,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Патч-корд, литий, RITAR, RJ45, Cat.5e, сірий, Q100</keywords>
+			</offer>
+			<offer id="18748" available="true" selling_type="r">
+				<name>
+					Акумулятор 18650 Li-Ion Vipow ICR18650 TipTop, 3000mAh, 3.7V, Blue</name>
+				<categoryId>18791</categoryId>
+				<price>232.90</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/18748.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/18748_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/18748_2.png</picture>
+				<vendor>Vipow</vendor>
+				<vendorCode>18748</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Vipow</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Акумулятор 18650 Li-Ion Vipow ICR18650 TipTop - призначений для забезпечення працездатності портативних пристроїв різного призначення з високим постійним споживанням струму, у тому числі в електроінструментах, потужних ліхтарях, електронних сигаретах, дронах та ін.&lt;br&gt;Ці акумулятори мають тривалий термін роботи та зберігають свої властивості в екстремальних умовах з кількістю циклів перезарядки більше 500. Акумулятор 18650 Li-ion завдяки високій щільності струму забезпечує гарантовану стабільну напругу протягом циклу розрядки, одночасно має низький саморозряд 5-7%. Без "ефекту пам'яті" це дає можливість заряджати його без попереднього розрядки.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Акумулятор, 18650, Li-Ion, Vipow, ICR18650, TipTop, 3000mAh, 3.7V, Blue</keywords>
 			</offer>
 			<offer id="11678" available="true" selling_type="r">
 				<name>
@@ -221158,654 +221822,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Кабель, Ritar, Premium, PL-HD348, HDMI-HDMI, Ultra, 4K1080P, 3.0m, OD-7.3mm, фільтром, круглий, Black, коннектор, Gold, Q100</keywords>
-			</offer>
-			<offer id="20998" available="true" selling_type="r">
-				<name>
-					Коса садова складна 55см, лезо 200мм, ОЕМ</name>
-				<categoryId>45360</categoryId>
-				<price>217.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/20998.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>20998</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Коса садова складана 55см, лезо 200мм, ОЕМ - це компактний та зручний садовий інструмент для стрижки трави та рослин. Його складний дизайн робить його легким для зберігання та транспортування, а гостре сталеве лезо дозволяє швидко та ефективно обрізати рослини.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Довжина: 55 см&lt;br&gt;- Лезо: 200 мм&lt;br&gt;- Бренд: ОЕМ</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Коса, садова, складна, 55см, лезо, 200мм</keywords>
-			</offer>
-			<offer id="20807" available="true" selling_type="r">
-				<name>
-					Кабель Merlion X-BOX 24P SCART RGB 1,8 м</name>
-				<categoryId>2671</categoryId>
-				<price>217.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/20807.png</picture>
-				<vendor>MERLION</vendor>
-				<vendorCode>20807</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">MERLION</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Кабель Merlion X-BOX 24P RGB SCART RGB 1,8 м призначений для підключення ігрової консолі X-BOX до телевізора за допомогою інтерфейсу SCART. Він забезпечує передачу сигналу у форматі RGB, що гарантує високу якість зображення. Кабель має довжину 1,8 метра, що забезпечує зручність використання.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Модель: Merlion X-BOX 24P SCART RGB 1,8 м&lt;br&gt;- Тип інтерфейсу: SCART&lt;br&gt;- Довжина: 1,8 м&lt;br&gt;- Підтримувані формати: RGB&lt;br&gt;- Призначення: підключення ігрової консолі X-BOX до телевізора</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Кабель, Merlion, X-BOX, SCART</keywords>
-			</offer>
-			<offer id="21123" available="true" selling_type="r">
-				<name>
-					Кулер корпусний 12025 DC sleeve fan 4pin - 120 * 120 * 25мм, 12V, 1200об / хв, Ice-Blue, двосторонній</name>
-				<categoryId>6035</categoryId>
-				<price>217.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/21123.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/21123_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>21123</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">2</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Корпусний кулер 12025 DC sleeve fan з синім підсвічуванням Ice-Blue - ідеальне рішення для створення оптимального клімату у вашому ПК або серверній шафі. З його допомогою ви зможете досягти оптимальної температури для роботи всієї системи, продовжуючи термін служби компонентів та забезпечуючи безшумну роботу.&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;• Розміри: 120 х 120 х 25 мм – стандартні розміри для більшості корпусів ПК.&lt;br&gt;• Тип підключення: 4-pin – для зручної та надійної інсталяції у вашій системі.&lt;br&gt;• Напруга: 12V – гарантує стабільну роботу вентилятора.&lt;br&gt;• Швидкість обертання: 1200 об/хв – створює оптимальний повітряний потік для охолодження системи.&lt;br&gt;• Колір підсвічування: Ice-Blue — додасть вашому корпусу естетику, створюючи приємне візуальне враження.&lt;br&gt;• Конструкція: двосторонній дизайн забезпечує універсальність установки та ефективне охолодження.&lt;br&gt;&lt;br&gt;Переваги:&lt;br&gt;&lt;br&gt;• Безшумна робота: завдяки оптимальній швидкості обертання вентилятора ваш ПК працюватиме тихо.&lt;br&gt;• Гарний дизайн: синє підсвічування Ice-Blue прикрасить інтер'єр та створить затишну атмосферу.&lt;br&gt;• Зручність установки: 4-pin підключення дозволяє швидко та просто встановлювати кулер у систему.&lt;br&gt;• Ефективне охолодження: двосторонній дизайн забезпечує рівномірне охолодження всіх компонентів системи.&lt;br&gt;&lt;br&gt;Застосування:&lt;br&gt;Корпусний кулер 12025 DC sleeve fan підійде для охолодження наступних систем:&lt;br&gt;• Персональні комп'ютери: підтримує оптимальну температуру безперебійної роботи всіх компонентів.&lt;br&gt;• Серверні шафи: допомагає запобігти перегріву та забезпечує стабільну роботу серверів.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Кулер, корпусний, 12025, sleeve, 4pin, 25мм, 1200об, Ice-Blue, двосторонній</keywords>
-			</offer>
-			<offer id="20544" available="true" selling_type="r">
-				<name>
-					Миша дротова JEDEL M10, Black, Q100</name>
-				<categoryId>5977</categoryId>
-				<price>217.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/20544.png</picture>
-				<vendor>JEDEL</vendor>
-				<vendorCode>20544</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">JEDEL</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">2</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Мишка комп'ютерна провідна JEDEL M10 - проста миша для повсякденних комп'ютерних завдань. Скролити сайти, працювати в програмах, грати в шутери? З усіма цими завданнями дана миша впоратися на 12 з 10. JEDEL M10 - плавний клік і комфорт для рук!&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;• Інтерфейс підключення: USB&lt;br&gt;• Управління: 3 кнопок + scroll&lt;br&gt;• Тип: оптичний&lt;br&gt;• Підтримка: Win7 / 8/10 Mac OS&lt;br&gt;• Тип матеріалу: пластик&lt;br&gt;• Кількість в упаковці - 1 шт.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Миша, дротова, JEDEL, Black, Q100</keywords>
-			</offer>
-			<offer id="20527" available="true" selling_type="r">
-				<name>
-					З'єднувальні дроти з зажимами АКБ, довжина 1м, провід мідний 1.0 мм2, "Крокодили" 59мм RED</name>
-				<categoryId>32766</categoryId>
-				<price>217.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/20527.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>20527</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Пускові провода для авто з зажимами АКБ типу "Крокодил", призначений для прикурювання сів акумулятор автомобіля від автомобіля донора. Кабель має морозостійку ізоляцію і розрахований на пуск двигуна при низьких температурах аж до -40 ° C. Пускові дроти підходять для автомобілів з бензиновими і дизельними двигунами. Провід витримують пусковий струм до 600 Ампер.&lt;br&gt;&lt;br&gt;• Надійна фіксація на клемах акумулятора&lt;br&gt;• Губки затискачів мають гострі виступи, які запобігають зісковзування з клем акумулятора&lt;br&gt;• У проводах використовується багатожильний провідник діаметром 10 мм&lt;br&gt;• Повністю ізольовані посилені затискачі з мідними "зубами"&lt;br&gt;• Надійне з'єднання проводу з затискачем&lt;br&gt;• Температура експлуатації від -40 ° C до +50 ° C</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					З'єднувальні, дроти, зажимами, довжина, провід, мідний, "Крокодили", 59мм</keywords>
-			</offer>
-			<offer id="30374" available="true" selling_type="r">
-				<name>
-					Набір BOROFONE BA68A СЗУ 1xUSB+ кабель Lighting, 2.1A, 1м, Black, Blister</name>
-				<categoryId>46516</categoryId>
-				<price>215.90</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/30374.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30374_1.png</picture>
-				<vendor>Borofone</vendor>
-				<vendorCode>30374</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Borofone</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис набору BOROFONE BA68A: &lt;br&gt;&lt;br&gt;1. СЗУ (мережевий зарядний пристрій): &lt;br&gt;- Вхідна напруга: 110-240V. &lt;br&gt;- Один порт USB. &lt;br&gt;- вихідний струм: до 2.1A. &lt;br&gt;- Колір чорний. &lt;br&gt;- Упаковка: Blister-box. &lt;br&gt;&lt;br&gt;2. Кабель для iPhone: &lt;br&gt;- Довжина: 1 метр. &lt;br&gt;- Сумісність: пристрої iPhone. &lt;br&gt;- Колір чорний. &lt;br&gt;- Упаковка: Blister&lt;br&gt;&lt;br&gt;Цей набір включає мережний зарядний пристрій і кабель для iPhone. СЗУ забезпечує швидку зарядку пристрою, а кабель призначений спеціально для пристроїв iPhone.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Набір, BOROFONE, BA68A, 1xUSB+, кабель, Lighting, 2.1A, Black, Blister</keywords>
-			</offer>
-			<offer id="30373" available="true" selling_type="r">
-				<name>
-					Набір BOROFONE BA68A СЗУ 1xUSB+ кабель Lighting, 2.1A, 1м, White, Blister</name>
-				<categoryId>46516</categoryId>
-				<price>215.90</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/30373.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30373_1.png</picture>
-				<vendor>Borofone</vendor>
-				<vendorCode>30373</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Borofone</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис набору BOROFONE BA68A: &lt;br&gt;&lt;br&gt;1. СЗУ (мережевий зарядний пристрій): &lt;br&gt;- Вхідна напруга: 110-240V. &lt;br&gt;- Один порт USB. &lt;br&gt;- вихідний струм: до 2.1A. &lt;br&gt;- Колір білий. &lt;br&gt;- Упаковка: Blister-box. &lt;br&gt;&lt;br&gt;2. Кабель для iPhone: &lt;br&gt;- Довжина: 1 метр. &lt;br&gt;- Сумісність: пристрої iPhone. &lt;br&gt;- Колір білий. &lt;br&gt;- Упаковка: Blister&lt;br&gt;&lt;br&gt;Цей набір включає мережний зарядний пристрій і кабель для iPhone. СЗУ забезпечує швидку зарядку пристрою, а кабель призначений спеціально для пристроїв iPhone.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Набір, BOROFONE, BA68A, 1xUSB+, кабель, Lighting, 2.1A, White, Blister</keywords>
-			</offer>
-			<offer id="8181" available="true" selling_type="r">
-				<name>
-					Колодка для подовжувача 4 гнізда з заземленням 16A 250V Q70</name>
-				<categoryId>16445</categoryId>
-				<price>215.90</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/08181.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/08181_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/08181_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/08181_3.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>8181</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">2</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Колодка для подовжувача з 4 розеток із заземленням - є основою будь-якого подовжувача. Якщо ви звикли робити власний вибір у своєму житті, колодка дозволяє додати дріт будь-якої довжини і перерізу і отримати подожувач своєї мрії. Також колодка може використовуватися не тільки в якості «збери подовжувач сам», але і в якості розетки для відкритої електропроводки. Колодка на 4 розетки - зроблена з душею!&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;•Кількість розеток: 4 шт.&lt;br&gt;•Вхідний роз'єм стандартна вилка, тип F (Schuko)&lt;br&gt;•Термозапобіжник: немає&lt;br&gt;•Максимальний струм навантаження: 16 А&lt;br&gt;•Матеріал: пластик&lt;br&gt;•Підключення: гвинт&lt;br&gt;&lt;br&gt;Комплектація:&lt;br&gt;•Колодка&lt;br&gt;•Упаковка</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Колодка, подовжувача, гнізда, заземленням, 250V</keywords>
-			</offer>
-			<offer id="13592" available="true" selling_type="r">
-				<name>
-					Штепсельний роз'єм з заземленням IP44 16A 250V 602228, Black</name>
-				<categoryId>45567</categoryId>
-				<price>215.90</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/13592.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>13592</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">2</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Розетка переносна із захисною кришкою  - призначена для використання в складних експлуатаційних умовах. Завдяки своєму корпусу, що перешкоджає попаданню води, пилу, олив, має антикорозійний ефект, роз'єми використовуються за високої й низької температур, у пилу, у приміщеннях із підвищеною вологістю й інших несприятливих умовах.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Штепсельний, роз'єм, заземленням, IP44, 250V, 602228, Black</keywords>
-			</offer>
-			<offer id="40396" available="true" selling_type="r">
-				<name>
-					Імпульсний адаптер живлення 12В 2А (24Вт) штекер 5.5/2.1; Plastic Box Mini; IP40, кріплення Q200</name>
-				<categoryId>15646</categoryId>
-				<price>214.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/40396.png</picture>
-				<vendor>YOSO</vendor>
-				<vendorCode>40396</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">YOSO</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Імпульсний, адаптер, живлення, (24Вт), штекер, 5.5/2.1;, Plastic, Mini;, IP40, кріплення, Q200</keywords>
-			</offer>
-			<offer id="3372" available="true" selling_type="r">
-				<name>
-					Індикатор - викрутка мережі DH-8017, 100-500V, Q20</name>
-				<categoryId>1452</categoryId>
-				<price>214.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/03372.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/03372_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/03372_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>3372</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Індикатор-викрутка DH-8017 – це професійний та надійний інструмент для швидкого та безпечного визначення наявності напруги в електричній мережі. Ця модель призначена для безконтактного та контактного тестування змінного струму в діапазоні від 100 до 500 В. Це незамінний помічник для первинної діагностики електричних ланцюгів, перевірки справності розеток, вимикачів, запобіжників та визначення фазного дроту.&lt;br&gt;&lt;br&gt;Пристрій вирішує ключові завдання щодо забезпечення електробезпеки при проведенні ремонтних, монтажних та пусконалагоджувальних робіт. Воно підходить для електриків, електромонтажників, спеціалістів з обслуговування електроустаткування, а також для домашніх майстрів, які виконують прості електромонтажні роботи своїми руками.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Тип приладу: індикатор викрутки&lt;br&gt;• Напруга індикації: 100-500 V AC&lt;br&gt;• Метод визначення: контактний та безконтактний&lt;br&gt;• Індикація: світлодіодна (LED)&lt;br&gt;• Матеріал корпусу: ударостійкий пластик&lt;br&gt;• Призначення: визначення фази, перевірка наявності напруги у мережі&lt;br&gt;&lt;br&gt;Індикатор-викрутка DH-8017 – це елемент базової електробезпеки, який має бути в арсеналі кожного, хто стикається з електрикою. Його використання дозволяє мінімізувати ризики та виконувати роботи більш впевнено та якісно.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Індикатор, викрутка, мережі, DH-8017, 100-500V</keywords>
-			</offer>
-			<offer id="3381" available="true" selling_type="r">
-				<name>
-					Індикатор - викрутка мережі M113, 12-240V, Q20</name>
-				<categoryId>1452</categoryId>
-				<price>214.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/03381.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/03381_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/03381_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>3381</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Індикатор мережі без батарейки&lt;br&gt;Змінна напруга, контактний метод: 100 – 500 В&lt;br&gt;Габарити: 20 x 140 x 20 мм&lt;br&gt;Вага: 0,01 кг</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Індикатор, викрутка, мережі, M113, 12-240V</keywords>
-			</offer>
-			<offer id="8764" available="true" selling_type="r">
-				<name>
-					Імпульсний блок живлення 12В 1,25А (15Вт) перфорований, ціна за 1 штуку, OEM</name>
-				<categoryId>6645</categoryId>
-				<price>214.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/08764.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/08764_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>8764</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Імпульсний блок живлення - подасть енергію і стабілізує напругу в системах відеоспостереження, тюнери T2, оптичних і медіа конвекторах і ін. Важливо зробити правильний вибір блоку, який збільшить продуктивність і термін експлуатації пристроїв! Імпульсний блок живлення 12В - твій правильний вибір!&lt;br&gt;&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Вхідна напруга: 180 - 260 V&lt;br&gt;• Вихідна напруга: 12 В&lt;br&gt;• Вихідний струм: 1,25 А&lt;br&gt;• Потужність: 15 Вт&lt;br&gt;• Захист: термозапобіжника&lt;br&gt;• Захист від: короткого замикання, перегріву, перевантаження&lt;br&gt;• Активне охолодження: +&lt;br&gt;• ККД: не менше 80%&lt;br&gt;• Роз'єм підключення: клемна колодка&lt;br&gt;• Монтаж: поверхневий&lt;br&gt;• Тип корпусу: метал перфорований, колір срібний&lt;br&gt;• Рівень захисту IP 20&lt;br&gt;• Робоча температура: 0 - 45 ° С&lt;br&gt;• Розміри	70х39х30</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Імпульсний, блок, живлення, 125А, (15Вт), перфорований, ціна, штуку</keywords>
-			</offer>
-			<offer id="4772" available="true" selling_type="r">
-				<name>
-					Імпульсний адаптер живлення 24В 1А (24Вт) Yoso штекер 5,5/2,5</name>
-				<categoryId>1793</categoryId>
-				<price>214.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/04772.png</picture>
-				<vendor>YOSO</vendor>
-				<vendorCode>4772</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">YOSO</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Імпульсний блок живлення Yoso 24В - призначений для живлення енергією світлодіодних стрічок, систем освітлення, відеоспостереження та ін. Даний адаптер крім подачі енергії, стабілізує напругу в цих системах. За рахунок цього досягається максимальний рівень продуктивності і збільшується термін експлуатації.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Вхідна напруга: 100 ~ 240В&lt;br&gt;• Вихідна напруга: 24 В&lt;br&gt;• Вихідний струм: 1 А&lt;br&gt;• Потужність: 24 Вт&lt;br&gt;• Штекер: 5.5 / 2.5&lt;br&gt;• Робоча температура: 0 - 45 ° С&lt;br&gt;• Тип корпусу: ABS, колір чорний&lt;br&gt;• Рівень захисту IP 40&lt;br&gt;• Кількість в упаковці:&lt;br&gt;  - блок живлення - 1 шт.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Імпульсний, адаптер, живлення, (24Вт), Yoso, штекер, 55/25</keywords>
-			</offer>
-			<offer id="9430" available="true" selling_type="r">
-				<name>
-					Набір викруток BAKKU BK-660 (6 викруток), Blister-box</name>
-				<categoryId>11256</categoryId>
-				<price>214.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/09430.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/09430_1.png</picture>
-				<vendor>BAKU</vendor>
-				<vendorCode>9430</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">BAKU</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Набір викруток BAKKU BK-660 - необхідна річ у кожен будинок та майстерню. У наборі є все необхідне для розбору корпусу та ремонту смартфонів, планшетів, ноутбуків, побутових пристроїв та інших потреб.&lt;br&gt;&lt;br&gt;У наборі:&lt;br&gt;• T5x45mm,&lt;br&gt;• T6x45mm,&lt;br&gt;• - 1.5x45mm,&lt;br&gt;• + 00x45mm,&lt;br&gt;• Y-подібна викрутка 00x45mm,&lt;br&gt;• зірочка 0.8x45mm.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• матеріал рукоятки – пластик&lt;br&gt;• матеріал наконечника - сталь&lt;br&gt;• упаковка - блістер/коробка&lt;br&gt;• кількість в упаковці – 6 шт.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Набір, викруток, BAKKU, BK-660, викруток), Blister-box</keywords>
-			</offer>
-			<offer id="22555" available="true" selling_type="r">
-				<name>
-					Імпульсний блок живлення 9В 2А (18Вт) штекер 2.5/0.7 довжина 0,9 м, Q250</name>
-				<categoryId>30177</categoryId>
-				<price>214.20</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/22555.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>22555</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Імпульсний блок живлення - подасть енергію і стабілізує напругу в комутаторах, тюнерах T2, пристроях автоматики і ін. Важливо зробити правильний вибір адаптера, який збільшить продуктивність і термін експлуатації пристроїв! Імпульсний блок живлення 9В - твій правильний вибір!&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Вхідна напруга: 100 ~ 240В&lt;br&gt;• Вихідна напруга: 9 В&lt;br&gt;• Штекер - 2.5/0.7&lt;br&gt;• Довжина - 0,9 м&lt;br&gt;• Вихідний струм: 2 А&lt;br&gt;• Потужність: 9 Вт&lt;br&gt;• Тип корпусу: ABS, колір чорний&lt;br&gt;• Рівень захисту IP 40&lt;br&gt;• Робоча температура: 0 - 45 ° С&lt;br&gt;• Кількість в упаковці&lt;br&gt; - адаптер - 1 шт.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Імпульсний, блок, живлення, (18Вт), штекер, 2.5/0.7, довжина, Q250</keywords>
-			</offer>
-			<offer id="31604" available="true" selling_type="r">
-				<name>
-					Монтажна коробка для камер UMK D-112, IP66, захист від ультрафіолету, (112х34мм) чорна, пластик</name>
-				<categoryId>24756</categoryId>
-				<price>212.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/31604.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31604_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31604_2.png</picture>
-				<vendor>УкрПром</vendor>
-				<vendorCode>31604</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">УкрПром</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Відмінне рішення для монтажу різних камер відеоспостереження&lt;br&gt;камера кріпиться на кришку коробки що забезпечує захист від потрапляння статичного струму. на корпус та плату камери&lt;br&gt;а також захищає з'єднання камери з кабелем від попадання пилки та вологи.&lt;br&gt;Монтажне кріплення для камери&lt;br&gt;Матеріал – пластик&lt;br&gt;Розмір Д-112мм, Ш - 34мм&lt;br&gt;3 гермоввода (1 на бічній частині а також 1 на кришці і 1 на підставі)&lt;br&gt;Кришка кріпиться 3 саморізи до основи&lt;br&gt;Колір – Чорна</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Монтажна, коробка, камер, D-112, IP66, захист, ультрафіолету, (112х34мм), чорна, пластик</keywords>
-			</offer>
-			<offer id="43629" available="true" selling_type="r">
-				<name>
-					Акумулятор 18650 Li-Ion LiitoKala Lii-LT20A, 2000mah (1900-2000mah), 3.7V (2.75-4.2V), Yellow</name>
-				<categoryId>18792</categoryId>
-				<price>212.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/43629.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/43629_1.png</picture>
-				<vendor>LiitoKala</vendor>
-				<vendorCode>43629</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">LiitoKala</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Акумулятор, 18650, Li-Ion, LiitoKala, Lii-LT20A, 2000mah, (1900-2000mah), 3.7V, (2.75-4.2V), Yellow</keywords>
-			</offer>
-			<offer id="4621" available="true" selling_type="r">
-				<name>
-					Батарейка GP Ultra Plus 24AUP-U4, лужна AAA, 4 шт у блістері, ціна за блістер</name>
-				<categoryId>2535</categoryId>
-				<price>212.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/04621.png</picture>
-				<vendor>GP</vendor>
-				<vendorCode>4621</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">GP</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">3</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Технічні характеристики:&lt;br&gt;&lt;br&gt;Батарейка лужна забезпечує живлення пристроїв із середньою та великою потужністю. Працює при зниженому та підвищеному температурному режимі та великих навантаженнях. Застосовується для диктофонів, плеєрів МР3, іграшок, ліхтариків, пультів дистанційного керування та інших пристроїв.&lt;br&gt;&lt;br&gt;Напруга: 1.5 В&lt;br&gt;Маркування батареї: AАА&lt;br&gt;Матеріал упаковки: пластик (блістер)&lt;br&gt;Термін зберігання 7 років</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Батарейка, Ultra, Plus, 24AUP-U4, лужна, блістері, ціна, блістер</keywords>
-			</offer>
-			<offer id="17365" available="true" selling_type="r">
-				<name>
-					Акумулятор 18650 Li-Ion LG INR18650 ME1 (LGDAME11865), 2100mAh, 4.2A, 4.2 / 3.65 / 2.8V, Orange, 2 шт. в упаковці, ціна за 1 шт</name>
-				<categoryId>18793</categoryId>
-				<price>212.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/17365.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/17365_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/17365_2.png</picture>
-				<vendor>LG</vendor>
-				<vendorCode>17365</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">LG</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Акумулятор 18650 Li-Ion LG LGDBHB21865 - це високоякісний літій-іонний акумулятор, вироблений компанією LG, який забезпечує надійне та довгострокове енергопостачання для різних пристроїв. З високою ємністю та потужним струмом розряду цей акумулятор ідеально підходить для використання в різних електронних пристроях.&lt;br&gt;&lt;br&gt;Використання:&lt;br&gt;- підходить для використання в портативних електронних пристроях, таких як ліхтарі, електронні сигарети, навушники, електронні книги та інші пристрої.&lt;br&gt;- Ідеально підходить для використання у багатьох видових приладах, таких як ліхтарики, ліхтарі для голови, лазерні указки та інші пристрої, що потребують стабільного та довгострокового енергопостачання.&lt;br&gt;- Може використовуватися як заміна або оновлення для старих акумуляторів у різних пристроях, щоб підвищити їх продуктивність та ефективність.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Типорозмір: 18650&lt;br&gt;- Виробник: LG&lt;br&gt;- Ємність номінальна, мАг: 2100&lt;br&gt;- Місткість мінімальна, мАг: 2050&lt;br&gt;- Напруга номінальна, Вольт: 3.65&lt;br&gt;- Напруга максимальна, В: 4.2&lt;br&gt;- Напруга мінімальна, В: 2.8&lt;br&gt;- Струм розряду стандартний, А: 0.65&lt;br&gt;- Струм розряду максимальний, А: 4.2&lt;br&gt;- Струм розряду (піковий), А: 5.8&lt;br&gt;- Метод заряду: CC/CV&lt;br&gt;- Струм заряду стандартний, А: 1&lt;br&gt;- Струм заряду max., А: 2.1&lt;br&gt;- Внутрішній опір, мОм: &lt;&lt;br&gt;- Температура заряду: 0 ° C до 45 ° C&lt;br&gt;- Температура експлуатації: -20 ° C до 50 ° C&lt;br&gt;- Вага: 43.6 грам</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Акумулятор, 18650, Li-Ion, INR18650, (LGDAME11865), 2100mAh, 4.2A, 3.65, 2.8V, Orange, упаковці, ціна</keywords>
-			</offer>
-			<offer id="46737" available="true" selling_type="r">
-				<name>
-					Набір СЗУ 110-240V HOCO C109A 1xUSB+ кабель Lighting, 2.1A, кабель 1м, White, Bliste</name>
-				<categoryId>46175</categoryId>
-				<price>212.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/46737.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/46737_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/46737_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/46737_3.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/46737_4.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/46737_5.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/46737_6.png</picture>
-				<vendor>HOCO</vendor>
-				<vendorCode>46737</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">HOCO</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Набір, 110-240V, HOCO, C109A, 1xUSB+, кабель, Lighting, 2.1A, кабель, White, Bliste</keywords>
-			</offer>
-			<offer id="8632" available="true" selling_type="r">
-				<name>
-					Конвертер HDMI (тато) на VGA(мама) 10cm, White, 4K/2K, Пакет + AUDIO Q250</name>
-				<categoryId>17450</categoryId>
-				<price>212.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/08632.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>8632</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">2</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Конвертер HDMI (тато) на VGA(мама) + AUDIO - зв'яже в єдине ціле комп'ютер з різними пристроями. Забезпечить надійну передачу сигналу і порадує комфортним переглядом відеороликів і фільмів з роздільною здатністю 4k/2k.&lt;br&gt;&lt;br&gt;Пристрої, які можна підключити:&lt;br&gt;• Ноутбук до телевізора&lt;br&gt;• Ноутбук до зовнішнього екрана&lt;br&gt;• Проектор до комп'ютера&lt;br&gt;• Студійне обладнання до комп'ютера&lt;br&gt;• Медичне обладнання до комп'ютера&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• довжина – 10 см&lt;br&gt;• максимальна роздільна здатність - 4k/2k&lt;br&gt;• Колір білий&lt;br&gt;&lt;br&gt;Комплектація:&lt;br&gt;• конвертер&lt;br&gt;• аудіо перехідник&lt;br&gt;• пакет</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Конвертер, HDMI, (тато), VGA(мама), 10cm, White, 4K/2K, Пакет, AUDIO, Q250</keywords>
-			</offer>
-			<offer id="13281" available="true" selling_type="r">
-				<name>
-					Акумулятор 18650 Li-Ion LG LGDAHD2C1865, 2100mAh, 25A, 4.2 / 3.7 / 2.5V, BEIGE, PVC BOX, 2 шт. в упаковці, ціна за 1 шт</name>
-				<categoryId>18793</categoryId>
-				<price>212.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/13281.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/13281_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/13281_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>13281</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Акумулятор 18650 Li-Ion LG LGDAHD2C1865 - це високоякісний літій-іонний акумулятор, призначений для використання у різних електронних пристроях. Він відрізняється надійністю, довговічністю та високою продуктивністю, забезпечуючи стабільне енергопостачання протягом тривалого часу.&lt;br&gt;&lt;br&gt;Використання:&lt;br&gt;- підходить для використання в портативних електронних пристроях, таких як ліхтарі, електронні сигарети, бездротові пристрої та інші.&lt;br&gt;- Ідеально підходить для акумуляторних модів в електронних сигаретах, забезпечуючи високий рівень продуктивності та тривалий час роботи.&lt;br&gt;- Може бути використаний у батарейних блоках для роботів, безпілотних літальних апаратів (дронів), медичного обладнання та інших пристроїв, де потрібна висока продуктивність та надійність.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Модель: LG LGDAHD2C1865&lt;br&gt;- Тип акумулятора: літій-іонний (Li-Ion)&lt;br&gt;- Напруга: 4.2/3.7/2.5V&lt;br&gt;- Місткість: 2100mAh&lt;br&gt;- Максимальний струм розряду: 25A&lt;br&gt;- Колір бежевий&lt;br&gt;- Упаковка: PVC BOX&lt;br&gt;&lt;br&gt;Цей акумулятор від LG – надійне та потужне енергетичне рішення для різних пристроїв. Завдяки своїй високій ємності та стійкості до високих струмів розряду, він забезпечить тривалу та стабільну роботу ваших пристроїв.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Акумулятор, 18650, Li-Ion, LGDAHD2C1865, 2100mAh, 2.5V, BEIGE, упаковці, ціна</keywords>
-			</offer>
-			<offer id="32752" available="true" selling_type="r">
-				<name>
-					Акумуляторна батарея для шуруповерта Ni-Cd 4/5SC1200mAh 1.2V, 10C,23x32 mm</name>
-				<categoryId>32747</categoryId>
-				<price>210.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/32752.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32752_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32752_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>32752</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Акумуляторна батарея Ni-Cd 4/5SC1200mAh 1.2V, 10C призначена для використання в шуруповертах та інших електричних інструментах з напругою 1,2 В. Вона має ємність 1200 мАг, що забезпечує достатній запас енергії для виконання більшості завдань по дому та на роботі.&lt;br&gt;&lt;br&gt;Характеристики&lt;br&gt;• Тип: Ni-Cd&lt;br&gt;• Напруга: 1,2 В&lt;br&gt;• Місткість: 1200 мАг&lt;br&gt;• Розміри: 23x32 mm&lt;br&gt;• Вага: 35 г</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Акумуляторна, батарея, шуруповерта, Ni-Cd, 4/5SC1200mAh, 1.2V, 10C23x32</keywords>
-			</offer>
-			<offer id="31842" available="true" selling_type="r">
-				<name>
-					Термоетикетка Puty 60x60, кількість етикеток у ролику 500 шт, ціна за рулон</name>
-				<categoryId>28674</categoryId>
-				<price>210.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/31842.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>31842</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Термоетикетка Puty 60х60 є універсальним рішенням для маркування товарів у торгівлі, складському господарстві та багатьох інших сферах. В одному рулоні міститься 500 етикеток, що робить його економічним варіантом для великих та малих підприємств.&lt;br&gt;&lt;br&gt;  Основні характеристики:&lt;br&gt;- Розмір етикетки: 60х60 мм&lt;br&gt;- Кількість етикеток у ролику: 500 шт&lt;br&gt;- Тип: Термоетикетка&lt;br&gt;&lt;br&gt;Термоетикетки Puty 60х60 можуть бути використані в різних галузях:&lt;br&gt;- Торгівля: для маркування товарів із зазначенням ціни, штрих-коду, дати виготовлення та іншої інформації.&lt;br&gt;- складське господарство: для позначення місць зберігання, партій та інших складських параметрів.&lt;br&gt;- Логістика: для маркування вантажів та відправлень.&lt;br&gt;- Організація робочого простору: для позначення полиць, ящиків та інших сховищ.&lt;br&gt;&lt;br&gt;Переваги:&lt;br&gt;- Якість друку: Термоетикетки забезпечують чітке та яскраве зображення.&lt;br&gt;- Швидкість друку: Підходять для роботи з термопринтерами, забезпечуючи високу швидкість друку.&lt;br&gt;- Стійкість: Не тьмяніють та не розмазуються при впливі вологи, жиру та інших зовнішніх факторів.&lt;br&gt;- Економічність: В одному рулоні 500 етикеток, що дозволяє знизити витрати на маркування.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Термоетикетка, Puty, 60x60, кількість, етикеток, ролику, ціна, рулон</keywords>
-			</offer>
-			<offer id="34326" available="true" selling_type="r">
-				<name>
-					Решiтка для гриля, 40х22 см, ручка 15 см, нержавіюча сталь</name>
-				<categoryId>37960</categoryId>
-				<price>210.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/34326.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34326_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34326_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34326_3.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>34326</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">3</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Ці Решiтка для гриля з нержавіючої сталі - ідеальний інструмент для приготування смачних страв на грилі. Міцна конструкція та оптимальний розмір роблять її придатною для різноманітних продуктів, від овочів та риби до стейків та бургерів. &lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;&lt;br&gt;- Матеріал: Нержавіюча сталь&lt;br&gt;- Розмір робочої поверхні: 40 х 22 см&lt;br&gt;- Довжина ручки: 15 см&lt;br&gt;- Міцна та довговічна конструкція: Нержавіюча сталь забезпечує довговічність та стійкість до корозії, що робить решітку ідеальним вибором для використання на відкритому повітрі.&lt;br&gt;- Оптимальний розмір: Розмір 40х22 см дозволяє готувати значну кількість їжі за один раз. &lt;br&gt;- Зручна ручка: Ручка довжиною 15 см забезпечує безпечне та комфортне використання, захищаючи руки від жару.&lt;br&gt;- Легкість очищення: Гладка поверхня нержавіючої сталі легко миється. &lt;br&gt;- Універсальність: Решітка підходить для використання на різних типах грилів, включаючи вугільні, газові та електричні. &lt;br&gt;&lt;br&gt;Додаткова інформація:&lt;br&gt;&lt;br&gt;- Для продовження терміну служби рекомендується очищати ґрати після кожного використання.&lt;br&gt;- Зберігати Решiтка у сухому місці.&lt;br&gt;&lt;br&gt;Ці Решiтка для гриля - незамінний аксесуар для будь-якого любителя барбекю, який цінує якість і зручність.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Решiтка, гриля, 40х22, ручка, нержавіюча, сталь</keywords>
-			</offer>
-			<offer id="23968" available="true" selling_type="r">
-				<name>
-					Скоби 40мм для кріплення кабелю (12 шт/уп) білі</name>
-				<categoryId>5332</categoryId>
-				<price>210.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/23968.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>23968</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;40-міліметрові білі скоби для кріплення кабелю, упаковка містить 12 штук.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Розмір: 40 мм&lt;br&gt;- Колір білий&lt;br&gt;- Кількість в упаковці: 12 штук</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Скоби, 40мм, кріплення, кабелю, шт/уп), білі</keywords>
-			</offer>
-			<offer id="23960" available="true" selling_type="r">
-				<name>
-					Скоби 16мм для кріплення кабелю (100 шт/уп) білі</name>
-				<categoryId>5332</categoryId>
-				<price>210.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/23960.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/23960_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>23960</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Скоби для кріплення кабелю з цвяхом з розжареної сталі виготовляються з пластику, що є морозостійким матеріалом.&lt;br&gt;Конструкція скоб для кабелю дозволяє швидко та надійно фіксувати круглий кабель на таких робочих поверхнях як дерево та гіпсокартон, а цвях з розжареної сталі дозволяє виробляти надійну фіксацію кабелю без застосування додаткових фіксуючих елементів.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;Матеріал: пластик&lt;br&gt;Максимальний діаметр кабелю, мм: 16&lt;br&gt;Колір білий&lt;br&gt;Робоча температура, °C: –20…+100&lt;br&gt;Кількість штук в упаковці, шт.: 100</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Скоби, 16мм, кріплення, кабелю, (100, шт/уп), білі</keywords>
-			</offer>
-			<offer id="30514" available="true" selling_type="r">
-				<name>
-					АЗУ BOROFONE BZ19A 1хUSB, 2.4A, QC3.0, Black, Box</name>
-				<categoryId>38552</categoryId>
-				<price>210.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/30514.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30514_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30514_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30514_3.png</picture>
-				<vendor>Borofone</vendor>
-				<vendorCode>30514</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Borofone</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Цей компактний та потужний автомобільний зарядний пристрій дозволяє швидко заряджати ваші гаджети в дорозі. Він оснащений одним USB-портом зі струмом до 2.4A і підтримує технологію Quick Charge 3.0, що забезпечує прискорене заряджання сумісних пристроїв.&lt;br&gt;&lt;br&gt;Як використовувати:&lt;br&gt;- Підключіть зарядний пристрій у прикурювач автомобіля.&lt;br&gt;- З'єднайте ваш смартфон, планшет або інший пристрій за допомогою кабелю USB.&lt;br&gt;- Насолоджуйтесь швидкою зарядкою без втрати потужності навіть при використанні навігації або інших енерговитратних програм.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: автомобільний зарядний пристрій&lt;br&gt;- Кількість портів: 1 x USB&lt;br&gt;- Вихідний струм: до 2.4A&lt;br&gt;- Підтримка Quick Charge 3.0&lt;br&gt;- Колір: чорний&lt;br&gt;- Сумісність: смартфони, планшети, power-банки та інші USB-пристрої&lt;br&gt;&lt;br&gt;Ідеально підходить для водіїв та мандрівників, яким важливо завжди залишатися на зв'язку. Завдяки компактному корпусу не займає багато місця та гармонійно вписується в салон автомобіля.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					BOROFONE, BZ19A, 1хUSB, 2.4A, QC3.0, Black</keywords>
-			</offer>
-			<offer id="3643" available="true" selling_type="r">
-				<name>
-					Скотч двосторонній 3M довжина 50м, ширина 3мм білий</name>
-				<categoryId>17302</categoryId>
-				<price>210.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/03643.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>3643</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис: Двосторонній скотч від компанії 3M є стрічкою довжиною 50 метрів і шириною 3 мм. Він має білий колір.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: Двосторонній скотч&lt;br&gt;- Виробник: 3M&lt;br&gt;- Довжина: 50 метрів&lt;br&gt;- Ширина: 3 мм&lt;br&gt;- Колір білий</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Скотч, двосторонній, довжина, ширина, білий</keywords>
 			</offer>
 			</offers></shop>
 </yml_catalog>
