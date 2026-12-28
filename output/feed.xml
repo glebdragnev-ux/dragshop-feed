@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-27 04:30">
+<yml_catalog date="2026-12-28 04:30">
 	<shop>
 		<currencies>
 			<currency id="UAH" rate="1.00" />
@@ -1359,8 +1359,6 @@
 				Акумулятор 10/15KW + інвертор 6KW MIDEA-HICONICS</category>
 			<category id="38055" parentId="28127">
 				Заряднi станціi  V-TAC</category>
-			<category id="38316" parentId="28127">
-				Заряднi станціi Optonica</category>
 			<category id="39292" parentId="28127">
 				Зарядні станції OUKITEL</category>
 			<category id="39523" parentId="28127">
@@ -58725,6 +58723,28 @@
 				<keywords>
 					Пусковий, автомобільний, пристрій, 3-в-1, HAISSER, JSA-6000, пусковий, струм, 300A(пік600A), АКБ:, 6000mAh, 1*Type-C, 1*USB, 160х83х30мм, 06кг</keywords>
 			</offer>
+			<offer id="31921" available="true" selling_type="r">
+				<name>
+					Муфта оптична Merlion ML-OP-F108H-24C, герметична, 3 введення, до 2-х касет, до 24 зварок, матеріал PP</name>
+				<categoryId>1393</categoryId>
+				<price>2142.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/31921.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31921_1.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>31921</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис:&lt;br&gt;Муфта оптична Merlion ML-OP-F108H-24C є герметичною муфтою, оснащеною 3 введеннями, здатною вміщувати до 2-х касет і забезпечує можливість до 24 зварок. Виготовлена ​​із матеріалу PP.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: оптична муфта&lt;br&gt;- Модель: Merlion ML-OP-F108H-24C&lt;br&gt;- Герметичність: є&lt;br&gt;- Кількість вводів: 3&lt;br&gt;- Місткість: до 2-х касет&lt;br&gt;- Можливість зварювань: до 24&lt;br&gt;- Матеріал: PP (поліпропілен)&lt;br&gt;- Розміри	480х210х180</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Муфта, оптична, Merlion, ML-OP-F108H-24C, герметична, введення, касет, зварок, матеріал</keywords>
+			</offer>
 			<offer id="31920" available="true" selling_type="r">
 				<name>
 					Муфта оптична Merlion ML-OP-F108H-12C, герметична, 3 введення, до 2-х касет, до 12 зварок, матеріал PP</name>
@@ -58747,28 +58767,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Муфта, оптична, Merlion, ML-OP-F108H-12C, герметична, введення, касет, зварок, матеріал</keywords>
-			</offer>
-			<offer id="31921" available="true" selling_type="r">
-				<name>
-					Муфта оптична Merlion ML-OP-F108H-24C, герметична, 3 введення, до 2-х касет, до 24 зварок, матеріал PP</name>
-				<categoryId>1393</categoryId>
-				<price>2142.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/31921.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31921_1.png</picture>
-				<vendor>MERLION</vendor>
-				<vendorCode>31921</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">MERLION</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">3</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Муфта оптична Merlion ML-OP-F108H-24C є герметичною муфтою, оснащеною 3 введеннями, здатною вміщувати до 2-х касет і забезпечує можливість до 24 зварок. Виготовлена ​​із матеріалу PP.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: оптична муфта&lt;br&gt;- Модель: Merlion ML-OP-F108H-24C&lt;br&gt;- Герметичність: є&lt;br&gt;- Кількість вводів: 3&lt;br&gt;- Місткість: до 2-х касет&lt;br&gt;- Можливість зварювань: до 24&lt;br&gt;- Матеріал: PP (поліпропілен)&lt;br&gt;- Розміри	480х210х180</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Муфта, оптична, Merlion, ML-OP-F108H-24C, герметична, введення, касет, зварок, матеріал</keywords>
 			</offer>
 			<offer id="42383" available="true" selling_type="r">
 				<name>
@@ -65538,32 +65536,6 @@
 				<keywords>
 					Кабель, (4*2*0.48), Ritar, (CCA), внутр., робіт, 305м, White, Corton, (350x350x420)</keywords>
 			</offer>
-			<offer id="32173" available="true" selling_type="r">
-				<name>
-					Токові кліщі ANENG PN200 Вимірювання: V (AC/DC), A (AC/DC), Ω, C, Hz (NCV, True RMS). Функції: Data Hold, дзвінки, тест діодів, автовідключення.</name>
-				<categoryId>32099</categoryId>
-				<price>1840.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/32173.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32173_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32173_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32173_3.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32173_4.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32173_5.png</picture>
-				<vendor>ANENG</vendor>
-				<vendorCode>32173</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">ANENG</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					ANENG PN200 – цифровий автоматичний мультиметр-кліщі призначений для вимірювання фізичних параметрів змінного/постійного струму AC/DC, опору, ємності, частоти тощо. Вимірювальний прилад має 4000 значень в автоматичному діапазоні зі стабільною продуктивністю, надійністю та чітким зчитуванням показань. Живлений AAA 1,5 В батареями, прилад має чіткий РК-дисплей з підсвічуванням та функцію автоматичного відключення при бездіяльності для економії заряду батарей.&lt;br&gt;&lt;br&gt;Цей інструмент може використовуватися для вимірювання напруги постійного струму та напруги змінного струму, сили струму змінного та постійного струму до 600A, опору, ємності, частоти, має тест напівпровідників, тест на безперервність, має функцію NCV.&lt;br&gt;&lt;br&gt;Електричні характеристики:&lt;br&gt;- Змінна напруга (AC): 4В/40В/400В/600В (точність ± (2% + 10d)).&lt;br&gt;- Постійна напруга (DC): 4В/40В/400В/600В (точність ± (1,2% + 10d)).&lt;br&gt;- Опір: 400/4к/40к/400к/4М/40М Ом (точність ± (1,5% + 10d)).&lt;br&gt;- Сила змінного струму: 40А/400А/600А (точність ± (2,5% + 20d)).&lt;br&gt;- Сила постійного струму: 40А/400А/600А (точність ± (2,5% + 20d)).&lt;br&gt;- Частота: 400Гц/4kГц/40кГц/400кГц/4МГц (точність ± (3% + 10d)).&lt;br&gt;- Місткість: 4нФ/40нФ/400нФ/4мкФ/40мкФ/400мкФ/4мФ (точність ± (4% + 15d)).&lt;br&gt;&lt;br&gt;Загальні характеристики:&lt;br&gt;- Вибір меж вимірювань: автоматичний.&lt;br&gt;- Кількість відліків: 4000.&lt;br&gt;- Звукове продзвонювання електричних кіл: є.&lt;br&gt;- функція утримання даних: є.&lt;br&gt;- Функція NCV (безконтактне виявлення напруги): є.&lt;br&gt;- Індикатор низького розряду акумулятора: є.&lt;br&gt;- Автовимикання живлення: є.&lt;br&gt;- Діодний тест: є.&lt;br&gt;- Дисплей: РК-дисплей з підсвічуванням.&lt;br&gt;- Частота вибірки: близько 3 разів на секунду.&lt;br&gt;- Живлення: 2 батареї ААА (НІ В КОМПЛЕКТІ).&lt;br&gt;- Діаметр обхвату: 34 мм.&lt;br&gt;- Габарити: 180 х 65 х 32 мм.&lt;br&gt;&lt;br&gt;У комплекті: мультиметр, пара тестових проводів, чохол, посібник з експлуатації (англ.), зовнішня пакувальна коробка.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Токові, кліщі, ANENG, PN200, Вимірювання:, (AC/DC), (AC/DC), (NCV, True, RMS)., Функції:, Data, Hold, дзвінки, тест, діодів, автовідключення.</keywords>
-			</offer>
 			<offer id="32172" available="true" selling_type="r">
 				<name>
 					Мультиметр ANENG A3009, вимірювання: V, A, R, C, T, F</name>
@@ -65612,6 +65584,32 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Мультиметр, ANENG, AN-622A, вимірювання:</keywords>
+			</offer>
+			<offer id="32173" available="true" selling_type="r">
+				<name>
+					Токові кліщі ANENG PN200 Вимірювання: V (AC/DC), A (AC/DC), Ω, C, Hz (NCV, True RMS). Функції: Data Hold, дзвінки, тест діодів, автовідключення.</name>
+				<categoryId>32099</categoryId>
+				<price>1840.80</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/32173.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32173_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32173_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32173_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32173_4.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32173_5.png</picture>
+				<vendor>ANENG</vendor>
+				<vendorCode>32173</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">ANENG</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					ANENG PN200 – цифровий автоматичний мультиметр-кліщі призначений для вимірювання фізичних параметрів змінного/постійного струму AC/DC, опору, ємності, частоти тощо. Вимірювальний прилад має 4000 значень в автоматичному діапазоні зі стабільною продуктивністю, надійністю та чітким зчитуванням показань. Живлений AAA 1,5 В батареями, прилад має чіткий РК-дисплей з підсвічуванням та функцію автоматичного відключення при бездіяльності для економії заряду батарей.&lt;br&gt;&lt;br&gt;Цей інструмент може використовуватися для вимірювання напруги постійного струму та напруги змінного струму, сили струму змінного та постійного струму до 600A, опору, ємності, частоти, має тест напівпровідників, тест на безперервність, має функцію NCV.&lt;br&gt;&lt;br&gt;Електричні характеристики:&lt;br&gt;- Змінна напруга (AC): 4В/40В/400В/600В (точність ± (2% + 10d)).&lt;br&gt;- Постійна напруга (DC): 4В/40В/400В/600В (точність ± (1,2% + 10d)).&lt;br&gt;- Опір: 400/4к/40к/400к/4М/40М Ом (точність ± (1,5% + 10d)).&lt;br&gt;- Сила змінного струму: 40А/400А/600А (точність ± (2,5% + 20d)).&lt;br&gt;- Сила постійного струму: 40А/400А/600А (точність ± (2,5% + 20d)).&lt;br&gt;- Частота: 400Гц/4kГц/40кГц/400кГц/4МГц (точність ± (3% + 10d)).&lt;br&gt;- Місткість: 4нФ/40нФ/400нФ/4мкФ/40мкФ/400мкФ/4мФ (точність ± (4% + 15d)).&lt;br&gt;&lt;br&gt;Загальні характеристики:&lt;br&gt;- Вибір меж вимірювань: автоматичний.&lt;br&gt;- Кількість відліків: 4000.&lt;br&gt;- Звукове продзвонювання електричних кіл: є.&lt;br&gt;- функція утримання даних: є.&lt;br&gt;- Функція NCV (безконтактне виявлення напруги): є.&lt;br&gt;- Індикатор низького розряду акумулятора: є.&lt;br&gt;- Автовимикання живлення: є.&lt;br&gt;- Діодний тест: є.&lt;br&gt;- Дисплей: РК-дисплей з підсвічуванням.&lt;br&gt;- Частота вибірки: близько 3 разів на секунду.&lt;br&gt;- Живлення: 2 батареї ААА (НІ В КОМПЛЕКТІ).&lt;br&gt;- Діаметр обхвату: 34 мм.&lt;br&gt;- Габарити: 180 х 65 х 32 мм.&lt;br&gt;&lt;br&gt;У комплекті: мультиметр, пара тестових проводів, чохол, посібник з експлуатації (англ.), зовнішня пакувальна коробка.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Токові, кліщі, ANENG, PN200, Вимірювання:, (AC/DC), (AC/DC), (NCV, True, RMS)., Функції:, Data, Hold, дзвінки, тест, діодів, автовідключення.</keywords>
 			</offer>
 			<offer id="32381" available="true" selling_type="r">
 				<name>
@@ -67425,29 +67423,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Штучна, ПВХ+PE, ялинка, 120м</keywords>
-			</offer>
-			<offer id="36988" available="true" selling_type="r">
-				<name>
-					Зарядное устройство для аккумуляторов Li-ion 72V(88,2V),21S,8A,750W, индикация, 220х122х86mm, 1.5kg</name>
-				<categoryId>8420</categoryId>
-				<price>1824.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/36988.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/36988_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/36988_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>36988</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Зарядний пристрiй для акумуляторів Li-ion 72V(88,2V),21S,8A,750W&lt;br&gt;&lt;br&gt;Зарядний пристрій призначений для заряджання літій-іонних акумуляторів ємністю 21S (72В, 88,2В) з номінальним струмом 8А та максимальною потужністю 750Вт. Зарядний пристрій оснащений системою індикації, яка інформує про стан заряду акумулятора.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;&lt;br&gt;- Тип акумулятора: Li-ion&lt;br&gt;- Напруга: 72В (88,2В)&lt;br&gt;- Кількість осередків акумулятора: 21S&lt;br&gt;- Сила струму: 8А&lt;br&gt;- Потужність: 750Вт&lt;br&gt;- Система індикації: є&lt;br&gt;- Розмір: 220х122х86мм&lt;br&gt;- Вага: 1,5кг&lt;br&gt;&lt;br&gt;Особливості:&lt;br&gt;&lt;br&gt;- Висока швидкість заряджання: Сила струму 8А забезпечує швидку та ефективну зарядку акумуляторів.&lt;br&gt;- Автоматичний контроль заряду: Вбудований мікропроцесор автоматично контролює процес заряджання, вимикаючись, коли акумулятор повністю заряджений.&lt;br&gt;- Індикація стану заряджання: Світлодіодні індикатори відображають поточний стан заряджання акумулятора, що дозволяє відстежувати процес заряджання.&lt;br&gt;- Захист від перевантажень: Зарядний пристрій має вбудований захист від перевантажень за струмом і напругою, запобігаючи пошкодженню акумулятора та зарядного пристрою.&lt;br&gt;- Компактний розмір та легка вага: Зарядний пристрій має невеликі розміри та легку вагу, що полегшує його зберігання та транспортування.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Зарядное, устройство, аккумуляторов, Li-ion, 72V(882V)21S8A750W, индикация, 220х122х86mm, 1.5kg</keywords>
 			</offer>
 			<offer id="40970" available="true" selling_type="r">
 				<name>
@@ -110458,29 +110433,6 @@
 				<keywords>
 					Адаптер, живлення, регулюванням, 9-24V, штекер, індикація</keywords>
 			</offer>
-			<offer id="36860" available="true" selling_type="r">
-				<name>
-					Прожектор спрямований із сутінковим датчиком YOSO 12V 24W, 15LED, IP66, кут огляду 60°, дальність до 50м, 177*138*65мм, BOX</name>
-				<categoryId>14969</categoryId>
-				<price>913.95</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/36860.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/36860_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/36860_2.png</picture>
-				<vendor>YOSO</vendor>
-				<vendorCode>36860</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">YOSO</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Прожектор YOSO – це надійне та енергоефективне рішення для освітлення великих просторів на відкритому повітрі. Оснащений 15 яскравими світлодіодами, прожектор забезпечує потужний світловий потік 24 Вт, гарантуючи відмінну видимість на відстані до 50 метрів. &lt;br&gt;&lt;br&gt;Вбудований сутінковий датчик автоматично включає прожектор з настанням темряви і вимикає його на світанку, забезпечуючи максимальну економію електроенергії та продовжуючи термін служби пристрою. &lt;br&gt;&lt;br&gt;Прожектор має міцний корпус із класом захисту IP66, що гарантує його надійну роботу в будь-яких погодних умовах: дощ, сніг, пил та перепади температур не вплинуть на його функціональність. &lt;br&gt;&lt;br&gt;Універсальний дизайн та компактні розміри роблять цей прожектор ідеальним вибором для освітлення прибудинкових територій, парковок, складів, будівельних майданчиків та інших об'єктів.&lt;br&gt;&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;&lt;br&gt;- Напруга: 12V&lt;br&gt;- Потужність: 24W&lt;br&gt;- Кількість світлодіодів: 15 LED&lt;br&gt;- Кут: 60°&lt;br&gt;- Дальність освітлення: до 50 м&lt;br&gt;- Клас захисту: IP66 (пило-вологозахищений)&lt;br&gt;- Датчик руху: Ні&lt;br&gt;- Сутінковий датчик: Так&lt;br&gt;- Розміри: 177 x 138 x 65 мм&lt;br&gt;- Упаковка: BOX&lt;br&gt;&lt;br&gt;Додаткова інформація:&lt;br&gt;&lt;br&gt;- Виробник: YOSO&lt;br&gt;- Гарантія: (термін гарантії не вказано виробником, рекомендується уточнити)&lt;br&gt;&lt;br&gt;Переваги:&lt;br&gt;&lt;br&gt;- Економічне енергоспоживання завдяки LED-технології та сутінковому датчику.&lt;br&gt;- Яскравий та потужний світловий потік. &lt;br&gt;- Широкий кут огляду.&lt;br&gt;- Високий ступінь захисту від пилу та вологи (IP66).&lt;br&gt;- Тривалий термін служби. &lt;br&gt;- Проста установка та підключення. &lt;br&gt;- Універсальність застосування.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Прожектор, спрямований, сутінковим, датчиком, YOSO, 15LED, IP66, огляду, дальність, 177*138*65мм</keywords>
-			</offer>
 			<offer id="36355" available="true" selling_type="r">
 				<name>
 					Стіл-підставка для ноутбука, ліжко, регульована висота-70-90см, стільниця-60х40см, Венге світла</name>
@@ -110505,6 +110457,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Стіл-підставка, ноутбука, ліжко, регульована, висота-70-90см, стільниця-60х40см, Венге, світла</keywords>
+			</offer>
+			<offer id="36860" available="true" selling_type="r">
+				<name>
+					Прожектор спрямований із сутінковим датчиком YOSO 12V 24W, 15LED, IP66, кут огляду 60°, дальність до 50м, 177*138*65мм, BOX</name>
+				<categoryId>14969</categoryId>
+				<price>913.95</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/36860.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/36860_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/36860_2.png</picture>
+				<vendor>YOSO</vendor>
+				<vendorCode>36860</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">YOSO</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Прожектор YOSO – це надійне та енергоефективне рішення для освітлення великих просторів на відкритому повітрі. Оснащений 15 яскравими світлодіодами, прожектор забезпечує потужний світловий потік 24 Вт, гарантуючи відмінну видимість на відстані до 50 метрів. &lt;br&gt;&lt;br&gt;Вбудований сутінковий датчик автоматично включає прожектор з настанням темряви і вимикає його на світанку, забезпечуючи максимальну економію електроенергії та продовжуючи термін служби пристрою. &lt;br&gt;&lt;br&gt;Прожектор має міцний корпус із класом захисту IP66, що гарантує його надійну роботу в будь-яких погодних умовах: дощ, сніг, пил та перепади температур не вплинуть на його функціональність. &lt;br&gt;&lt;br&gt;Універсальний дизайн та компактні розміри роблять цей прожектор ідеальним вибором для освітлення прибудинкових територій, парковок, складів, будівельних майданчиків та інших об'єктів.&lt;br&gt;&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;&lt;br&gt;- Напруга: 12V&lt;br&gt;- Потужність: 24W&lt;br&gt;- Кількість світлодіодів: 15 LED&lt;br&gt;- Кут: 60°&lt;br&gt;- Дальність освітлення: до 50 м&lt;br&gt;- Клас захисту: IP66 (пило-вологозахищений)&lt;br&gt;- Датчик руху: Ні&lt;br&gt;- Сутінковий датчик: Так&lt;br&gt;- Розміри: 177 x 138 x 65 мм&lt;br&gt;- Упаковка: BOX&lt;br&gt;&lt;br&gt;Додаткова інформація:&lt;br&gt;&lt;br&gt;- Виробник: YOSO&lt;br&gt;- Гарантія: (термін гарантії не вказано виробником, рекомендується уточнити)&lt;br&gt;&lt;br&gt;Переваги:&lt;br&gt;&lt;br&gt;- Економічне енергоспоживання завдяки LED-технології та сутінковому датчику.&lt;br&gt;- Яскравий та потужний світловий потік. &lt;br&gt;- Широкий кут огляду.&lt;br&gt;- Високий ступінь захисту від пилу та вологи (IP66).&lt;br&gt;- Тривалий термін служби. &lt;br&gt;- Проста установка та підключення. &lt;br&gt;- Універсальність застосування.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Прожектор, спрямований, сутінковим, датчиком, YOSO, 15LED, IP66, огляду, дальність, 177*138*65мм</keywords>
 			</offer>
 			<offer id="40636" available="true" selling_type="r">
 				<name>
@@ -113829,6 +113804,28 @@
 				<keywords>
 					Універсальний, 4.74A, High, Quality, корпус, пласт, роз'ємів, каб., харчування</keywords>
 			</offer>
+			<offer id="35798" available="true" selling_type="r">
+				<name>
+					Монтажний столик BAKU BA-694 з магнітними утримувачами плат (6 шт)</name>
+				<categoryId>39926</categoryId>
+				<price>869.40</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/35798.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35798_1.png</picture>
+				<vendor>BAKU</vendor>
+				<vendorCode>35798</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">BAKU</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис:&lt;br&gt;Монтажний столик BAKU BA-694 призначений для зручного збирання та ремонту електронних плат.&lt;br&gt;Оснащений магнітними утримувачами для фіксації плат під час роботи.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;1. Монтажний столик BAKU BA-694&lt;br&gt;2. Магнітні тримачі для плат (6 шт)&lt;br&gt;3. Призначений для складання та ремонту електронних плат&lt;br&gt;4. Зручний у використанні&lt;br&gt;5. Допомагає фіксувати плати під час роботи</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Монтажний, столик, BAKU, BA-694, магнітними, утримувачами, плат</keywords>
+			</offer>
 			<offer id="35812" available="true" selling_type="r">
 				<name>
 					Цвяхи монтажні піроксилінові, 8*43мм, квадратна шайба 18мм, 200 штук в упаковці, ціна за упаковку</name>
@@ -113852,28 +113849,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Цвяхи, монтажні, піроксилінові, 8*43мм, квадратна, шайба, 18мм, штук, упаковці, ціна, упаковку</keywords>
-			</offer>
-			<offer id="35798" available="true" selling_type="r">
-				<name>
-					Монтажний столик BAKU BA-694 з магнітними утримувачами плат (6 шт)</name>
-				<categoryId>39926</categoryId>
-				<price>869.40</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/35798.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/35798_1.png</picture>
-				<vendor>BAKU</vendor>
-				<vendorCode>35798</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">BAKU</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">3</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Монтажний столик BAKU BA-694 призначений для зручного збирання та ремонту електронних плат.&lt;br&gt;Оснащений магнітними утримувачами для фіксації плат під час роботи.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;1. Монтажний столик BAKU BA-694&lt;br&gt;2. Магнітні тримачі для плат (6 шт)&lt;br&gt;3. Призначений для складання та ремонту електронних плат&lt;br&gt;4. Зручний у використанні&lt;br&gt;5. Допомагає фіксувати плати під час роботи</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Монтажний, столик, BAKU, BA-694, магнітними, утримувачами, плат</keywords>
 			</offer>
 			<offer id="34818" available="true" selling_type="r">
 				<name>
@@ -126785,6 +126760,26 @@
 				<keywords>
 					Туристический, топор, YT-M3, 27см</keywords>
 			</offer>
+			<offer id="27336" available="true" selling_type="r">
+				<name>
+					Туристический топор YT-152, 27см, ОЕМ</name>
+				<categoryId>26130</categoryId>
+				<price>711.45</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/27336.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>27336</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис:&lt;br&gt;Туристична сокира YT-152 - це надійний інструмент для туристів та любителів активного відпочинку. З його допомогою можна комфортно влаштовувати табір, рубати дрова та обробляти дерево.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Довжина: 27 см&lt;br&gt;- Виробник: ОЕМ</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Туристический, топор, YT-152, 27см</keywords>
+			</offer>
 			<offer id="27010" available="true" selling_type="r">
 				<name>
 					Килимок 300*800 для миші iMICE PD-83 тканинний з бічної прошивкою, товщина 3 мм, Blue,OEM</name>
@@ -126805,26 +126800,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Килимок, 300*800, миші, iMICE, PD-83, тканинний, бічної, прошивкою, товщина, BlueOEM</keywords>
-			</offer>
-			<offer id="27336" available="true" selling_type="r">
-				<name>
-					Туристический топор YT-152, 27см, ОЕМ</name>
-				<categoryId>26130</categoryId>
-				<price>711.45</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/27336.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>27336</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Туристична сокира YT-152 - це надійний інструмент для туристів та любителів активного відпочинку. З його допомогою можна комфортно влаштовувати табір, рубати дрова та обробляти дерево.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Довжина: 27 см&lt;br&gt;- Виробник: ОЕМ</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Туристический, топор, YT-152, 27см</keywords>
 			</offer>
 			<offer id="27143" available="true" selling_type="r">
 				<name>
@@ -135244,6 +135219,29 @@
 				<keywords>
 					Органайзер, пластиковий, кришкою, багажник, автомобіля, 520x360х290mm, Brown</keywords>
 			</offer>
+			<offer id="23420" available="true" selling_type="r">
+				<name>
+					Колонки 2.0 Kisonli T-007  для ПК і ноутбука, USB + 3.5mm, 2x3W, 20Hz- 20KHz, Gold, BOX, Q40</name>
+				<categoryId>11587</categoryId>
+				<price>634.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/23420.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/23420_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/23420_2.png</picture>
+				<vendor>KISONLI</vendor>
+				<vendorCode>23420</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">KISONLI</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Колонки 2.0 Kisonli i-T-007(USB+3.5 мм, 2×3W, Black)&lt;br&gt;Акустична система Kisonli i-T-007 - це компактні колонки формату 2.0 для настільного використання з комп'ютерами та ноутбуками. Модель забезпечує чисте стереозвучання та підходить для музики, фільмів, онлайн-навчання та відеодзвінків.&lt;br&gt;Колонки підключаються через USB (живлення та звук) або стандартний роз'єм 3.5 мм (AUX), що робить їх універсальними для різних пристроїв. Компактний корпус та легка вага дозволяють зручно розмістити колонки на робочому столі.&lt;br&gt;&lt;br&gt;Характеристики&lt;br&gt;&lt;br&gt;* Модель: Kisonli i-T-007&lt;br&gt;* Тип: акустична система 2.0&lt;br&gt;* Вихідна потужність: **2×3W**&lt;br&gt;* Частотний діапазон: **20Hz – 20kHz**&lt;br&gt;* Підключення: &lt;br&gt;&lt;br&gt;* USB (живлення + звук) &lt;br&gt;* AUX (jack 3.5 мм)&lt;br&gt;* Формат звуку: стерео&lt;br&gt;* Матеріал корпусу: пластик&lt;br&gt;* Колір: чорний (Black)&lt;br&gt;* Сумісність: ПК, ноутбук, смартфон, планшет&lt;br&gt;* Компактний та легкий дизайн</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Колонки, Kisonli, T-007, ноутбука, 3.5mm, 2x3W, 20Hz-, 20KHz, Gold</keywords>
+			</offer>
 			<offer id="24399" available="true" selling_type="r">
 				<name>
 					Імпульсний блок живлення герметичний PSW24-150 24В 6.25А (150Вт) IP20 (382*18*18)</name>
@@ -135733,29 +135731,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Паяльник, станції, LUKEY, 702/852D+FAN/898/936A</keywords>
-			</offer>
-			<offer id="23420" available="true" selling_type="r">
-				<name>
-					Колонки 2.0 Kisonli T-007  для ПК і ноутбука, USB + 3.5mm, 2x3W, 20Hz- 20KHz, Gold, BOX, Q40</name>
-				<categoryId>11587</categoryId>
-				<price>634.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/23420.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/23420_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/23420_2.png</picture>
-				<vendor>KISONLI</vendor>
-				<vendorCode>23420</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">KISONLI</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Колонки 2.0 Kisonli i-T-007(USB+3.5 мм, 2×3W, Black)&lt;br&gt;Акустична система Kisonli i-T-007 - це компактні колонки формату 2.0 для настільного використання з комп'ютерами та ноутбуками. Модель забезпечує чисте стереозвучання та підходить для музики, фільмів, онлайн-навчання та відеодзвінків.&lt;br&gt;Колонки підключаються через USB (живлення та звук) або стандартний роз'єм 3.5 мм (AUX), що робить їх універсальними для різних пристроїв. Компактний корпус та легка вага дозволяють зручно розмістити колонки на робочому столі.&lt;br&gt;&lt;br&gt;Характеристики&lt;br&gt;&lt;br&gt;* Модель: Kisonli i-T-007&lt;br&gt;* Тип: акустична система 2.0&lt;br&gt;* Вихідна потужність: **2×3W**&lt;br&gt;* Частотний діапазон: **20Hz – 20kHz**&lt;br&gt;* Підключення: &lt;br&gt;&lt;br&gt;* USB (живлення + звук) &lt;br&gt;* AUX (jack 3.5 мм)&lt;br&gt;* Формат звуку: стерео&lt;br&gt;* Матеріал корпусу: пластик&lt;br&gt;* Колір: чорний (Black)&lt;br&gt;* Сумісність: ПК, ноутбук, смартфон, планшет&lt;br&gt;* Компактний та легкий дизайн</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Колонки, Kisonli, T-007, ноутбука, 3.5mm, 2x3W, 20Hz-, 20KHz, Gold</keywords>
 			</offer>
 			<offer id="1935" available="true" selling_type="r">
 				<name>
@@ -139574,6 +139549,26 @@
 				<keywords>
 					Мережевий, фільтр, Meilepai, розеток, кнопка, включення, індикатором, 3х075, 2500W, Black</keywords>
 			</offer>
+			<offer id="34955" available="true" selling_type="r">
+				<name>
+					Настільний органайзер для натискання паяльника BST-R16, матеріал пластик, 50х50х65мм, Blister</name>
+				<categoryId>41647</categoryId>
+				<price>594.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/34955.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>34955</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис:&lt;br&gt;Настільний органайзер для жала паяльника BST-R16 призначений для зручного зберігання та організації робочого простору. Виготовлений із пластику, компактний розмір 50х50х65мм, упакований у блістер.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: настільний органайзер&lt;br&gt;- Модель: BST-R16&lt;br&gt;- Матеріал: пластик&lt;br&gt;- Розмір: 50х50х65мм&lt;br&gt;- Упаковка: блістер</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Настільний, органайзер, натискання, паяльника, BST-R16, матеріал, пластик, 50х50х65мм, Blister</keywords>
+			</offer>
 			<offer id="35850" available="true" selling_type="r">
 				<name>
 					Електричний паяльник BAKU BK-CS30, 30W, Blister-box</name>
@@ -139661,26 +139656,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Патчкорд, коаксіальний, TV-50WH, gold, connector, RG59</keywords>
-			</offer>
-			<offer id="34955" available="true" selling_type="r">
-				<name>
-					Настільний органайзер для натискання паяльника BST-R16, матеріал пластик, 50х50х65мм, Blister</name>
-				<categoryId>41647</categoryId>
-				<price>594.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/34955.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>34955</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Настільний органайзер для жала паяльника BST-R16 призначений для зручного зберігання та організації робочого простору. Виготовлений із пластику, компактний розмір 50х50х65мм, упакований у блістер.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: настільний органайзер&lt;br&gt;- Модель: BST-R16&lt;br&gt;- Матеріал: пластик&lt;br&gt;- Розмір: 50х50х65мм&lt;br&gt;- Упаковка: блістер</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Настільний, органайзер, натискання, паяльника, BST-R16, матеріал, пластик, 50х50х65мм, Blister</keywords>
 			</offer>
 			<offer id="34369" available="true" selling_type="r">
 				<name>
@@ -144251,29 +144226,6 @@
 				<keywords>
 					Футболка, літня(синтетика), розмір, Black</keywords>
 			</offer>
-			<offer id="33491" available="true" selling_type="r">
-				<name>
-					Тримач "третя рука" TE-801, діамерт 90мм, 3.5-12X, Box</name>
-				<categoryId>27487</categoryId>
-				<price>567.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/33491.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/33491_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/33491_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>33491</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Тримач "третя рука" TE-801 є компактним пристроєм, призначеним для кріплення та утримання різних предметів при виконанні дрібних робіт. Він має регульований діаметр 60 мм і забезпечує збільшення в 3.5-12 разів, що робить його універсальним інструментом для різних завдань.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Назва: Тримач "третя рука" TE-801&lt;br&gt;- Діаметр: 60 мм&lt;br&gt;- Збільшення: 3.5-12X&lt;br&gt;- Тип упаковки: коробка</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Тримач, "третя, рука", TE-801, діамерт, 90мм, 3.5-12X</keywords>
-			</offer>
 			<offer id="31336" available="true" selling_type="r">
 				<name>
 					Колонки 2.0 Kisonli X11 для ПК та ноутбука, USB + 3.5mm, 2x3W, 20Hz-20KHz, DC: 5V, Black, BOX, Q60</name>
@@ -144412,6 +144364,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Насадка, шланг, Піскоструминний, апарат, YT-741, режимів, Black/Red</keywords>
+			</offer>
+			<offer id="33491" available="true" selling_type="r">
+				<name>
+					Тримач "третя рука" TE-801, діамерт 90мм, 3.5-12X, Box</name>
+				<categoryId>27487</categoryId>
+				<price>567.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/33491.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/33491_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/33491_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>33491</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис:&lt;br&gt;Тримач "третя рука" TE-801 є компактним пристроєм, призначеним для кріплення та утримання різних предметів при виконанні дрібних робіт. Він має регульований діаметр 60 мм і забезпечує збільшення в 3.5-12 разів, що робить його універсальним інструментом для різних завдань.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Назва: Тримач "третя рука" TE-801&lt;br&gt;- Діаметр: 60 мм&lt;br&gt;- Збільшення: 3.5-12X&lt;br&gt;- Тип упаковки: коробка</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Тримач, "третя, рука", TE-801, діамерт, 90мм, 3.5-12X</keywords>
 			</offer>
 			<offer id="26199" available="true" selling_type="r">
 				<name>
@@ -147722,6 +147697,32 @@
 				<keywords>
 					Миша, бездротова, iMICE, W-618, кнопки, 800/1200/1600, 2.4Ghz, Windows, XP/Vista/Win7/8/10, Rechargable, White, Q100</keywords>
 			</offer>
+			<offer id="34607" available="true" selling_type="r">
+				<name>
+					Миша бездротова Fantech WG10 RAIGOR II, 6 кнопок, 800-2000 DPI, Win7 / 8/10 Mac OS, White, COLOR BOX</name>
+				<categoryId>12359</categoryId>
+				<price>553.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/34607.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/34607_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/34607_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/34607_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/34607_4.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/34607_5.png</picture>
+				<vendor>Fantech</vendor>
+				<vendorCode>34607</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Fantech</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Миша бездротова Fantech WG10 RAIGOR II - багатофункціональний пристрій, в стильному дизайні, який підійде як для ігор, так і для роботи в професійних програмах. Слово "багатофункціональне" тут присутнє не просто щоб прикрасити опис, це дійсно так! Мишу можна налаштувати під свою кисть, підібравши потрібний режим чутливості для того, щоб кидок гранати або стрілянина в іграх була зручнішою.&lt;br&gt;&lt;br&gt;особливості:&lt;br&gt;• зручність транспортування&lt;br&gt;• режими чутливості&lt;br&gt;• для роботи у професійних програмах (монтаж відео, фото)&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;• Інтерфейс підключення: USB&lt;br&gt;• Діапазон частот: 2.4Ghz&lt;br&gt;• Управління: 6 кнопок + scroll&lt;br&gt;• Режими DPI: 800-2000&lt;br&gt;• Харчування: 1*AA&lt;br&gt;• Радіус дії: до 10 м&lt;br&gt;• Підтримка: Win7/8/10, Mac OS X&lt;br&gt;• Тип матеріалу: пластик&lt;br&gt;• Тип упаковки: BOX</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Миша, бездротова, Fantech, WG10, RAIGOR, кнопок, 800-2000, Win7, 8/10, White, COLOR</keywords>
+			</offer>
 			<offer id="34901" available="true" selling_type="r">
 				<name>
 					СЗУ NX 110-240V Original, 2xType C, 50W, White, Box</name>
@@ -147768,32 +147769,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Решітка-гриль, 42x25x58, метал, дерев'яна, ручка</keywords>
-			</offer>
-			<offer id="34607" available="true" selling_type="r">
-				<name>
-					Миша бездротова Fantech WG10 RAIGOR II, 6 кнопок, 800-2000 DPI, Win7 / 8/10 Mac OS, White, COLOR BOX</name>
-				<categoryId>12359</categoryId>
-				<price>553.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/34607.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34607_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34607_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34607_3.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34607_4.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/34607_5.png</picture>
-				<vendor>Fantech</vendor>
-				<vendorCode>34607</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Fantech</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Миша бездротова Fantech WG10 RAIGOR II - багатофункціональний пристрій, в стильному дизайні, який підійде як для ігор, так і для роботи в професійних програмах. Слово "багатофункціональне" тут присутнє не просто щоб прикрасити опис, це дійсно так! Мишу можна налаштувати під свою кисть, підібравши потрібний режим чутливості для того, щоб кидок гранати або стрілянина в іграх була зручнішою.&lt;br&gt;&lt;br&gt;особливості:&lt;br&gt;• зручність транспортування&lt;br&gt;• режими чутливості&lt;br&gt;• для роботи у професійних програмах (монтаж відео, фото)&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;• Інтерфейс підключення: USB&lt;br&gt;• Діапазон частот: 2.4Ghz&lt;br&gt;• Управління: 6 кнопок + scroll&lt;br&gt;• Режими DPI: 800-2000&lt;br&gt;• Харчування: 1*AA&lt;br&gt;• Радіус дії: до 10 м&lt;br&gt;• Підтримка: Win7/8/10, Mac OS X&lt;br&gt;• Тип матеріалу: пластик&lt;br&gt;• Тип упаковки: BOX</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Миша, бездротова, Fantech, WG10, RAIGOR, кнопок, 800-2000, Win7, 8/10, White, COLOR</keywords>
 			</offer>
 			<offer id="25795" available="true" selling_type="r">
 				<name>
@@ -170117,6 +170092,27 @@
 				<keywords>
 					Імпульсний, блок, живлення, герметичний, PSW12-60, (60Вт), IP20, (312*18*18)</keywords>
 			</offer>
+			<offer id="28955" available="true" selling_type="r">
+				<name>
+					Ліхтар переносний TD-T26B, 3 режими, вбудований акум, корпус міцний пластмас, СЗУ, Box</name>
+				<categoryId>30093</categoryId>
+				<price>420.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/28955.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/28955_1.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>28955</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис переносного ліхтаря TD-T26B: &lt;br&gt;&lt;br&gt;1. Освітлення: Ліхтар оснащений трьома освітленнями, що забезпечує різні варіанти яскравості в залежності від потреб. &lt;br&gt;&lt;br&gt;2. Вбудований акумулятор: Ліхтар обладнаний вбудованим акумулятором, що робить його зручнішим у використанні та переносі, не вимагаючи постійної заміни батарейок. &lt;br&gt;&lt;br&gt;3. Корпус: Корпус ліхтаря виконаний з міцного пластмасового матеріалу, що робить його міцним і довговічним, придатним для використання в різних умовах. &lt;br&gt;&lt;br&gt;4. Зарядний пристрій у комплекті: У комплект входить зарядний пристрій (ЗЗП), що дозволяє заряджати ліхтар від стандартних електричних мереж. &lt;br&gt;&lt;br&gt;5. Упаковка: Ліхтар поставляється в упаковці типу Box, що забезпечує захист та зручність транспортування та зберігання продукту. &lt;br&gt;&lt;br&gt;Цей портативний ліхтар TD-T26B ідеально підходить для різних ситуацій, таких як кемпінг, аварійні ситуації або використання в домашніх умовах. Він пропонує надійне освітлення з різними режимами та зручність у використанні завдяки вбудованому акумулятору та компактному дизайну.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Ліхтар, переносний, TD-T26B, режими, вбудований, акум, корпус, міцний, пластмас</keywords>
+			</offer>
 			<offer id="29396" available="true" selling_type="r">
 				<name>
 					Ліхтар ручний CATA CT-8025, 1LED Cree XM-L T6, 10W, 5 режимів, ZOOM, 18650/3400 вбудований, Black, IP44, 132х33х27мм, BOX</name>
@@ -170179,27 +170175,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Електронний, штангенциркуль, MT-TX, Діапазон, вимірів:, 0-150, Точність, виміру:</keywords>
-			</offer>
-			<offer id="28955" available="true" selling_type="r">
-				<name>
-					Ліхтар переносний TD-T26B, 3 режими, вбудований акум, корпус міцний пластмас, СЗУ, Box</name>
-				<categoryId>30093</categoryId>
-				<price>420.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/28955.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/28955_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>28955</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис переносного ліхтаря TD-T26B: &lt;br&gt;&lt;br&gt;1. Освітлення: Ліхтар оснащений трьома освітленнями, що забезпечує різні варіанти яскравості в залежності від потреб. &lt;br&gt;&lt;br&gt;2. Вбудований акумулятор: Ліхтар обладнаний вбудованим акумулятором, що робить його зручнішим у використанні та переносі, не вимагаючи постійної заміни батарейок. &lt;br&gt;&lt;br&gt;3. Корпус: Корпус ліхтаря виконаний з міцного пластмасового матеріалу, що робить його міцним і довговічним, придатним для використання в різних умовах. &lt;br&gt;&lt;br&gt;4. Зарядний пристрій у комплекті: У комплект входить зарядний пристрій (ЗЗП), що дозволяє заряджати ліхтар від стандартних електричних мереж. &lt;br&gt;&lt;br&gt;5. Упаковка: Ліхтар поставляється в упаковці типу Box, що забезпечує захист та зручність транспортування та зберігання продукту. &lt;br&gt;&lt;br&gt;Цей портативний ліхтар TD-T26B ідеально підходить для різних ситуацій, таких як кемпінг, аварійні ситуації або використання в домашніх умовах. Він пропонує надійне освітлення з різними режимами та зручність у використанні завдяки вбудованому акумулятору та компактному дизайну.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Ліхтар, переносний, TD-T26B, режими, вбудований, акум, корпус, міцний, пластмас</keywords>
 			</offer>
 			<offer id="28952" available="true" selling_type="r">
 				<name>
@@ -176423,29 +176398,6 @@
 				<keywords>
 					Килимок, 400*800, тканинний, Карта, світу, "Star, ship", боковою, прошивкою, товщина, колір, Beige, Пакет</keywords>
 			</offer>
-			<offer id="35716" available="true" selling_type="r">
-				<name>
-					Інструмент для розбирання мобільних телефонів 3 в 1 BAKU BA-217</name>
-				<categoryId>11256</categoryId>
-				<price>382.80</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/35716.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/35716_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/35716_2.png</picture>
-				<vendor>BAKU</vendor>
-				<vendorCode>35716</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">BAKU</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Інструмент для розбирання мобільних телефонів 3 в 1 BAKU BA-217 призначений для розбирання та ремонту мобільних пристроїв. Він містить набір інструментів, необхідних для розбирання та збирання телефонів.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;1. Тип: інструмент для розбирання мобільних телефонів&lt;br&gt;2. Модель: BAKU BA-217&lt;br&gt;3. Функції: 3 в 1 - містить набір інструментів для розбирання та збирання мобільних пристроїв&lt;br&gt;4. Виробник: BAKU&lt;br&gt;5. Застосування: ідеально підходить для професійного ремонту мобільних телефонів&lt;br&gt;6. Комплектація: включає різні інструменти, такі як викрутки, пінцети та інші необхідні інструменти.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Інструмент, розбирання, мобільних, телефонів, BAKU, BA-217</keywords>
-			</offer>
 			<offer id="35715" available="true" selling_type="r">
 				<name>
 					Килимок 300*800 тканинний Washington з боковою прошивкою, товщина 3 мм, колір Gray, Пакет</name>
@@ -176677,6 +176629,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Килимок, 300*800, тканинний, "Джокер, карта", бічним, прошивкою, товщина, Пакет</keywords>
+			</offer>
+			<offer id="35716" available="true" selling_type="r">
+				<name>
+					Інструмент для розбирання мобільних телефонів 3 в 1 BAKU BA-217</name>
+				<categoryId>11256</categoryId>
+				<price>382.80</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/35716.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35716_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35716_2.png</picture>
+				<vendor>BAKU</vendor>
+				<vendorCode>35716</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">BAKU</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис:&lt;br&gt;Інструмент для розбирання мобільних телефонів 3 в 1 BAKU BA-217 призначений для розбирання та ремонту мобільних пристроїв. Він містить набір інструментів, необхідних для розбирання та збирання телефонів.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;1. Тип: інструмент для розбирання мобільних телефонів&lt;br&gt;2. Модель: BAKU BA-217&lt;br&gt;3. Функції: 3 в 1 - містить набір інструментів для розбирання та збирання мобільних пристроїв&lt;br&gt;4. Виробник: BAKU&lt;br&gt;5. Застосування: ідеально підходить для професійного ремонту мобільних телефонів&lt;br&gt;6. Комплектація: включає різні інструменти, такі як викрутки, пінцети та інші необхідні інструменти.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Інструмент, розбирання, мобільних, телефонів, BAKU, BA-217</keywords>
 			</offer>
 			<offer id="35893" available="true" selling_type="r">
 				<name>
@@ -198458,27 +198433,6 @@
 				<keywords>
 					Конвертер, Mini, HDMI, ВИХІД, HDMI(мама), ВХІД, VGA(мама)+, AUDIO, 720P/1080P, Black</keywords>
 			</offer>
-			<offer id="48117" available="true" selling_type="r">
-				<name>
-					Іграшка-антистрес Шоколад, 16*7см, Mix color, OEM</name>
-				<categoryId>24048</categoryId>
-				<price>275.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/48117.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/48117_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/48117_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/48117_3.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>48117</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">Нет</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Іграшка-антистрес, Шоколад, 16*7см, color</keywords>
-			</offer>
 			<offer id="48116" available="true" selling_type="r">
 				<name>
 					Іграшка-антистрес Шоколад, 16*7см, Brown, OEM</name>
@@ -198499,6 +198453,27 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Іграшка-антистрес, Шоколад, 16*7см, Brown</keywords>
+			</offer>
+			<offer id="48117" available="true" selling_type="r">
+				<name>
+					Іграшка-антистрес Шоколад, 16*7см, Mix color, OEM</name>
+				<categoryId>24048</categoryId>
+				<price>275.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/48117.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/48117_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/48117_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/48117_3.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>48117</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">Нет</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Іграшка-антистрес, Шоколад, 16*7см, color</keywords>
 			</offer>
 			<offer id="15573" available="true" selling_type="r">
 				<name>
@@ -210960,26 +210935,6 @@
 				<keywords>
 					Кулер, корпусний, 12025, sleeve, 4pin, 120*120*25мм, 12V/015A, 1900об/хв</keywords>
 			</offer>
-			<offer id="30983" available="true" selling_type="r">
-				<name>
-					Акумулятор Soshine 16340/CR123 Li-Ion, 700mAh, 1A, 4.2/3.7/2.5V, Button Top, Black</name>
-				<categoryId>34194</categoryId>
-				<price>238.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/30983.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>30983</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Акумулятор Soshine 16340/CR123 Li-Ion - це літій-іонний акумулятор, призначений для використання у різних пристроях, таких як ліхтарі, камери та інші електронні пристрої. Ось основні характеристики: &lt;br&gt;&lt;br&gt;- Тип акумулятора: Li-Ion 16340/CR123. &lt;br&gt;- Місткість: 700mAh. &lt;br&gt;- Максимальний струм розряду: 1A. &lt;br&gt;- Напруга: 4.2V при заряді, 3.7V у робочому режимі, 2.5V мінімальна напруга розряду. &lt;br&gt;- Тип контакту: Button Top. &lt;br&gt;- Колір чорний. &lt;br&gt;&lt;br&gt;Цей акумулятор може забезпечити стабільне та довговічне живлення для ваших пристроїв. Будь ласка, зверніть увагу, що використання акумуляторів повинно відповідати вимогам та рекомендаціям виробника пристрою.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Акумулятор, Soshine, 16340/CR123, Li-Ion, 700mAh, 4.2/3.7/2.5V, Button, Black</keywords>
-			</offer>
 			<offer id="31075" available="true" selling_type="r">
 				<name>
 					Літій-залізо-фосфатний акумулятор 26650 Lifepo4 Vipow IFR26650 FlatTop, 3300mAh, 3.2V, Blue Q50/500</name>
@@ -211001,6 +210956,26 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Літій-залізо-фосфатний, акумулятор, 26650, Lifepo4, Vipow, IFR26650, FlatTop, 3300mAh, 3.2V, Blue, Q50/500</keywords>
+			</offer>
+			<offer id="30983" available="true" selling_type="r">
+				<name>
+					Акумулятор Soshine 16340/CR123 Li-Ion, 700mAh, 1A, 4.2/3.7/2.5V, Button Top, Black</name>
+				<categoryId>34194</categoryId>
+				<price>238.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/30983.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>30983</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Акумулятор Soshine 16340/CR123 Li-Ion - це літій-іонний акумулятор, призначений для використання у різних пристроях, таких як ліхтарі, камери та інші електронні пристрої. Ось основні характеристики: &lt;br&gt;&lt;br&gt;- Тип акумулятора: Li-Ion 16340/CR123. &lt;br&gt;- Місткість: 700mAh. &lt;br&gt;- Максимальний струм розряду: 1A. &lt;br&gt;- Напруга: 4.2V при заряді, 3.7V у робочому режимі, 2.5V мінімальна напруга розряду. &lt;br&gt;- Тип контакту: Button Top. &lt;br&gt;- Колір чорний. &lt;br&gt;&lt;br&gt;Цей акумулятор може забезпечити стабільне та довговічне живлення для ваших пристроїв. Будь ласка, зверніть увагу, що використання акумуляторів повинно відповідати вимогам та рекомендаціям виробника пристрою.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Акумулятор, Soshine, 16340/CR123, Li-Ion, 700mAh, 4.2/3.7/2.5V, Button, Black</keywords>
 			</offer>
 			<offer id="35545" available="true" selling_type="r">
 				<name>
@@ -215091,6 +215066,29 @@
 				<keywords>
 					Літій-залізо-фосфатний, акумулятор, 32700, Lifepo4, Vipow, IFR32700, FlatTop, 6000mAh, 3.2V, Blue, Q50/500</keywords>
 			</offer>
+			<offer id="35431" available="true" selling_type="r">
+				<name>
+					Кусачки VOLTRONIC, жовта ручка, 125мм, 55гр</name>
+				<categoryId>39338</categoryId>
+				<price>230.55</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/35431.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35431_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35431_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>35431</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис: Кусачки з жовтою ручкою, довжиною 125мм та вагою 55гр.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: Кусачки&lt;br&gt;- Колір ручки: Жовтий&lt;br&gt;- Довжина: 125мм&lt;br&gt;- Вага: 55гр</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Кусачки, VOLTRONIC, жовта, ручка, 125мм, 55гр</keywords>
+			</offer>
 			<offer id="35587" available="true" selling_type="r">
 				<name>
 					FM-модулятор Q1, 1.5A, FM, USB, TF, 49.5х41х36</name>
@@ -215114,29 +215112,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					FM-модулятор, 1.5A, 49.5х41х36</keywords>
-			</offer>
-			<offer id="35431" available="true" selling_type="r">
-				<name>
-					Кусачки VOLTRONIC, жовта ручка, 125мм, 55гр</name>
-				<categoryId>39338</categoryId>
-				<price>230.55</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/35431.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/35431_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/35431_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>35431</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис: Кусачки з жовтою ручкою, довжиною 125мм та вагою 55гр.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: Кусачки&lt;br&gt;- Колір ручки: Жовтий&lt;br&gt;- Довжина: 125мм&lt;br&gt;- Вага: 55гр</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Кусачки, VOLTRONIC, жовта, ручка, 125мм, 55гр</keywords>
 			</offer>
 			<offer id="35976" available="true" selling_type="r">
 				<name>
@@ -222085,6 +222060,27 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Кабель, iKAKU, KSC-723, GAOFEI, PD60W, smart, fast, charging, cable, (Type-C, Lightning), Green, довжина</keywords>
+			</offer>
+			<offer id="23903" available="true" selling_type="r">
+				<name>
+					Килимок 350*440 тканинний RAZER RAKOON з боковою прошивкою, товщина 2 мм, колір Black, OEM</name>
+				<categoryId>24886</categoryId>
+				<price>217.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/23903.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>23903</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Килимок 350*440 мм, тканинний "RAZER RAKOON" - важливий додаток для успішної ігрової сесії та робочих процесів! Цей килимок має відмінне зчеплення зі столом та ковзання для максимально точних дій.&lt;br&gt; &lt;br&gt;особливості:&lt;br&gt;• стильний принт&lt;br&gt;• неслизька основа, гарне зчеплення зі столом&lt;br&gt;• бічна прошивка&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• розмір килимка – 350*440 мм&lt;br&gt;• товщина – 2 мм&lt;br&gt;• матеріал верху – тканина&lt;br&gt;• основа - спінена гума&lt;br&gt;• підходить для всіх мишок</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Килимок, 350*440, тканинний, RAZER, RAKOON, боковою, прошивкою, товщина, колір, Black</keywords>
 			</offer>
 			</offers></shop>
 </yml_catalog>
