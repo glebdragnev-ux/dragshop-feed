@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2027-01-01 04:30">
+<yml_catalog date="2027-01-02 04:30">
 	<shop>
 		<currencies>
 			<currency id="UAH" rate="1.00" />
@@ -7412,32 +7412,6 @@
 				<keywords>
 					Зарядна, станція, OUPES, S024, Lite, Control, 2400(max4500)W/2232Wh, LiFePO4, MPPT, 18–75V/800W, DC12V, 4xAC, 190–250V/16A, 4xUSB-A, 1xUSB-C, 100W/1x40W, 205kg</keywords>
 			</offer>
-			<offer id="31419" available="true" selling_type="r">
-				<name>
-					Дозиметр Porad Safe PRD-100, x, γ - випромінювання</name>
-				<categoryId>31413</categoryId>
-				<price>66602.25</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/31419.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31419_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31419_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31419_3.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31419_4.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31419_5.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>31419</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Дозиметр Porad Safe PRD-100 має простий та зручний інтерфейс, який дозволяє швидко та точно вимірювати рівень радіації у навколишньому середовищі. Він оснащений звуковою та світловою сигналізацією, яка попереджає користувача про перевищення допустимого рівня радіації. Крім того, дозиметр має функцію збереження останнього вимірювання, що дає змогу відстежувати зміни рівня радіації в часі.&lt;br&gt;&lt;br&gt;Дозиметр Porad Safe PRD-100 - це надійний та точний прилад, який може бути використаний у різних ситуаціях, пов'язаних із вимірюванням рівня радіації. Він легкий та компактний, що робить його зручним для перенесення. Якщо ви шукаєте надійний дозиметр для контролю рівня радіації, то Porad Safe PRD-100 – чудовий вибір.&lt;br&gt;&lt;br&gt;Основні характеристики дозиметра Porad Safe PRD-100:&lt;br&gt;&lt;br&gt;- Діапазон виміру: від 0,01 до 999,99 мкЗв/год;&lt;br&gt;- Точність виміру: ±15%;&lt;br&gt;- час виміру: від 1 до 60 секунд;&lt;br&gt;- дисплей: рідкокристалічний, з підсвічуванням;&lt;br&gt;- живлення: один акумулятор типу ААА;&lt;br&gt;- розміри: 105 x 60 x 24 мм;&lt;br&gt;- Вага: 90 грам.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Дозиметр, Porad, Safe, PRD-100, випромінювання</keywords>
-			</offer>
 			<offer id="31417" available="true" selling_type="r">
 				<name>
 					Дозиметр DT-9501, α, β, γ - випромінювання</name>
@@ -7463,6 +7437,32 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Дозиметр, DT-9501, випромінювання</keywords>
+			</offer>
+			<offer id="31419" available="true" selling_type="r">
+				<name>
+					Дозиметр Porad Safe PRD-100, x, γ - випромінювання</name>
+				<categoryId>31413</categoryId>
+				<price>66602.25</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/31419.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31419_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31419_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31419_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31419_4.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31419_5.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>31419</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Дозиметр Porad Safe PRD-100 має простий та зручний інтерфейс, який дозволяє швидко та точно вимірювати рівень радіації у навколишньому середовищі. Він оснащений звуковою та світловою сигналізацією, яка попереджає користувача про перевищення допустимого рівня радіації. Крім того, дозиметр має функцію збереження останнього вимірювання, що дає змогу відстежувати зміни рівня радіації в часі.&lt;br&gt;&lt;br&gt;Дозиметр Porad Safe PRD-100 - це надійний та точний прилад, який може бути використаний у різних ситуаціях, пов'язаних із вимірюванням рівня радіації. Він легкий та компактний, що робить його зручним для перенесення. Якщо ви шукаєте надійний дозиметр для контролю рівня радіації, то Porad Safe PRD-100 – чудовий вибір.&lt;br&gt;&lt;br&gt;Основні характеристики дозиметра Porad Safe PRD-100:&lt;br&gt;&lt;br&gt;- Діапазон виміру: від 0,01 до 999,99 мкЗв/год;&lt;br&gt;- Точність виміру: ±15%;&lt;br&gt;- час виміру: від 1 до 60 секунд;&lt;br&gt;- дисплей: рідкокристалічний, з підсвічуванням;&lt;br&gt;- живлення: один акумулятор типу ААА;&lt;br&gt;- розміри: 105 x 60 x 24 мм;&lt;br&gt;- Вага: 90 грам.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Дозиметр, Porad, Safe, PRD-100, випромінювання</keywords>
 			</offer>
 			<offer id="48756" available="true" selling_type="r">
 				<name>
@@ -22263,6 +22263,28 @@
 				<keywords>
 					Smart, Hybrid, Light, відеокамера, Hikvision, DS-2CD2043G2-LI, (2.8мм)</keywords>
 			</offer>
+			<offer id="28925" available="true" selling_type="r">
+				<name>
+					Інвертор напруги Carspa-SINUS P1000-242  (1000Вт), 12/220V, 1xShuko, 1USB, клеми, Box Q4</name>
+				<categoryId>29177</categoryId>
+				<price>9441.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/28925.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/28925_1.png</picture>
+				<vendor>Carspa</vendor>
+				<vendorCode>28925</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Carspa</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Особливості:&lt;br&gt;• Інвертор із правильною синусоїдою.&lt;br&gt;• Інтелектуальне керування системою охолодження.&lt;br&gt;• Захист від короткого замикання, низької напруги, перезаряджання, перенапруги, перевантаження, перегріву.&lt;br&gt;• LED індикація: зелений – нормальна робота, червоний – несправність.&lt;br&gt;• Заряджання телефону та ноутбука через вихідний USB-порт&lt;br&gt;• ККД 95% завдяки технології високоефективного перетворення&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Номінальна потужність: 1000Вт&lt;br&gt;• Пікова потужність: 2000Вт&lt;br&gt;• Форма сигналу: чиста синусоїда&lt;br&gt;• Вхідна напруга: 24В постійного струму&lt;br&gt;• Вихідна напруга: 220В змінного струму&lt;br&gt;• Захист від короткого замикання: +&lt;br&gt;• Захист від навантаження: +&lt;br&gt;• Охолодження: вбудований вентилятор&lt;br&gt;• Кількість розеток: 1 шт.&lt;br&gt;• Кількість USB портів: 1 шт.&lt;br&gt;• Індикація: LED&lt;br&gt;• Підключення АКБ: клеми&lt;br&gt;• Розміри Д*Ш*В: 29.3x15x9.75см&lt;br&gt;• Вага: 2.9 кг&lt;br&gt;&lt;br&gt;Комплектація:&lt;br&gt;- Інвертор&lt;br&gt;- Комплект кабелів для підключення АКБ&lt;br&gt;- Інструкція&lt;br&gt;- Упаковка</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Інвертор, напруги, Carspa-SINUS, P1000-242, (1000Вт), 12/220V, 1xShuko, 1USB, клеми</keywords>
+			</offer>
 			<offer id="38241" available="true" selling_type="r">
 				<name>
 					Занурювальний насос, 2200W, 220V, до 5 м³/год, підйом до 35 м, 25мм, нержавіюча сталь, 400х220х220 мм, 9.580 кг. + перехідник</name>
@@ -27772,31 +27794,6 @@
 				<keywords>
 					Шафа, Merlion, 600*600*500, (Ш*Г*В)мм, загартоване, скло, чорна., сталь, 12мм, замком</keywords>
 			</offer>
-			<offer id="30616" available="true" selling_type="r">
-				<name>
-					Активний балансир JK-B2A25SRP для Li-Ion (4,2 В)/LiFePo4 (3,65 В)/LTO (2,8 В) 8S–25S (24 В–93 В), 1000 А, симетричний, з Bluetooth</name>
-				<categoryId>32950</categoryId>
-				<price>6814.90</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/30616.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30616_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30616_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30616_3.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/30616_4.png</picture>
-				<vendor>JiKong</vendor>
-				<vendorCode>30616</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">JiKong</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">12</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Активний балансир B2A25SRP — це багатофункціональна плата управління акумуляторними батареями, яка може використовуватися для літій-іонних, літій-залізо-фосфатних та LTO акумуляторів. Плата має низку функцій, що забезпечують безпеку та ефективність роботи акумуляторної батареї, зокрема:&lt;br&gt;- Активне балансування, яке забезпечує рівномірний розподіл заряду між елементами акумулятора, що підвищує термін служби та продуктивність акумулятора.&lt;br&gt;- Захист від перезарядження, перерозрядження, перевантаження за струмом та короткого замикання, що запобігає пошкодженню акумулятора.&lt;br&gt;- З’єднання через Bluetooth, яке дозволяє дистанційно контролювати та керувати акумуляторною батареєю.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Модель продукту: B2A25SRP&lt;br&gt;• Кількість Li-ion-елементів: 8S~25S&lt;br&gt;• Кількість Lifepo4-елементів: 8S~25S&lt;br&gt;• Кількість LTO-елементів: 12S~25S&lt;br&gt;• Режим балансування: активний&lt;br&gt;• Активний балансувальний струм: 2А&lt;br&gt;• Безперервний струм розряду: 1000А&lt;br&gt;• Захист від перевантаження за струмом (регульований): 10–1000А&lt;br&gt;• Інтерфейси (окремо): RS485&lt;br&gt;• Діапазон напруги одного елемента: 1–5 В&lt;br&gt;• Точність вимірювання напруги: ±5 мВ&lt;br&gt;• Напруга захисту від перезарядження: 1,2–4,35 В (регульована)&lt;br&gt;• Напруга скидання перезаряду: 1,2~4,35 В (регульована)&lt;br&gt;• Час скидання перезаряду: 2~120 с (регульований)&lt;br&gt;• Напруга захисту від перерозряду: 1,2~4,35 В (регульована)&lt;br&gt;• Відновлювальна напруга перерозряду: 1,2~4,35 В (регульована)&lt;br&gt;• Кількість датчиків температури: 3&lt;br&gt;• Температурний захист: +&lt;br&gt;• Захист від короткого замикання: +&lt;br&gt;• Кулонометр: +&lt;br&gt;• Функція Bluetooth</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Активний, балансир, JK-B2A25SRP, Li-Ion, В)/LiFePo4, (365, В)/LTO, 8S–25S, В–93, 1000, симетричний, Bluetooth</keywords>
-			</offer>
 			<offer id="35875" available="true" selling_type="r">
 				<name>
 					Зарядний пристрій HTRC T240 Duo AC150/DC240Вт, тип АКБ LiPo, LiHv, Li-ion, NiMh, LiFe, Pb, 3.2" Touch screen, 145x105x64mm</name>
@@ -27822,6 +27819,31 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Зарядний, пристрій, HTRC, T240, AC150/DC240Вт, LiPo, LiHv, Li-ion, NiMh, LiFe, 3.2", Touch, screen, 145x105x64mm</keywords>
+			</offer>
+			<offer id="30616" available="true" selling_type="r">
+				<name>
+					Активний балансир JK-B2A25SRP для Li-Ion (4,2 В)/LiFePo4 (3,65 В)/LTO (2,8 В) 8S–25S (24 В–93 В), 1000 А, симетричний, з Bluetooth</name>
+				<categoryId>32950</categoryId>
+				<price>6814.90</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/30616.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/30616_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/30616_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/30616_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/30616_4.png</picture>
+				<vendor>JiKong</vendor>
+				<vendorCode>30616</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">JiKong</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">12</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Активний балансир B2A25SRP — це багатофункціональна плата управління акумуляторними батареями, яка може використовуватися для літій-іонних, літій-залізо-фосфатних та LTO акумуляторів. Плата має низку функцій, що забезпечують безпеку та ефективність роботи акумуляторної батареї, зокрема:&lt;br&gt;- Активне балансування, яке забезпечує рівномірний розподіл заряду між елементами акумулятора, що підвищує термін служби та продуктивність акумулятора.&lt;br&gt;- Захист від перезарядження, перерозрядження, перевантаження за струмом та короткого замикання, що запобігає пошкодженню акумулятора.&lt;br&gt;- З’єднання через Bluetooth, яке дозволяє дистанційно контролювати та керувати акумуляторною батареєю.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Модель продукту: B2A25SRP&lt;br&gt;• Кількість Li-ion-елементів: 8S~25S&lt;br&gt;• Кількість Lifepo4-елементів: 8S~25S&lt;br&gt;• Кількість LTO-елементів: 12S~25S&lt;br&gt;• Режим балансування: активний&lt;br&gt;• Активний балансувальний струм: 2А&lt;br&gt;• Безперервний струм розряду: 1000А&lt;br&gt;• Захист від перевантаження за струмом (регульований): 10–1000А&lt;br&gt;• Інтерфейси (окремо): RS485&lt;br&gt;• Діапазон напруги одного елемента: 1–5 В&lt;br&gt;• Точність вимірювання напруги: ±5 мВ&lt;br&gt;• Напруга захисту від перезарядження: 1,2–4,35 В (регульована)&lt;br&gt;• Напруга скидання перезаряду: 1,2~4,35 В (регульована)&lt;br&gt;• Час скидання перезаряду: 2~120 с (регульований)&lt;br&gt;• Напруга захисту від перерозряду: 1,2~4,35 В (регульована)&lt;br&gt;• Відновлювальна напруга перерозряду: 1,2~4,35 В (регульована)&lt;br&gt;• Кількість датчиків температури: 3&lt;br&gt;• Температурний захист: +&lt;br&gt;• Захист від короткого замикання: +&lt;br&gt;• Кулонометр: +&lt;br&gt;• Функція Bluetooth</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Активний, балансир, JK-B2A25SRP, Li-Ion, В)/LiFePo4, (365, В)/LTO, 8S–25S, В–93, 1000, симетричний, Bluetooth</keywords>
 			</offer>
 			<offer id="38239" available="true" selling_type="r">
 				<name>
@@ -80316,6 +80338,27 @@
 				<keywords>
 					Акумуляторна, батарея, UPS123606F2/F1, (151х51х94мм), 2.03</keywords>
 			</offer>
+			<offer id="31613" available="true" selling_type="r">
+				<name>
+					Колінвал у зборі під конус на бензиновий двигун генератора (168F)</name>
+				<categoryId>34145</categoryId>
+				<price>1375.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/31613.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/31613_1.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>31613</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Категорія запчастини Колінвал у зборі під конус&lt;br&gt;Вузол Поршнева система&lt;br&gt;Двигун 168F/170F&lt;br&gt;Тип двигуна Бензиновий&lt;br&gt;Охолодження двигуна Повітряне&lt;br&gt;Діаметр конусної частини, мм 15.5/19&lt;br&gt;Діаметр під підшипник, мм 25/30&lt;br&gt;Діаметр під шатун, мм 30&lt;br&gt;Діаметр шестерні вузької, мм 60&lt;br&gt;Діаметр шестерні широкої, мм 44&lt;br&gt;Довжина конусної частини, мм 32&lt;br&gt;Довжина, мм 253&lt;br&gt;Кількість зубів на вузькій шестерні, шт. 39&lt;br&gt;Кількість зубів на шестірні широкій, шт. 24&lt;br&gt;Різьблення внутрішнє М8&lt;br&gt;Різьблення зовнішнє М14&lt;br&gt;Вага, м 1570&lt;br&gt;Матеріал Чавун&lt;br&gt;Країна-виробник Китай</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Колінвал, зборі, конус, бензиновий, двигун, генератора, (168F)</keywords>
+			</offer>
 			<offer id="31500" available="true" selling_type="r">
 				<name>
 					Підставка для ноутбука IceCoorel N6, 14-18", 4*95mm 1200±10% RPM + 2*70mm 2500±10 %RPM, 2xUSB2.0 + підставка для мобільного телефону</name>
@@ -80339,27 +80382,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Підставка, ноутбука, IceCoorel, 14-18", 4*95mm, 1200±10%, 2*70mm, 2500±10, %RPM, 2xUSB2.0, підставка, мобільного, телефону</keywords>
-			</offer>
-			<offer id="31613" available="true" selling_type="r">
-				<name>
-					Колінвал у зборі під конус на бензиновий двигун генератора (168F)</name>
-				<categoryId>34145</categoryId>
-				<price>1375.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/31613.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/31613_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>31613</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Категорія запчастини Колінвал у зборі під конус&lt;br&gt;Вузол Поршнева система&lt;br&gt;Двигун 168F/170F&lt;br&gt;Тип двигуна Бензиновий&lt;br&gt;Охолодження двигуна Повітряне&lt;br&gt;Діаметр конусної частини, мм 15.5/19&lt;br&gt;Діаметр під підшипник, мм 25/30&lt;br&gt;Діаметр під шатун, мм 30&lt;br&gt;Діаметр шестерні вузької, мм 60&lt;br&gt;Діаметр шестерні широкої, мм 44&lt;br&gt;Довжина конусної частини, мм 32&lt;br&gt;Довжина, мм 253&lt;br&gt;Кількість зубів на вузькій шестерні, шт. 39&lt;br&gt;Кількість зубів на шестірні широкій, шт. 24&lt;br&gt;Різьблення внутрішнє М8&lt;br&gt;Різьблення зовнішнє М14&lt;br&gt;Вага, м 1570&lt;br&gt;Матеріал Чавун&lt;br&gt;Країна-виробник Китай</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Колінвал, зборі, конус, бензиновий, двигун, генератора, (168F)</keywords>
 			</offer>
 			<offer id="24546" available="true" selling_type="r">
 				<name>
@@ -103186,27 +103208,6 @@
 				<keywords>
 					Зарядний, пристрій, універсальний, HONGDONG, каналів, інд., підтримує, Li-ion, Ni-MH, Ni-Cd, (R6), (R03), 18650/16340/14500</keywords>
 			</offer>
-			<offer id="37653" available="true" selling_type="r">
-				<name>
-					Зарядний пристрій Jinyi для акумуляторів Li-ion 60V(67,2V),16S,4A,штекер 5.5*2.5,з індикацією,BOX</name>
-				<categoryId>24702</categoryId>
-				<price>1003.75</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/37653.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/37653_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/37653_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>37653</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Зарядний, пристрій, Jinyi, акумуляторів, Li-ion, 60V(672V)16S4Aштекер, 5.5*2.5з, індикацієюBOX</keywords>
-			</offer>
 			<offer id="37815" available="true" selling_type="r">
 				<name>
 					Універсальний зарядний пристрій для акумуляторів Li-ion 36V(42V),10S, 2A, 5,5*2,5мм/3PXLR(18mm)/3pGX12/3PGX16/Xiaomi8MM, LED індикація</name>
@@ -103227,6 +103228,27 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Універсальний, зарядний, пристрій, акумуляторів, Li-ion, 36V(42V)10S, 55*25мм/3PXLR(18mm)/3pGX12/3PGX16/Xiaomi8MM, індикація</keywords>
+			</offer>
+			<offer id="37653" available="true" selling_type="r">
+				<name>
+					Зарядний пристрій Jinyi для акумуляторів Li-ion 60V(67,2V),16S,4A,штекер 5.5*2.5,з індикацією,BOX</name>
+				<categoryId>24702</categoryId>
+				<price>1003.75</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/37653.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37653_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37653_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>37653</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Зарядний, пристрій, Jinyi, акумуляторів, Li-ion, 60V(672V)16S4Aштекер, 5.5*2.5з, індикацієюBOX</keywords>
 			</offer>
 			<offer id="36776" available="true" selling_type="r">
 				<name>
@@ -112081,28 +112103,6 @@
 				<keywords>
 					Оптична, патч-панель, Merlion, ML-OP-S405A-12C, 12-канальна, Simplex, adapter, (485*210*44мм)</keywords>
 			</offer>
-			<offer id="32009" available="true" selling_type="r">
-				<name>
-					PON - box Merlion ML-OP-S216-PLC 16-канальний, 2шт 1x8PLC або 1x16PLC, матеріал ABS, IP65</name>
-				<categoryId>31854</categoryId>
-				<price>885.60</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/32009.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/32009_1.png</picture>
-				<vendor>MERLION</vendor>
-				<vendorCode>32009</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">MERLION</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">3</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Компактний розподільний бокс для організації пасивних оптичних мереж (PON). Призначений для безпечного розміщення та захисту волоконно-оптичних з'єднань, забезпечуючи розгалуження сигналу до 16 абонентських ліній. Герметичний корпус із захистом IP65 дозволяє використовувати його у вуличних умовах.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: PON-бокс розподільний&lt;br&gt;- Модель: ML-OP-S216-PLC&lt;br&gt;- Кількість каналів: 16&lt;br&gt;- Варіанти встановлення спліттерів: 2×1x8 PLC або 1×1x16 PLC&lt;br&gt;- Матеріал корпусу: ударостійкий ABS-пластик&lt;br&gt;- Клас захисту: IP65 (пило- і вологонепроникний)&lt;br&gt;- Габарити: 300×235×110 мм&lt;br&gt;- Робоча температура: від -40 ° C до +70 ° C&lt;br&gt;- Сумісність: одномодові волокна G.652.D, SC/UPC конектори&lt;br&gt;&lt;br&gt;Застосування:&lt;br&gt;1. Розгортання мереж FTTx (FTTH, FTTB) у житлових та комерційних будинках.&lt;br&gt;2. Організація вузлів зв'язку у телекомунікаційних шафах.&lt;br&gt;3. Вуличний монтаж на опорах чи стінах будівель.&lt;br&gt;4. Промислові мережі з вимогами захисту від зовнішніх впливів.&lt;br&gt;5. Модернізація існуючих оптичних мереж без заміни інфраструктури.&lt;br&gt;&lt;br&gt;Бокс забезпечує зручний монтаж та обслуговування завдяки продуманій конструкції з відділеннями для спліттерів та запасу волокна. Підходить для операторів зв'язку та монтажних організацій.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Merlion, ML-OP-S216-PLC, 16-канальний, 1x8PLC, 1x16PLC, матеріал, IP65</keywords>
-			</offer>
 			<offer id="32145" available="true" selling_type="r">
 				<name>
 					Токові кліщі ANENG ST180 з функцією мультиметра. Вимірювання: V (AC/DC), A (AC), Ω, C, Hz. Функції: Data Hold, продзвонювання, тест діодів, автодіапазон.</name>
@@ -112127,6 +112127,28 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Токові, кліщі, ANENG, ST180, функцією, мультиметра., Вимірювання:, (AC/DC), (AC), Функції:, Data, Hold, продзвонювання, тест, діодів, автодіапазон.</keywords>
+			</offer>
+			<offer id="32009" available="true" selling_type="r">
+				<name>
+					PON - box Merlion ML-OP-S216-PLC 16-канальний, 2шт 1x8PLC або 1x16PLC, матеріал ABS, IP65</name>
+				<categoryId>31854</categoryId>
+				<price>885.60</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/32009.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/32009_1.png</picture>
+				<vendor>MERLION</vendor>
+				<vendorCode>32009</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">MERLION</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">3</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Компактний розподільний бокс для організації пасивних оптичних мереж (PON). Призначений для безпечного розміщення та захисту волоконно-оптичних з'єднань, забезпечуючи розгалуження сигналу до 16 абонентських ліній. Герметичний корпус із захистом IP65 дозволяє використовувати його у вуличних умовах.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Тип: PON-бокс розподільний&lt;br&gt;- Модель: ML-OP-S216-PLC&lt;br&gt;- Кількість каналів: 16&lt;br&gt;- Варіанти встановлення спліттерів: 2×1x8 PLC або 1×1x16 PLC&lt;br&gt;- Матеріал корпусу: ударостійкий ABS-пластик&lt;br&gt;- Клас захисту: IP65 (пило- і вологонепроникний)&lt;br&gt;- Габарити: 300×235×110 мм&lt;br&gt;- Робоча температура: від -40 ° C до +70 ° C&lt;br&gt;- Сумісність: одномодові волокна G.652.D, SC/UPC конектори&lt;br&gt;&lt;br&gt;Застосування:&lt;br&gt;1. Розгортання мереж FTTx (FTTH, FTTB) у житлових та комерційних будинках.&lt;br&gt;2. Організація вузлів зв'язку у телекомунікаційних шафах.&lt;br&gt;3. Вуличний монтаж на опорах чи стінах будівель.&lt;br&gt;4. Промислові мережі з вимогами захисту від зовнішніх впливів.&lt;br&gt;5. Модернізація існуючих оптичних мереж без заміни інфраструктури.&lt;br&gt;&lt;br&gt;Бокс забезпечує зручний монтаж та обслуговування завдяки продуманій конструкції з відділеннями для спліттерів та запасу волокна. Підходить для операторів зв'язку та монтажних організацій.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Merlion, ML-OP-S216-PLC, 16-канальний, 1x8PLC, 1x16PLC, матеріал, IP65</keywords>
 			</offer>
 			<offer id="32006" available="true" selling_type="r">
 				<name>
@@ -119226,6 +119248,27 @@
 				<keywords>
 					Набір, інструмент, ремонту, вм'ятин, екстрактор, насадки</keywords>
 			</offer>
+			<offer id="39704" available="true" selling_type="r">
+				<name>
+					Крісло-Гамак одномісне з подушками KY-4535</name>
+				<categoryId>25568</categoryId>
+				<price>796.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/39704.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>39704</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Крісло-гамак одномісне з подушками KY-4535 — це комфортне та функціональне рішення для відпочинку вдома, на дачі, балконі або в саду. Воно поєднує в собі зручність підвісного крісла та м’якість додаткової підтримки, створюючи ідеальне місце для розслаблення та відновлення сил.&lt;br&gt;&lt;br&gt;Завдяки ергономічній конструкції крісло-гамак забезпечує комфортну посадку та підтримку спини, знижуючи навантаження на хребет. М’які подушки підвищують рівень комфорту, роблячи відпочинок більш приємним навіть під час тривалого використання.&lt;br&gt;&lt;br&gt;Підвісне крісло-гамак легко встановлюється на міцну опору, стельовий гак або спеціальну стійку (за наявності). Компактний формат дозволяє використовувати його як у приміщенні, так і на відкритому повітрі, включаючи балкони, тераси та зони відпочинку.&lt;br&gt;&lt;br&gt;Особливості:&lt;br&gt;- комплект із м’якими подушками для підвищеного комфорту&lt;br&gt;- ергономічна форма для зручної посадки&lt;br&gt;- ефект м’якого погойдування для розслаблення&lt;br&gt;- підходить для дому, дачі, балкона та саду&lt;br&gt;- компактність і економія простору&lt;br&gt;- просте встановлення на опору або кріплення&lt;br&gt;- універсальне використання в приміщенні та на вулиці&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• тип: крісло-гамак&lt;br&gt;• модель: KY-4535&lt;br&gt;• комплектація: з подушками&lt;br&gt;• місткість: 1 особа&lt;br&gt;• призначення: відпочинок вдома, на дачі, у саду&lt;br&gt;• спосіб встановлення: підвісне кріплення&lt;br&gt;• конструкція: одномісна&lt;br&gt;&lt;br&gt;Крісло-гамак KY-4535 з подушками — це ідеальне поєднання затишку та функціональності. Воно створює комфортний простір для відпочинку та допомагає розслабитися у будь-який час.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Крісло-Гамак, одномісне, подушками, KY-4535</keywords>
+			</offer>
 			<offer id="39826" available="true" selling_type="r">
 				<name>
 					Імпульсний блок живлення герметичний (Led Converter) 12V 36W, IP67, 113х35х21 мм, Box</name>
@@ -119247,27 +119290,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Імпульсний, блок, живлення, герметичний, (Led, Converter), IP67, 113х35х21</keywords>
-			</offer>
-			<offer id="39704" available="true" selling_type="r">
-				<name>
-					Крісло-Гамак одномісне з подушками KY-4535</name>
-				<categoryId>25568</categoryId>
-				<price>796.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/39704.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>39704</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Крісло-гамак одномісне з подушками KY-4535 — це комфортне та функціональне рішення для відпочинку вдома, на дачі, балконі або в саду. Воно поєднує в собі зручність підвісного крісла та м’якість додаткової підтримки, створюючи ідеальне місце для розслаблення та відновлення сил.&lt;br&gt;&lt;br&gt;Завдяки ергономічній конструкції крісло-гамак забезпечує комфортну посадку та підтримку спини, знижуючи навантаження на хребет. М’які подушки підвищують рівень комфорту, роблячи відпочинок більш приємним навіть під час тривалого використання.&lt;br&gt;&lt;br&gt;Підвісне крісло-гамак легко встановлюється на міцну опору, стельовий гак або спеціальну стійку (за наявності). Компактний формат дозволяє використовувати його як у приміщенні, так і на відкритому повітрі, включаючи балкони, тераси та зони відпочинку.&lt;br&gt;&lt;br&gt;Особливості:&lt;br&gt;- комплект із м’якими подушками для підвищеного комфорту&lt;br&gt;- ергономічна форма для зручної посадки&lt;br&gt;- ефект м’якого погойдування для розслаблення&lt;br&gt;- підходить для дому, дачі, балкона та саду&lt;br&gt;- компактність і економія простору&lt;br&gt;- просте встановлення на опору або кріплення&lt;br&gt;- універсальне використання в приміщенні та на вулиці&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• тип: крісло-гамак&lt;br&gt;• модель: KY-4535&lt;br&gt;• комплектація: з подушками&lt;br&gt;• місткість: 1 особа&lt;br&gt;• призначення: відпочинок вдома, на дачі, у саду&lt;br&gt;• спосіб встановлення: підвісне кріплення&lt;br&gt;• конструкція: одномісна&lt;br&gt;&lt;br&gt;Крісло-гамак KY-4535 з подушками — це ідеальне поєднання затишку та функціональності. Воно створює комфортний простір для відпочинку та допомагає розслабитися у будь-який час.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Крісло-Гамак, одномісне, подушками, KY-4535</keywords>
 			</offer>
 			<offer id="40050" available="true" selling_type="r">
 				<name>
@@ -140068,6 +140090,29 @@
 				<keywords>
 					складний, Defense, Blue, ручка, пластик, карбон, довжина</keywords>
 			</offer>
+			<offer id="38259" available="true" selling_type="r">
+				<name>
+					Органайзер для взуття, 30х22,8х15см, Grey</name>
+				<categoryId>27888</categoryId>
+				<price>594.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/38259.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38259_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38259_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38259_3.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38259_4.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>38259</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Органайзер, взуття, 30х228х15см, Grey</keywords>
+			</offer>
 			<offer id="38258" available="true" selling_type="r">
 				<name>
 					Органайзер для взуття,30х22,8х15 см, Dark blue</name>
@@ -140233,29 +140278,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Органайзер, взуття, 30х228х15см, Violet</keywords>
-			</offer>
-			<offer id="38259" available="true" selling_type="r">
-				<name>
-					Органайзер для взуття, 30х22,8х15см, Grey</name>
-				<categoryId>27888</categoryId>
-				<price>594.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/38259.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38259_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38259_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38259_3.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38259_4.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>38259</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Органайзер, взуття, 30х228х15см, Grey</keywords>
 			</offer>
 			<offer id="38646" available="true" selling_type="r">
 				<name>
@@ -144805,25 +144827,6 @@
 				<keywords>
 					Кабельний, T-розгалужувач, EW-P20T-3P, кабель, 450V, Black</keywords>
 			</offer>
-			<offer id="38528" available="true" selling_type="r">
-				<name>
-					Гірлянди 200LED, 1 режим, 20 метрів, прозора ізоляція, живлення від USB+ 3*АА, White, ОЕМ</name>
-				<categoryId>38522</categoryId>
-				<price>567.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/38528.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/38528_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>38528</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Гірлянди, 200LED, режим, метрів, прозора, ізоляція, живлення, USB+, 3*АА, White</keywords>
-			</offer>
 			<offer id="38413" available="true" selling_type="r">
 				<name>
 					Миша провідна JEDEL GM890, Q100</name>
@@ -144844,6 +144847,25 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Миша, провідна, JEDEL, GM890, Q100</keywords>
+			</offer>
+			<offer id="38528" available="true" selling_type="r">
+				<name>
+					Гірлянди 200LED, 1 режим, 20 метрів, прозора ізоляція, живлення від USB+ 3*АА, White, ОЕМ</name>
+				<categoryId>38522</categoryId>
+				<price>567.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/38528.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/38528_1.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>38528</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Гірлянди, 200LED, режим, метрів, прозора, ізоляція, живлення, USB+, 3*АА, White</keywords>
 			</offer>
 			<offer id="36219" available="true" selling_type="r">
 				<name>
@@ -147536,6 +147558,29 @@
 				<keywords>
 					Акумулятори, шуруповерта, TIPE, 168-18, V/1500mAh</keywords>
 			</offer>
+			<offer id="33600" available="true" selling_type="r">
+				<name>
+					Грозозахист живлення + LAN 10/100M, 0-220V ( захист Вхід = 5KA, Макс = 10KA)</name>
+				<categoryId>16160</categoryId>
+				<price>553.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/33600.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/33600_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/33600_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>33600</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">6</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Грозозахист живлення з функцією захисту LAN (мережа 10/100 Мбіт/с) призначений для захисту як електроживлення, так і мережевого обладнання від перенапруг, що виникають під час грози або інших електричних збурень у мережі. її показники: &lt;br&gt;&lt;br&gt;- Напруга захисту: від 0 до 220 Вольт &lt;br&gt;- Захист входу: до 5 кілоампер &lt;br&gt;- Максимальна перенапруга, що переноситься: до 10 кілоАмпер &lt;br&gt;- Функція захисту LAN: забезпечує захист мережевого обладнання (наприклад, роутерів, комутаторів) від перенапруг з мережевих кабелів (Ethernet) з підтримкою швидкостей 10/100 Мбіт/с. &lt;br&gt;&lt;br&gt;Цей грозозахист дозволяє забезпечити комплексний захист як електроживлення, так і мережевого обладнання, запобігаючи пошкодженням від високих напруг, які можуть виникнути під час грози або інших електричних збоїв у мережі. Встановлення такого грозозахисту є важливим для забезпечення безпеки та надійності роботи вашого обладнання.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Грозозахист, живлення, 10/100M, 0-220V, захист, Вхід, Макс, 10KA)</keywords>
+			</offer>
 			<offer id="33596" available="true" selling_type="r">
 				<name>
 					Грозозахист LAN 10/100/1000 M, 0-220V ( захист Вхід = 5KA, Макс = 10KA)</name>
@@ -147580,29 +147625,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Додатковий, WIFI, дзвінок, відеодзвінка, YOSO, DoorVision-WIFI</keywords>
-			</offer>
-			<offer id="33600" available="true" selling_type="r">
-				<name>
-					Грозозахист живлення + LAN 10/100M, 0-220V ( захист Вхід = 5KA, Макс = 10KA)</name>
-				<categoryId>16160</categoryId>
-				<price>553.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/33600.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/33600_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/33600_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>33600</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Грозозахист живлення з функцією захисту LAN (мережа 10/100 Мбіт/с) призначений для захисту як електроживлення, так і мережевого обладнання від перенапруг, що виникають під час грози або інших електричних збурень у мережі. її показники: &lt;br&gt;&lt;br&gt;- Напруга захисту: від 0 до 220 Вольт &lt;br&gt;- Захист входу: до 5 кілоампер &lt;br&gt;- Максимальна перенапруга, що переноситься: до 10 кілоАмпер &lt;br&gt;- Функція захисту LAN: забезпечує захист мережевого обладнання (наприклад, роутерів, комутаторів) від перенапруг з мережевих кабелів (Ethernet) з підтримкою швидкостей 10/100 Мбіт/с. &lt;br&gt;&lt;br&gt;Цей грозозахист дозволяє забезпечити комплексний захист як електроживлення, так і мережевого обладнання, запобігаючи пошкодженням від високих напруг, які можуть виникнути під час грози або інших електричних збоїв у мережі. Встановлення такого грозозахисту є важливим для забезпечення безпеки та надійності роботи вашого обладнання.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Грозозахист, живлення, 10/100M, 0-220V, захист, Вхід, Макс, 10KA)</keywords>
 			</offer>
 			<offer id="34737" available="true" selling_type="r">
 				<name>
@@ -163194,6 +163216,29 @@
 				<keywords>
 					Цифрова, клавіатура, Deyilong, DY-900, ноутбука, довжина, кабеля, 130см, Black</keywords>
 			</offer>
+			<offer id="33443" available="true" selling_type="r">
+				<name>
+					Миша бездротова BOROFONE BG5, 1600DPI, White, 2.4GHZ, Box</name>
+				<categoryId>33441</categoryId>
+				<price>464.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/33443.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/33443_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/33443_2.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/33443_3.png</picture>
+				<vendor>Borofone</vendor>
+				<vendorCode>33443</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Borofone</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Опис:&lt;br&gt;Бездротова миша BOROFONE BG5, білого кольору, з роздільною здатністю 1600DPI та частотою 2.4GHZ. Поставляється у коробці.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Модель: BOROFONE BG5&lt;br&gt;- Тип: Бездротова&lt;br&gt;- Колір білий&lt;br&gt;- Роздільна здатність: 1600DPI&lt;br&gt;- Частота: 2.4GHZ&lt;br&gt;- Упаковка: Коробка</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Миша, бездротова, BOROFONE, 1600DPI, White, 2.4GHZ</keywords>
+			</offer>
 			<offer id="31374" available="true" selling_type="r">
 				<name>
 					Аналізатор ґрунту S3119 3в1, вимірювач кислотності pH, вологості, освітленості</name>
@@ -163266,29 +163311,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Цвяхи, монтажні, піроксилінові, 50мм, затискач, труб, штук, упаковці, ціна, упаковку</keywords>
-			</offer>
-			<offer id="33443" available="true" selling_type="r">
-				<name>
-					Миша бездротова BOROFONE BG5, 1600DPI, White, 2.4GHZ, Box</name>
-				<categoryId>33441</categoryId>
-				<price>464.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/33443.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/33443_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/33443_2.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/33443_3.png</picture>
-				<vendor>Borofone</vendor>
-				<vendorCode>33443</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Borofone</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Опис:&lt;br&gt;Бездротова миша BOROFONE BG5, білого кольору, з роздільною здатністю 1600DPI та частотою 2.4GHZ. Поставляється у коробці.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Модель: BOROFONE BG5&lt;br&gt;- Тип: Бездротова&lt;br&gt;- Колір білий&lt;br&gt;- Роздільна здатність: 1600DPI&lt;br&gt;- Частота: 2.4GHZ&lt;br&gt;- Упаковка: Коробка</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Миша, бездротова, BOROFONE, 1600DPI, White, 2.4GHZ</keywords>
 			</offer>
 			<offer id="33769" available="true" selling_type="r">
 				<name>
@@ -174752,6 +174774,27 @@
 				<keywords>
 					Флеш-накопичувач, Mibrand, Hawk, 16GB, Metal, Design, Blister</keywords>
 			</offer>
+			<offer id="36175" available="true" selling_type="r">
+				<name>
+					Килимок 300*700 тканинний RAZER15-7, з боковою прошивкою, товщина 4 мм, Пакет</name>
+				<categoryId>24886</categoryId>
+				<price>391.50</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/36175.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>36175</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Тканинний килимок RAZER15-7 розміром 300*700 мм з боковою прошивкою та товщиною 4 мм. Поставляється у пакеті.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Матеріал: тканина&lt;br&gt;- Розміри: 300*700 мм&lt;br&gt;- Товщина: 4 мм&lt;br&gt;- Бічна прошивка&lt;br&gt;- Упаковка: пакет</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Килимок, 300*700, тканинний, RAZER15-7, боковою, прошивкою, товщина, Пакет</keywords>
+			</offer>
 			<offer id="33764" available="true" selling_type="r">
 				<name>
 					Килимок 300*800 тканинний RAZER GALIAFHUS з боковою прошивкою, товщина 2 мм, колір Black/Red, OEM</name>
@@ -175060,27 +175103,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Килимок, 400*900, тканинний, RAZER15-15, боковою, прошивкою, товщина, Пакет</keywords>
-			</offer>
-			<offer id="36175" available="true" selling_type="r">
-				<name>
-					Килимок 300*700 тканинний RAZER15-7, з боковою прошивкою, товщина 4 мм, Пакет</name>
-				<categoryId>24886</categoryId>
-				<price>391.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/36175.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>36175</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Тканинний килимок RAZER15-7 розміром 300*700 мм з боковою прошивкою та товщиною 4 мм. Поставляється у пакеті.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Матеріал: тканина&lt;br&gt;- Розміри: 300*700 мм&lt;br&gt;- Товщина: 4 мм&lt;br&gt;- Бічна прошивка&lt;br&gt;- Упаковка: пакет</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Килимок, 300*700, тканинний, RAZER15-7, боковою, прошивкою, товщина, Пакет</keywords>
 			</offer>
 			<offer id="36372" available="true" selling_type="r">
 				<name>
@@ -183081,27 +183103,6 @@
 				<keywords>
 					Килимок, 400*700, тканинний, RAZER, боковою, прошивкою, товщина</keywords>
 			</offer>
-			<offer id="35902" available="true" selling_type="r">
-				<name>
-					Килимок 300*700 тканинний RAZER TEAM з боковою прошивкою, товщина 3 мм, колір Black/Green, OEM</name>
-				<categoryId>24886</categoryId>
-				<price>339.30</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/35902.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>35902</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Тканинний килимок для миші RAZER TEAM з боковою прошивкою призначений для зручної та точної роботи з мишею. Він має товщину 3 мм та виконаний у чорно-зеленому кольорі. Килимок має розмір 300*700 мм та поставляється від виробника OEM.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Матеріал: тканина&lt;br&gt;- Товщина: 3 мм&lt;br&gt;- Розмір: 300 * 700 мм&lt;br&gt;- Колір: чорний/зелений&lt;br&gt;- Бренд: RAZER TEAM&lt;br&gt;- Виробник: OEM</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Килимок, 300*700, тканинний, RAZER, TEAM, боковою, прошивкою, товщина, колір, Black/Green</keywords>
-			</offer>
 			<offer id="36115" available="true" selling_type="r">
 				<name>
 					Килимок 300*800 тканинний Burst sky з боковою прошивкою, товщина 3 мм, Пакет</name>
@@ -183122,6 +183123,27 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Килимок, 300*800, тканинний, Burst, боковою, прошивкою, товщина, Пакет</keywords>
+			</offer>
+			<offer id="35902" available="true" selling_type="r">
+				<name>
+					Килимок 300*700 тканинний RAZER TEAM з боковою прошивкою, товщина 3 мм, колір Black/Green, OEM</name>
+				<categoryId>24886</categoryId>
+				<price>339.30</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/35902.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>35902</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Тканинний килимок для миші RAZER TEAM з боковою прошивкою призначений для зручної та точної роботи з мишею. Він має товщину 3 мм та виконаний у чорно-зеленому кольорі. Килимок має розмір 300*700 мм та поставляється від виробника OEM.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Матеріал: тканина&lt;br&gt;- Товщина: 3 мм&lt;br&gt;- Розмір: 300 * 700 мм&lt;br&gt;- Колір: чорний/зелений&lt;br&gt;- Бренд: RAZER TEAM&lt;br&gt;- Виробник: OEM</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Килимок, 300*700, тканинний, RAZER, TEAM, боковою, прошивкою, товщина, колір, Black/Green</keywords>
 			</offer>
 			<offer id="35901" available="true" selling_type="r">
 				<name>
@@ -183431,29 +183453,6 @@
 				<keywords>
 					Електричний, паяльник, 220V, 60Вт, регулятором, температури</keywords>
 			</offer>
-			<offer id="37588" available="true" selling_type="r">
-				<name>
-					Універсальний переходник все стандарти розеток 5 in 1 + USB</name>
-				<categoryId>14283</categoryId>
-				<price>339.30</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/37588.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/37588_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/37588_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>37588</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Універсальний перехідник "5 в 1" з USB - це ідеальне рішення для мандрівників та людей, які часто стикаються із необхідністю підключення пристроїв до розеток різних стандартів. Цей адаптер сумісний з більшістю світових стандартів електричних розеток, а також має два USB-виходи, що робить його незамінним у поїздках та відрядженнях.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Тип: універсальний мережевий адаптер&lt;br&gt;• Кількість розеток: 3 шт.&lt;br&gt;• Кількість USB-портів: 2 шт. (5В, 1000 мА)&lt;br&gt;• Напруга: 100-250V&lt;br&gt;• Номінальний струм: 10А&lt;br&gt;• Індикатор роботи: червоний світлодіод&lt;br&gt;• Матеріал: пластик&lt;br&gt;• Колір: білий&lt;br&gt;• Розмір: 75х50х40 мм&lt;br&gt;• Вага: 96 г</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Універсальний, переходник, стандарти, розеток</keywords>
-			</offer>
 			<offer id="36293" available="true" selling_type="r">
 				<name>
 					Туманоутворювач Patio Mistcooling Kit YT154, 10м, Box</name>
@@ -183518,6 +183517,29 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Килимок, 300*800, тканинний, "Abstraction, боковою, прошивкою, товщина, Пакет</keywords>
+			</offer>
+			<offer id="37588" available="true" selling_type="r">
+				<name>
+					Універсальний переходник все стандарти розеток 5 in 1 + USB</name>
+				<categoryId>14283</categoryId>
+				<price>339.30</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/37588.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37588_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/37588_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>37588</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Універсальний перехідник "5 в 1" з USB - це ідеальне рішення для мандрівників та людей, які часто стикаються із необхідністю підключення пристроїв до розеток різних стандартів. Цей адаптер сумісний з більшістю світових стандартів електричних розеток, а також має два USB-виходи, що робить його незамінним у поїздках та відрядженнях.&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;• Тип: універсальний мережевий адаптер&lt;br&gt;• Кількість розеток: 3 шт.&lt;br&gt;• Кількість USB-портів: 2 шт. (5В, 1000 мА)&lt;br&gt;• Напруга: 100-250V&lt;br&gt;• Номінальний струм: 10А&lt;br&gt;• Індикатор роботи: червоний світлодіод&lt;br&gt;• Матеріал: пластик&lt;br&gt;• Колір: білий&lt;br&gt;• Розмір: 75х50х40 мм&lt;br&gt;• Вага: 96 г</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Універсальний, переходник, стандарти, розеток</keywords>
 			</offer>
 			<offer id="15315" available="true" selling_type="r">
 				<name>
@@ -187114,6 +187136,28 @@
 				<keywords>
 					Термоетикетка, Puty, 80x80, кількість, етикеток, ролику, ціна, рулон</keywords>
 			</offer>
+			<offer id="35679" available="true" selling_type="r">
+				<name>
+					Килимок 300*800 тканинний BMW з бічним прошивкою, товщина 3 мм, Пакет</name>
+				<categoryId>37226</categoryId>
+				<price>323.35</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/35679.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/35679_1.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>35679</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Тканинний килимок BMW з боковою прошивкою&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Розмір: 300 * 800 мм&lt;br&gt;- Тканина: тканинна&lt;br&gt;- Товщина: 3 мм&lt;br&gt;- Додатково: поставляється у пакеті</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Килимок, 300*800, тканинний, бічним, прошивкою, товщина, Пакет</keywords>
+			</offer>
 			<offer id="35678" available="true" selling_type="r">
 				<name>
 					Килимок 300*800 тканинний Citroen Survolt з боковою прошивкою, товщина 3 мм, Black, Пакет</name>
@@ -187397,28 +187441,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Килимок, 300*800, тканинний, Police, боковою, прошивкою, товщина, Black, Пакет</keywords>
-			</offer>
-			<offer id="35679" available="true" selling_type="r">
-				<name>
-					Килимок 300*800 тканинний BMW з бічним прошивкою, товщина 3 мм, Пакет</name>
-				<categoryId>37226</categoryId>
-				<price>323.35</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/35679.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/35679_1.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>35679</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Тканинний килимок BMW з боковою прошивкою&lt;br&gt;&lt;br&gt;Характеристики:&lt;br&gt;- Розмір: 300 * 800 мм&lt;br&gt;- Тканина: тканинна&lt;br&gt;- Товщина: 3 мм&lt;br&gt;- Додатково: поставляється у пакеті</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Килимок, 300*800, тканинний, бічним, прошивкою, товщина, Пакет</keywords>
 			</offer>
 			<offer id="34399" available="true" selling_type="r">
 				<name>
@@ -201112,27 +201134,6 @@
 				<keywords>
 					Автомобільний, органайзер-сітка, 60x25см, кріплення, липучках, поліпропілен-латекс, чорний</keywords>
 			</offer>
-			<offer id="39429" available="true" selling_type="r">
-				<name>
-					Клема для свинцево-кислотного акумулятора D1, мідь 1,5мм, 2 штуки в упаковці, ціна за упаковку</name>
-				<categoryId>1414</categoryId>
-				<price>261.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/39429.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/39429_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/39429_2.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>39429</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Безготівковий розрахунок">Так</param>
-				<param name="Стан">Новий</param>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Клема, свинцево-кислотного, акумулятора, мідь, 15мм, штуки, упаковці, ціна, упаковку</keywords>
-			</offer>
 			<offer id="39709" available="true" selling_type="r">
 				<name>
 					Iнструмент для зачистки кабеля 7-1 Stripper YTH-502,  yellow , AWG22-10</name>
@@ -201153,6 +201154,27 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Iнструмент, зачистки, кабеля, Stripper, YTH-502, yellow, AWG22-10</keywords>
+			</offer>
+			<offer id="39429" available="true" selling_type="r">
+				<name>
+					Клема для свинцево-кислотного акумулятора D1, мідь 1,5мм, 2 штуки в упаковці, ціна за упаковку</name>
+				<categoryId>1414</categoryId>
+				<price>261.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/39429.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/39429_1.png</picture>
+				<picture>https://b2b.yugtorg.com/image/data/39429_2.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>39429</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Безготівковий розрахунок">Так</param>
+				<param name="Стан">Новий</param>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Клема, свинцево-кислотного, акумулятора, мідь, 15мм, штуки, упаковці, ціна, упаковку</keywords>
 			</offer>
 			<offer id="40320" available="true" selling_type="r">
 				<name>
@@ -217081,26 +217103,6 @@
 				<keywords>
 					Наконечник, кабельний, "DT", DT-95, довжина, 88.1мм, діам., клеми, 125мм, обтискання, мідь, 10шт, упаковці, ціна, штуку</keywords>
 			</offer>
-			<offer id="32976" available="true" selling_type="r">
-				<name>
-					Літій-полімерний акумулятор 6*20*35mm (Li-ion 3.7В 600мА·год)</name>
-				<categoryId>1503</categoryId>
-				<price>221.00</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/32976.png</picture>
-				<vendor>Voltronic</vendor>
-				<vendorCode>32976</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Voltronic</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">1</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Це опис літій-полімерного акумулятора: &lt;br&gt;&lt;br&gt;- Тип: Літій-полімерний акумулятор. &lt;br&gt;- Розміри: 6x20x35 мм. - Це габарити акумулятора в міліметрах (довжина x ширина x висота). &lt;br&gt;- Хімічний склад: Li-ion - Це тип літій-іонного акумулятора, який використовується у літій-полімерних батареях. &lt;br&gt;- Напруга: 3.7V - Це напруга акумулятора. &lt;br&gt;- Місткість: 600mAh - Це ємність акумулятора, що вимірюється в міліампер-годинниках. Вона показує, скільки заряду може зберігатися в акумуляторі і як довго він може працювати без заряджання. &lt;br&gt;&lt;br&gt;Такі акумулятори часто застосовуються в різних портативних пристроях, таких як маленькі електронні гаджети, бездротові навушники, дрони, безпілотні автомобілі та інші компактні пристрої, де потрібне надійне джерело живлення з високою ємністю.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Літій-полімерний, акумулятор, 6*20*35mm, (Li-ion, 3.7В, 600мА·год)</keywords>
-			</offer>
 			<offer id="33302" available="true" selling_type="r">
 				<name>
 					Конектор Noname RJ-45 8P8C UTP Cat-5 (100 шт / уп.) Q100 Violet</name>
@@ -217122,6 +217124,26 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Конектор, Noname, RJ-45, 8P8C, Cat-5, (100, уп.), Q100, Violet</keywords>
+			</offer>
+			<offer id="32976" available="true" selling_type="r">
+				<name>
+					Літій-полімерний акумулятор 6*20*35mm (Li-ion 3.7В 600мА·год)</name>
+				<categoryId>1503</categoryId>
+				<price>221.00</price>
+				<currencyId>грн</currencyId>
+				<picture>https://b2b.yugtorg.com/image/data/32976.png</picture>
+				<vendor>Voltronic</vendor>
+				<vendorCode>32976</vendorCode>
+				<country>Китай </country>
+				<param name="Виробник">Voltronic</param>
+				<param name="Країна-виробник товару">Китай </param>
+				<param name="Гарантійний термін" unit="міс.">1</param>
+				<param name="Стан">Новий</param>
+				<description>
+					Це опис літій-полімерного акумулятора: &lt;br&gt;&lt;br&gt;- Тип: Літій-полімерний акумулятор. &lt;br&gt;- Розміри: 6x20x35 мм. - Це габарити акумулятора в міліметрах (довжина x ширина x висота). &lt;br&gt;- Хімічний склад: Li-ion - Це тип літій-іонного акумулятора, який використовується у літій-полімерних батареях. &lt;br&gt;- Напруга: 3.7V - Це напруга акумулятора. &lt;br&gt;- Місткість: 600mAh - Це ємність акумулятора, що вимірюється в міліампер-годинниках. Вона показує, скільки заряду може зберігатися в акумуляторі і як довго він може працювати без заряджання. &lt;br&gt;&lt;br&gt;Такі акумулятори часто застосовуються в різних портативних пристроях, таких як маленькі електронні гаджети, бездротові навушники, дрони, безпілотні автомобілі та інші компактні пристрої, де потрібне надійне джерело живлення з високою ємністю.</description>
+				<quantity_in_stock>1000</quantity_in_stock>
+				<keywords>
+					Літій-полімерний, акумулятор, 6*20*35mm, (Li-ion, 3.7В, 600мА·год)</keywords>
 			</offer>
 			<offer id="32974" available="true" selling_type="r">
 				<name>
@@ -221901,28 +221923,6 @@
 				<quantity_in_stock>1000</quantity_in_stock>
 				<keywords>
 					Цифровий, вольтметр, DY-R, діапазон, вимірювань, 12-24V, 49x18x26</keywords>
-			</offer>
-			<offer id="37671" available="true" selling_type="r">
-				<name>
-					Перехідник KIN KY-233 Jack 3.5mm(M)=&gt;Type-C(M) +Lighting(M), 110см, Black, Box</name>
-				<categoryId>32678</categoryId>
-				<price>217.50</price>
-				<currencyId>грн</currencyId>
-				<picture>https://b2b.yugtorg.com/image/data/37671.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/37671_1.png</picture>
-				<picture>https://b2b.yugtorg.com/image/data/37671_2.png</picture>
-				<vendor>Kin</vendor>
-				<vendorCode>37671</vendorCode>
-				<country>Китай </country>
-				<param name="Виробник">Kin</param>
-				<param name="Країна-виробник товару">Китай </param>
-				<param name="Гарантійний термін" unit="міс.">6</param>
-				<param name="Стан">Новий</param>
-				<description>
-					Перехідник KIN KY-233 – це універсальне кабельне рішення для прямого підключення аудіопристроїв зі стандартним роз'ємом 3.5 мм (mini-jack) до сучасних смартфонів, планшетів та інших гаджетів, оснащених портами Type-C або Apple Lightning. Кабель довжиною 110 см забезпечує зручну відстань для комфортного прослуховування музики, перегляду відео або ведення розмов з гарнітурою, минаючи обмеження, що накладаються відсутністю традиційного аудіороз'єму на сучасних пристроях.&lt;br&gt;&lt;br&gt;Даний адаптер вирішує ключову проблему сумісності, дозволяючи використовувати звичні та якісні дротові навушники, гарнітури, колонки або мікрофони з новими моделями телефонів та планшетів, де виробники відмовилися від роз'єму 3.5 мм. Він ідеально підходить для власників смартфонів останніх поколінь Samsung, Google, Huawei, Xiaomi (з USB-C), а також iPhone та iPad (з Lightning), які цінують своє аудіообладнання і не хочуть переходити на бездротові або специфічні моделі.&lt;br&gt;&lt;br&gt;- Універсальне рішення з двома різними конекторами на одному кабелі для пристроїв з Type-C та Lightning&lt;br&gt;- Повноцінна передача високоякісного стереозвуку без втрат&lt;br&gt;- Сумісність з функціями гарнітури: вбудований мікрофон та кнопка управління (play/pause, прийом виклику)&lt;br&gt;- Зручна довжина 110 см для комфортного використання будинку, в офісі чи в дорозі&lt;br&gt;- Міцні та надійні конектори з позолоченими контактами для стійкості до окислення&lt;br&gt;- Підтримка аналогового аудіосигналу за стандартом CTIA&lt;br&gt;- Компактна та зручна картонна упаковка (Box) для зберігання та транспортування&lt;br&gt;&lt;br&gt;Технічні характеристики:&lt;br&gt;• Модель: KIN KY-233&lt;br&gt;• Тип: аудіоадаптер/перехідний кабель&lt;br&gt;• Роз'єм джерела (вхід): Jack 3.5 мм Male (4-контактний, зі штекером)&lt;br&gt;• Рознімання пристрою (вихід): USB Type-C Male та Apple Lightning Male на одному кабелі&lt;br&gt;• Довжина кабелю: 110 см&lt;br&gt;• Колір: чорний&lt;br&gt;• Тип передачі сигналу: аналоговий аудіо + керування гарнітурою&lt;br&gt;• Сумісність із мікрофоном: так (стандарт CTIA)&lt;br&gt;• Сумісність із кнопкою управління: так (функції play/pause, відповідь/відхилення виклику для iOS та Android)&lt;br&gt;• Позолота контактів: для покращення провідності та захисту від корозії&lt;br&gt;• Матеріал оболонки кабелю: ПВХ&lt;br&gt;• Матеріал роз'ємів: пластик, металева вставка&lt;br&gt;• Тип упаковки: картонна коробка (Box)&lt;br&gt;• Призначення: підключення пристроїв з роз'ємом 3.5 мм (навушники, гарнітура, колонки) до портів USB-C або Lightning&lt;br&gt;&lt;br&gt;Перехідник KIN KY-233 – це практичний та економічний спосіб зберегти ваші інвестиції в якісні дротові навушники та гарнітури в умовах переходу індустрії на нові стандарти підключення. Він забезпечує надійне та стабільне з'єднання, відтворюючи чистий звук та зберігаючи всі функції керування. Цей аксесуар стане незамінним помічником для сучасного користувача, який хоче використовувати один аудіопристрій із кількома гаджетами на різних платформах.</description>
-				<quantity_in_stock>1000</quantity_in_stock>
-				<keywords>
-					Перехідник, KY-233, Jack, 3.5mm(M)=&gt;Type-C(M), +Lighting(M), 110см, Black</keywords>
 			</offer>
 			</offers></shop>
 </yml_catalog>
